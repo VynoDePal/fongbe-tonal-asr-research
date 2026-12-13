@@ -1,0 +1,9 @@
+[project]
+name = "fonw2v"
+version = "0.1.0"
+description = "FonW2V-300M : preentrainement SSL wav2vec 2.0 continu sur le fongbe (interne)"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pyyaml", "pyarrow"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

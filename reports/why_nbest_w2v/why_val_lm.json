@@ -1,0 +1,1086 @@
+{
+ "tag": "val_lm",
+ "split": "val",
+ "kenlm": [
+  "A_5.bin",
+  0.5,
+  0.5
+ ],
+ "elagage": false,
+ "K": 16,
+ "clips": 1000,
+ "scores": {
+  "e_top": {
+   "general": 0.10833,
+   "religieux": 0.03817,
+   "composite": 0.12742
+  },
+  "e_orc": {
+   "general": 0.07763,
+   "religieux": 0.02412,
+   "composite": 0.08969
+  },
+  "e_rand": {
+   "general": 0.13053,
+   "religieux": 0.0581,
+   "composite": 0.15958
+  },
+  "e_worst": {
+   "general": 0.17504,
+   "religieux": 0.08815,
+   "composite": 0.21912
+  },
+  "e_ctc0": {
+   "general": 0.12589,
+   "religieux": 0.0394,
+   "composite": 0.14559
+  }
+ },
+ "pct_clips_oracle_meilleur": 48.6,
+ "hyp_distinctes_moy": 11.02,
+ "rang_oracle": {
+  "2": 83,
+  "1": 149,
+  "8-15": 88,
+  "4-7": 117,
+  "3": 49
+ },
+ "distance_top1_oracle_syllabes": {
+  "1": 325,
+  "2": 127,
+  "3": 27,
+  "4+": 7
+ },
+ "part_du_gain_oracle_par_distance_pct": {
+  "1": 51.3,
+  "2": 35.0,
+  "3": 9.7,
+  "4+": 4.0
+ },
+ "editions_top1_vers_oracle": {
+  "ton": 396,
+  "suppression": 72,
+  "lettres": 155,
+  "insertion": 70
+ },
+ "erreurs_corrigees_par_oracle": {
+  "ton": 366,
+  "insertion": 79,
+  "suppression": 100,
+  "lettres": 176
+ },
+ "erreurs_creees_par_oracle": {
+  "lettres": 14,
+  "suppression": 35,
+  "insertion": 12,
+  "ton": 8
+ },
+ "qui_fait_perdre_l_oracle_pct": {
+  "acoustique_contre_lm_contre": 47.5,
+  "acoustique_contre_lm_pour": 31.5,
+  "acoustique_pour_lm_contre": 20.6,
+  "acoustique_pour_lm_pour": 0.4
+ },
+ "ecart_score_fusion_oracle_moins_top1": {
+  "mediane": -2.03,
+  "pct_moins_0_5_nat": 14.0,
+  "pct_moins_1_nat": 28.0,
+  "pct_moins_2_nat": 49.4
+ },
+ "ecart_proba_ctc_exacte_oracle_moins_top1": {
+  "mediane": -1.064,
+  "pct_positif": 21.0
+ },
+ "alternatives_une_edition": {
+  "n": 5082,
+  "pct_meilleure": 16.2,
+  "pct_pire": 68.9,
+  "par_type": {
+   "ton": {
+    "n": 3119,
+    "pct_meilleure": 16.9,
+    "pct_pire": 74.6
+   },
+   "lettres": {
+    "n": 1252,
+    "pct_meilleure": 11.2,
+    "pct_pire": 58.8
+   },
+   "insertion": {
+    "n": 351,
+    "pct_meilleure": 25.1,
+    "pct_pire": 53.6
+   },
+   "suppression": {
+    "n": 360,
+    "pct_meilleure": 18.3,
+    "pct_pire": 68.9
+   }
+  },
+  "calibration_fusion": [
+   {
+    "intervalle": [
+     0,
+     0.05
+    ],
+    "n": 3113,
+    "proba_predite": 0.011,
+    "pct_meilleure": 9.5,
+    "pct_pire": 77.7,
+    "p_meilleure_si_decisive": 0.109
+   },
+   {
+    "intervalle": [
+     0.05,
+     0.1
+    ],
+    "n": 513,
+    "proba_predite": 0.073,
+    "pct_meilleure": 18.1,
+    "pct_pire": 63.0,
+    "p_meilleure_si_decisive": 0.224
+   },
+   {
+    "intervalle": [
+     0.1,
+     0.2
+    ],
+    "n": 524,
+    "proba_predite": 0.145,
+    "pct_meilleure": 23.7,
+    "pct_pire": 55.5,
+    "p_meilleure_si_decisive": 0.299
+   },
+   {
+    "intervalle": [
+     0.2,
+     0.3
+    ],
+    "n": 366,
+    "proba_predite": 0.243,
+    "pct_meilleure": 28.4,
+    "pct_pire": 54.1,
+    "p_meilleure_si_decisive": 0.344
+   },
+   {
+    "intervalle": [
+     0.3,
+     0.4
+    ],
+    "n": 289,
+    "proba_predite": 0.35,
+    "pct_meilleure": 37.0,
+    "pct_pire": 44.3,
+    "p_meilleure_si_decisive": 0.455
+   },
+   {
+    "intervalle": [
+     0.4,
+     0.5
+    ],
+    "n": 277,
+    "proba_predite": 0.452,
+    "pct_meilleure": 35.4,
+    "pct_pire": 50.9,
+    "p_meilleure_si_decisive": 0.41
+   }
+  ],
+  "calibration_fusion_ton": [
+   {
+    "intervalle": [
+     0,
+     0.05
+    ],
+    "n": 1933,
+    "proba_predite": 0.01,
+    "pct_meilleure": 9.5,
+    "pct_pire": 84.2,
+    "p_meilleure_si_decisive": 0.101
+   },
+   {
+    "intervalle": [
+     0.05,
+     0.1
+    ],
+    "n": 299,
+    "proba_predite": 0.074,
+    "pct_meilleure": 18.7,
+    "pct_pire": 69.2,
+    "p_meilleure_si_decisive": 0.213
+   },
+   {
+    "intervalle": [
+     0.1,
+     0.2
+    ],
+    "n": 300,
+    "proba_predite": 0.146,
+    "pct_meilleure": 26.3,
+    "pct_pire": 60.0,
+    "p_meilleure_si_decisive": 0.305
+   },
+   {
+    "intervalle": [
+     0.2,
+     0.3
+    ],
+    "n": 224,
+    "proba_predite": 0.241,
+    "pct_meilleure": 30.8,
+    "pct_pire": 57.6,
+    "p_meilleure_si_decisive": 0.348
+   },
+   {
+    "intervalle": [
+     0.3,
+     0.4
+    ],
+    "n": 176,
+    "proba_predite": 0.347,
+    "pct_meilleure": 43.8,
+    "pct_pire": 47.2,
+    "p_meilleure_si_decisive": 0.481
+   },
+   {
+    "intervalle": [
+     0.4,
+     0.5
+    ],
+    "n": 187,
+    "proba_predite": 0.452,
+    "pct_meilleure": 34.2,
+    "pct_pire": 54.5,
+    "p_meilleure_si_decisive": 0.386
+   }
+  ],
+  "calibration_ctc_exacte": [
+   {
+    "intervalle": [
+     0,
+     0.05
+    ],
+    "n": 1859,
+    "proba_predite": 0.019,
+    "pct_meilleure": 8.0,
+    "pct_pire": 81.6,
+    "p_meilleure_si_decisive": 0.089
+   },
+   {
+    "intervalle": [
+     0.05,
+     0.1
+    ],
+    "n": 688,
+    "proba_predite": 0.071,
+    "pct_meilleure": 11.8,
+    "pct_pire": 73.3,
+    "p_meilleure_si_decisive": 0.138
+   },
+   {
+    "intervalle": [
+     0.1,
+     0.2
+    ],
+    "n": 720,
+    "proba_predite": 0.146,
+    "pct_meilleure": 16.7,
+    "pct_pire": 69.4,
+    "p_meilleure_si_decisive": 0.194
+   },
+   {
+    "intervalle": [
+     0.2,
+     0.3
+    ],
+    "n": 498,
+    "proba_predite": 0.248,
+    "pct_meilleure": 23.9,
+    "pct_pire": 58.6,
+    "p_meilleure_si_decisive": 0.29
+   },
+   {
+    "intervalle": [
+     0.3,
+     0.4
+    ],
+    "n": 372,
+    "proba_predite": 0.346,
+    "pct_meilleure": 27.4,
+    "pct_pire": 57.0,
+    "p_meilleure_si_decisive": 0.325
+   },
+   {
+    "intervalle": [
+     0.4,
+     0.5
+    ],
+    "n": 282,
+    "proba_predite": 0.447,
+    "pct_meilleure": 28.0,
+    "pct_pire": 53.2,
+    "p_meilleure_si_decisive": 0.345
+   },
+   {
+    "intervalle": [
+     0.5,
+     1.0
+    ],
+    "n": 663,
+    "proba_predite": 0.714,
+    "pct_meilleure": 26.1,
+    "pct_pire": 49.0,
+    "p_meilleure_si_decisive": 0.347
+   }
+  ]
+ },
+ "tons_et_references": {
+  "erreurs_ton_top1": {
+   "hyp_majoritaire_ref_minoritaire": 333,
+   "ref_majoritaire": 152,
+   "contexte_rare": 265,
+   "aucune_majoritaire": 18
+  },
+  "erreurs_ton_ctc_seul": {
+   "hyp_majoritaire_ref_minoritaire": 323,
+   "ref_majoritaire": 203,
+   "contexte_rare": 279,
+   "aucune_majoritaire": 21
+  },
+  "erreurs_ton_corrigees_par_oracle": {
+   "hyp_majoritaire_ref_minoritaire": 137,
+   "ref_majoritaire": 94,
+   "contexte_rare": 130,
+   "aucune_majoritaire": 5
+  },
+  "pct_syllabes_correctes_ref_minoritaire": 3.9,
+  "proba_train_ton_ref_si_correct": 0.93,
+  "proba_train_ton_ref_si_erreur_ton": 0.338
+ },
+ "coherence_tons_references_train": {
+  "par_syllabe": {
+   "nɔ": {
+    "occurrences": 34855,
+    "tons": {
+     "": 22405,
+     "1": 12251,
+     "3": 199
+    },
+    "part_ton_majoritaire": 0.643,
+    "part_majoritaire_dans_contexte": 0.816
+   },
+   "e": {
+    "occurrences": 85207,
+    "tons": {
+     "1": 50880,
+     "": 24335,
+     "2": 9844,
+     "3": 147
+    },
+    "part_ton_majoritaire": 0.597,
+    "part_majoritaire_dans_contexte": 0.824
+   },
+   "lɔ": {
+    "occurrences": 14478,
+    "tons": {
+     "": 10943,
+     "1": 3394,
+     "3": 141
+    },
+    "part_ton_majoritaire": 0.756,
+    "part_majoritaire_dans_contexte": 0.791
+   },
+   "nɛ": {
+    "occurrences": 9985,
+    "tons": {
+     "1": 4813,
+     "": 4389,
+     "3": 783
+    },
+    "part_ton_majoritaire": 0.482,
+    "part_majoritaire_dans_contexte": 0.824
+   },
+   "bo": {
+    "occurrences": 23623,
+    "tons": {
+     "1": 17816,
+     "": 5727,
+     "3": 79,
+     "2": 1
+    },
+    "part_ton_majoritaire": 0.754,
+    "part_majoritaire_dans_contexte": 0.848
+   },
+   "ɔ": {
+    "occurrences": 56700,
+    "tons": {
+     "1": 55262,
+     "": 1437,
+     "11": 1
+    },
+    "part_ton_majoritaire": 0.975,
+    "part_majoritaire_dans_contexte": 0.981
+   },
+   "a": {
+    "occurrences": 77844,
+    "tons": {
+     "": 71665,
+     "3": 5721,
+     "1": 442,
+     "2": 16
+    },
+    "part_ton_majoritaire": 0.921,
+    "part_majoritaire_dans_contexte": 0.961
+   },
+   "mi": {
+    "occurrences": 27730,
+    "tons": {
+     "3": 10993,
+     "": 10531,
+     "2": 4833,
+     "1": 1373
+    },
+    "part_ton_majoritaire": 0.396,
+    "part_majoritaire_dans_contexte": 0.763
+   },
+   "na": {
+    "occurrences": 29927,
+    "tons": {
+     "1": 21813,
+     "3": 4769,
+     "": 3341,
+     "2": 4
+    },
+    "part_ton_majoritaire": 0.729,
+    "part_majoritaire_dans_contexte": 0.884
+   },
+   "yi": {
+    "occurrences": 20305,
+    "tons": {
+     "": 11695,
+     "1": 5216,
+     "3": 3378,
+     "2": 16
+    },
+    "part_ton_majoritaire": 0.576,
+    "part_majoritaire_dans_contexte": 0.885
+   },
+   "do": {
+    "occurrences": 24365,
+    "tons": {
+     "1": 18007,
+     "": 5810,
+     "3": 546,
+     "2": 2
+    },
+    "part_ton_majoritaire": 0.739,
+    "part_majoritaire_dans_contexte": 0.962
+   },
+   "ma": {
+    "occurrences": 17259,
+    "tons": {
+     "": 14088,
+     "1": 2623,
+     "3": 547,
+     "2": 1
+    },
+    "part_ton_majoritaire": 0.816,
+    "part_majoritaire_dans_contexte": 0.951
+   },
+   "wɛ": {
+    "occurrences": 25572,
+    "tons": {
+     "": 24990,
+     "1": 570,
+     "3": 12
+    },
+    "part_ton_majoritaire": 0.977,
+    "part_majoritaire_dans_contexte": 0.98
+   },
+   "ka": {
+    "occurrences": 12681,
+    "tons": {
+     "1": 7659,
+     "": 5021,
+     "3": 1
+    },
+    "part_ton_majoritaire": 0.604,
+    "part_majoritaire_dans_contexte": 0.866
+   },
+   "ɛ": {
+    "occurrences": 35962,
+    "tons": {
+     "": 35635,
+     "1": 326,
+     "3": 1
+    },
+    "part_ton_majoritaire": 0.991,
+    "part_majoritaire_dans_contexte": 0.995
+   }
+  },
+  "toutes_syllabes_part_majoritaire_dans_contexte": 0.9388,
+  "couverture_contextes_5plus": 0.816
+ },
+ "exemples_une_edition": [
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "nɛ",
+    "nɛ1"
+   ],
+   "dcomb": -0.335,
+   "dac": -0.064,
+   "dlm": -0.131
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "a",
+    "a3"
+   ],
+   "dcomb": -3.823,
+   "dac": -2.191,
+   "dlm": -0.614
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "lettres",
+    "vɔ1",
+    "vɛ1"
+   ],
+   "dcomb": -0.553,
+   "dac": -1.061,
+   "dlm": 0.563
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "se",
+    "se1"
+   ],
+   "dcomb": -2.228,
+   "dac": -1.126,
+   "dlm": -1.086
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "suppression",
+    "ɔ1",
+    null
+   ],
+   "dcomb": -0.557,
+   "dac": -1.557,
+   "dlm": 0.218
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "gbe1",
+    "gbe"
+   ],
+   "dcomb": -2.556,
+   "dac": 0.77,
+   "dlm": -3.333
+  },
+  {
+   "id": "bib_013816",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "lettres",
+    "wa",
+    "a"
+   ],
+   "dcomb": -3.187,
+   "dac": -3.163,
+   "dlm": 0.0
+  },
+  {
+   "id": "bib_014156",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "wa",
+    "wa1"
+   ],
+   "dcomb": -1.304,
+   "dac": -1.304,
+   "dlm": 0.0
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "ɛ1",
+    "ɛ"
+   ],
+   "dcomb": -0.432,
+   "dac": -0.659,
+   "dlm": 0.224
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "ɖo",
+    "ɖo1"
+   ],
+   "dcomb": -5.899,
+   "dac": -3.466,
+   "dlm": -2.302
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "lettres",
+    "ɖo1",
+    "do1"
+   ],
+   "dcomb": -3.777,
+   "dac": -0.188,
+   "dlm": -3.59
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "nɔ",
+    "nɔ1"
+   ],
+   "dcomb": -0.32,
+   "dac": -0.71,
+   "dlm": 0.403
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "dɔn1",
+    "dɔn"
+   ],
+   "dcomb": -4.436,
+   "dac": -0.629,
+   "dlm": -3.811
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "xwe",
+    "xwe1"
+   ],
+   "dcomb": -0.324,
+   "dac": -0.318,
+   "dlm": 0.0
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "mi2",
+    "mi"
+   ],
+   "dcomb": -0.163,
+   "dac": -1.187,
+   "dlm": 1.024
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "wa3",
+    "wa"
+   ],
+   "dcomb": -1.766,
+   "dac": -0.732,
+   "dlm": -0.565
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "lettres",
+    "xo",
+    "xu"
+   ],
+   "dcomb": -0.297,
+   "dac": -0.156,
+   "dlm": -0.141
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "nyin",
+    "nyin1"
+   ],
+   "dcomb": -1.356,
+   "dac": -1.337,
+   "dlm": 0.318
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "ɛ",
+    "ɛ1"
+   ],
+   "dcomb": -4.638,
+   "dac": -0.714,
+   "dlm": -3.448
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "bo1",
+    "bo"
+   ],
+   "dcomb": -1.849,
+   "dac": 1.866,
+   "dlm": -3.818
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "nɛ",
+    "nɛ1"
+   ],
+   "dcomb": -0.444,
+   "dac": -0.522,
+   "dlm": 0.08
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "lɔ",
+    "lɔ1"
+   ],
+   "dcomb": -2.666,
+   "dac": -1.453,
+   "dlm": -1.166
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "ɖo1",
+    "ɖo"
+   ],
+   "dcomb": -0.192,
+   "dac": -0.878,
+   "dlm": 0.683
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "nɛ",
+    "nɛ1"
+   ],
+   "dcomb": -0.496,
+   "dac": -0.577,
+   "dlm": 0.08
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "yi",
+    "yi1"
+   ],
+   "dcomb": -2.474,
+   "dac": 0.35,
+   "dlm": -2.738
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "na",
+    "na3"
+   ],
+   "dcomb": -0.829,
+   "dac": 0.748,
+   "dlm": -1.579
+  },
+  {
+   "id": "bib_014290",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "tɔn1",
+    "tɔn"
+   ],
+   "dcomb": -3.343,
+   "dac": -2.72,
+   "dlm": -0.624
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "yi1",
+    "yi"
+   ],
+   "dcomb": -1.283,
+   "dac": -1.689,
+   "dlm": 0.428
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "lettres",
+    "ɔ1",
+    "o1"
+   ],
+   "dcomb": -2.422,
+   "dac": 0.374,
+   "dlm": -2.638
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "tɔn",
+    "tɔn1"
+   ],
+   "dcomb": -0.559,
+   "dac": -0.652,
+   "dlm": 0.097
+  },
+  {
+   "id": "bib_013858",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "ba",
+    "ba1"
+   ],
+   "dcomb": -4.627,
+   "dac": -4.576,
+   "dlm": 0.0
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "insertion",
+    null,
+    "e1"
+   ],
+   "dcomb": -2.676,
+   "dac": 2.565,
+   "dlm": -5.235
+  },
+  {
+   "id": "bib_014346",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "lettres",
+    "e",
+    "we"
+   ],
+   "dcomb": -0.806,
+   "dac": -0.112,
+   "dlm": -0.684
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "da",
+    "da1"
+   ],
+   "dcomb": -1.177,
+   "dac": -0.92,
+   "dlm": -0.247
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "ji1",
+    "ji"
+   ],
+   "dcomb": -6.796,
+   "dac": -1.519,
+   "dlm": -5.277
+  },
+  {
+   "id": "bib_013770",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "va",
+    "va1"
+   ],
+   "dcomb": -2.597,
+   "dac": -4.146,
+   "dlm": 2.554
+  },
+  {
+   "id": "bib_014437",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "ton",
+    "ka1",
+    "ka"
+   ],
+   "dcomb": -1.619,
+   "dac": -2.75,
+   "dlm": 1.131
+  },
+  {
+   "id": "bib_013760",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "lettres",
+    "ɔ1",
+    "yɔ1"
+   ],
+   "dcomb": -2.428,
+   "dac": -1.537,
+   "dlm": 0.0
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "insertion",
+    null,
+    "s"
+   ],
+   "dcomb": -0.962,
+   "dac": -1.21,
+   "dlm": 0.256
+  },
+  {
+   "id": "<clip>",
+   "ref": "<redacted>",
+   "top": "<redacted>",
+   "orc": "<redacted>",
+   "edit": [
+    "insertion",
+    null,
+    "sɛ1"
+   ],
+   "dcomb": -0.41,
+   "dac": 0.169,
+   "dlm": 0.502
+  }
+ ],
+ "duree_s": 8
+}

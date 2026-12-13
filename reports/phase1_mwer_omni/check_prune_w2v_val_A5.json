@@ -1,0 +1,31 @@
+{
+ "tag": "w2v_val_A5",
+ "decode": {
+  "general": 0.10837,
+  "religieux": 0.03846,
+  "composite": 0.1276
+ },
+ "beams_sans_elagage_top1": {
+  "general": 0.10833,
+  "religieux": 0.03817,
+  "composite": 0.12742
+ },
+ "beams_avec_elagage_top1": {
+  "general": 0.10837,
+  "religieux": 0.03846,
+  "composite": 0.1276
+ },
+ "oracle16_sans_elagage": {
+  "general": 0.07763,
+  "religieux": 0.02412,
+  "composite": 0.08969
+ },
+ "oracle16_avec_elagage": {
+  "general": 0.09285,
+  "religieux": 0.03382,
+  "composite": 0.10976
+ },
+ "distinctes_sans_elagage": 13.48,
+ "distinctes_avec_elagage": 7.28,
+ "pct_top1_elague_egal_decode": 100.0
+}

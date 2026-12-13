@@ -1,0 +1,23 @@
+indicateur;omniasr_b1u;w2v_bert
+glouton_val_composite;0.2017;0.1476
+faisceau_sans_kenlm_val;0.1997;0.1456
+kenlm_decodage_soumis_val;0.1522;0.1276
+reglage_kenlm;A_4 a0.8 b1.0;A_5 a0.5 b0.5
+oracle16_sans_kenlm_val;0.1504;0.1043
+oracle16_avec_kenlm_val;0.1197;0.0897
+marge_oracle16_vs_decodage_soumis;0.0325 (21.4%);0.0379 (29.7%)
+marge_oracle16_liste_elaguee;0.0144 (9.4%);0.0178 (14.0%)
+oracle16_echantillonne_val;0.1630;0.1146
+mbr16_sans_reference_avec_kenlm;0.1566;0.1274
+glouton_train;0.1345;0.0896
+marge_oracle16_train_sans_kenlm;0.0446 (33.7%);0.0331 (37.4%)
+kenlm_top1_train_fuite;0.0605;0.0489
+hyp_distinctes_A_S_B_val;24.8/14.6/11.1;22.1/13.3/13.5
+hyp_distinctes_B_train;6.1;8.0
+spearman_poids_erreur_A_S_B_C;-0.29/-0.55/-0.30/-0.38;-0.29/-0.57/-0.37/-0.40
+masse_meilleures_A_S_B_C;0.27/0.50/0.40/0.50;0.36/0.54/0.41/0.47
+erreurs_general_ins_sup_sub;1.87/3.28/8.65 %;1.41/2.41/7.13 %
+erreurs_ton_seul_general;3.91 %;3.49 %
+erreurs_hors_ton_general;9.89 %;7.46 %
+corrigeable_oracle16_general_ton_autres;1.35/1.24 %;1.54/1.39 %
+score_public_systeme;0.0931 (b1u_full);0.0800 (w2v_full)

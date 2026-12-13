@@ -1,0 +1,83 @@
+# Corpus SSL FonW2V v2 (usage interne) : v1 + livre 2SA reserve a la validation religieuse. Les transcriptions ne sont jamais lues.
+version: corpus_v2
+seed: 42
+sample_rate: 16000
+output_dir: /workspace/fonw2v/corpus_v2
+workers: 14
+
+sources:   # ordre = priorite en cas de doublon
+  - name: zindi_reliable
+    csv: /workspace/zindi/data/Train_reliable.csv
+    audio_root: /workspace/zindi/data
+    licence: "Zindi Fongbe : confidentiel, usage limite a la competition"
+    group: speaker_id
+    exclude: [{column: recommended_validation, equals: "1"}]
+  - name: zindi_religious
+    csv: /workspace/zindi/data/Train_religious.csv
+    audio_root: /workspace/zindi/data
+    licence: "Zindi Fongbe : confidentiel, usage limite a la competition"
+    group: book            # un seul lecteur : regroupement par livre
+    group_prefix: "religieux_livre:"
+    exclude: [{column: book, equals: JDG}]
+  - name: zindi_uncertain
+    csv: /workspace/zindi/data/Train_uncertain.csv
+    audio_root: /workspace/zindi/data
+    licence: "Zindi Fongbe : confidentiel, usage limite a la competition"
+    group: speaker_id
+  - name: jml_transcribed
+    csv: /workspace/zindi/diag_jml/jml_extra.csv
+    audio_root: ""
+    licence: "JML-fon-speech-v1 : CC-BY-SA-4.0"
+    group: speaker_id
+    upstream_filter: "clips JML transcrits hors Zindi retenus lors de l'ajout JML (14 179 sur 15 080) ; exclusions FonW2V reappliquees"
+  - name: jml_untranscribed
+    csv: /workspace/zindi/diag_jmlpl/unt_candidates.csv
+    audio_root: ""
+    licence: "JML-fon-speech-v1 : CC-BY-SA-4.0"
+    group: speaker_id
+    upstream_filter: "95 678 -> 88 488 clips (2 recouvrements Zindi, 7 188 voix de validation, aucun doublon du test) ; exclusions FonW2V reappliquees"
+
+protected:   # benchmarks ASR : jamais dans le corpus SSL, meme sans transcription
+  - {name: zindi_test, csv: /workspace/zindi/data/Test.csv, audio_root: /workspace/zindi/data}
+  - {name: zindi_validation_generale, csv: /workspace/zindi/data/Train_reliable.csv, audio_root: /workspace/zindi/data, only: {column: recommended_validation, equals: "1"}}
+  - {name: zindi_validation_religieuse, csv: /workspace/zindi/data/Train_religious.csv, audio_root: /workspace/zindi/data, only: {column: book, equals: JDG}}
+  - {name: val_check, csv: /workspace/zindi/val_check.csv, audio_root: /workspace/zindi/data}
+
+validation_speakers_from: {csv: /workspace/zindi/data/Train_reliable.csv, column: recommended_validation, equals: "1"}
+
+vad:   # VAD par energie, trames de 20 ms
+  min_margin_db: 6.0
+  rel_margin: 0.3
+  max_gap_frames: 10
+  min_speech_frames: 3
+
+qc:
+  min_clip_sec: 1.0
+  silent_peak_db: -55.0
+  min_speech_ratio: 0.15
+  low_snr_db: 6.0          # drapeau
+  noise_flatness: 0.5      # drapeau
+  low_modulation: 0.15     # drapeau (musique ou bruit sans debit syllabique)
+  clipping_ratio: 0.001    # drapeau
+  dc_offset: 0.05          # drapeau
+  drop_flags: []           # drapeaux qui excluent ; vide par defaut
+
+segment:
+  trim_margin_s: 0.3
+  min_sec: 2.0
+  target_min_sec: 3.0
+  target_max_sec: 15.0
+  max_sec: 20.0
+
+dedup:
+  near_dup_corr: 0.95
+
+split:
+  ratios: {train: 0.95, valid: 0.03, holdout: 0.02}
+  max_group_frac: 0.5
+  force_groups:
+    "religieux_livre:2SA": valid
+
+report:
+  hours_per_step: 0.4
+  steps: [1000, 3000, 5000, 10000, 20000]

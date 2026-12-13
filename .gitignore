@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pt
+*.bin
+*.safetensors
+*.wav
+*.flac
+*.npy
+*.pkl
+.venv/
+

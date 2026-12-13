@@ -1,0 +1,1467 @@
+{
+ "mode": "reglage_1000_test_independant",
+ "clips": 3590,
+ "decomposition": {
+  "paires": {
+   "toutes": 26369,
+   "1_ton": 10063,
+   "1_ton_bonne_minoritaire": 1834,
+   "1_ton_bonne_majoritaire": 5080,
+   "1_autre": 5061,
+   "2": 8121,
+   "3+": 3124
+  },
+  "alternative_meilleure_pct": {
+   "toutes": 21.1,
+   "1_ton": 18.8,
+   "1_ton_bonne_minoritaire": 47.5,
+   "1_ton_bonne_majoritaire": 8.3,
+   "1_autre": 20.5,
+   "2": 20.8,
+   "3+": 30.4
+  },
+  "prefixe_ecart_max_abs": {
+   "a": 0.0,
+   "s": 1e-05,
+   "p": 1e-05
+  },
+  "precision_bon_choix_pct": {
+   "audio.mod": {
+    "toutes": 63.0,
+    "1_ton": 53.2,
+    "1_ton_bonne_minoritaire": 50.8,
+    "1_ton_bonne_majoritaire": 53.8,
+    "1_autre": 66.7,
+    "2": 71.9,
+    "3+": 65.2
+   },
+   "audio.suf": {
+    "toutes": 61.5,
+    "1_ton": 63.0,
+    "1_ton_bonne_minoritaire": 55.2,
+    "1_ton_bonne_majoritaire": 65.2,
+    "1_autre": 65.6,
+    "2": 60.0,
+    "3+": 54.2
+   },
+   "audio.eos": {
+    "toutes": 57.5,
+    "1_ton": 56.6,
+    "1_ton_bonne_minoritaire": 52.3,
+    "1_ton_bonne_majoritaire": 59.1,
+    "1_autre": 59.3,
+    "2": 57.8,
+    "3+": 56.4
+   },
+   "audio.modsuf": {
+    "toutes": 76.0,
+    "1_ton": 77.7,
+    "1_ton_bonne_minoritaire": 55.8,
+    "1_ton_bonne_majoritaire": 85.1,
+    "1_autre": 77.2,
+    "2": 76.2,
+    "3+": 67.8
+   },
+   "audio.tot": {
+    "toutes": 77.8,
+    "1_ton": 80.7,
+    "1_ton_bonne_minoritaire": 56.1,
+    "1_ton_bonne_majoritaire": 89.8,
+    "1_autre": 78.7,
+    "2": 77.2,
+    "3+": 68.6
+   },
+   "silence.mod": {
+    "toutes": 53.3,
+    "1_ton": 49.5,
+    "1_ton_bonne_minoritaire": 46.0,
+    "1_ton_bonne_majoritaire": 51.5,
+    "1_autre": 51.7,
+    "2": 58.5,
+    "3+": 55.0
+   },
+   "silence.suf": {
+    "toutes": 60.2,
+    "1_ton": 62.3,
+    "1_ton_bonne_minoritaire": 48.4,
+    "1_ton_bonne_majoritaire": 68.2,
+    "1_autre": 61.1,
+    "2": 59.5,
+    "3+": 54.2
+   },
+   "silence.eos": {
+    "toutes": 53.9,
+    "1_ton": 53.2,
+    "1_ton_bonne_minoritaire": 48.2,
+    "1_ton_bonne_majoritaire": 55.8,
+    "1_autre": 55.2,
+    "2": 54.5,
+    "3+": 52.5
+   },
+   "silence.modsuf": {
+    "toutes": 63.9,
+    "1_ton": 67.8,
+    "1_ton_bonne_minoritaire": 44.3,
+    "1_ton_bonne_majoritaire": 78.3,
+    "1_autre": 61.3,
+    "2": 63.2,
+    "3+": 57.5
+   },
+   "silence.tot": {
+    "toutes": 65.5,
+    "1_ton": 70.3,
+    "1_ton_bonne_minoritaire": 43.6,
+    "1_ton_bonne_majoritaire": 82.4,
+    "1_autre": 62.3,
+    "2": 64.1,
+    "3+": 58.3
+   },
+   "audio_permute.mod": {
+    "toutes": 52.7,
+    "1_ton": 49.1,
+    "1_ton_bonne_minoritaire": 44.9,
+    "1_ton_bonne_majoritaire": 51.3,
+    "1_autre": 51.1,
+    "2": 57.9,
+    "3+": 52.9
+   },
+   "audio_permute.suf": {
+    "toutes": 59.3,
+    "1_ton": 61.9,
+    "1_ton_bonne_minoritaire": 47.8,
+    "1_ton_bonne_majoritaire": 67.6,
+    "1_autre": 60.1,
+    "2": 57.6,
+    "3+": 54.1
+   },
+   "audio_permute.eos": {
+    "toutes": 54.4,
+    "1_ton": 53.6,
+    "1_ton_bonne_minoritaire": 49.3,
+    "1_ton_bonne_majoritaire": 55.0,
+    "1_autre": 56.3,
+    "2": 54.5,
+    "3+": 53.5
+   },
+   "audio_permute.modsuf": {
+    "toutes": 63.1,
+    "1_ton": 67.3,
+    "1_ton_bonne_minoritaire": 44.1,
+    "1_ton_bonne_majoritaire": 76.6,
+    "1_autre": 59.9,
+    "2": 62.6,
+    "3+": 55.6
+   },
+   "audio_permute.tot": {
+    "toutes": 64.5,
+    "1_ton": 69.6,
+    "1_ton_bonne_minoritaire": 43.5,
+    "1_ton_bonne_majoritaire": 80.5,
+    "1_autre": 61.4,
+    "2": 63.5,
+    "3+": 55.7
+   },
+   "acoustique_audio_moins_silence.mod": {
+    "toutes": 64.0,
+    "1_ton": 64.4,
+    "1_ton_bonne_minoritaire": 65.2,
+    "1_ton_bonne_majoritaire": 61.1,
+    "1_autre": 70.4,
+    "2": 61.8,
+    "3+": 57.8
+   },
+   "acoustique_audio_moins_silence.suf": {
+    "toutes": 50.7,
+    "1_ton": 51.0,
+    "1_ton_bonne_minoritaire": 55.2,
+    "1_ton_bonne_majoritaire": 46.7,
+    "1_autre": 50.8,
+    "2": 49.9,
+    "3+": 51.9
+   },
+   "acoustique_audio_moins_silence.eos": {
+    "toutes": 48.7,
+    "1_ton": 48.6,
+    "1_ton_bonne_minoritaire": 52.3,
+    "1_ton_bonne_majoritaire": 46.9,
+    "1_autre": 47.9,
+    "2": 48.8,
+    "3+": 50.3
+   },
+   "acoustique_audio_moins_silence.modsuf": {
+    "toutes": 61.3,
+    "1_ton": 60.6,
+    "1_ton_bonne_minoritaire": 63.4,
+    "1_ton_bonne_majoritaire": 55.2,
+    "1_autre": 66.3,
+    "2": 60.5,
+    "3+": 57.7
+   },
+   "acoustique_audio_moins_silence.tot": {
+    "toutes": 60.7,
+    "1_ton": 59.6,
+    "1_ton_bonne_minoritaire": 63.0,
+    "1_ton_bonne_majoritaire": 53.8,
+    "1_autre": 65.8,
+    "2": 60.2,
+    "3+": 57.2
+   },
+   "ctc_exact": {
+    "toutes": 75.2,
+    "1_ton": 79.6,
+    "1_ton_bonne_minoritaire": 56.1,
+    "1_ton_bonne_majoritaire": 88.3,
+    "1_autre": 74.3,
+    "2": 74.6,
+    "3+": 64.0
+   },
+   "kenlm": {
+    "toutes": 69.3,
+    "1_ton": 74.5,
+    "1_ton_bonne_minoritaire": 43.9,
+    "1_ton_bonne_majoritaire": 87.0,
+    "1_autre": 66.2,
+    "2": 68.4,
+    "3+": 59.7
+   },
+   "fusion_faisceau_production": {
+    "toutes": 78.9,
+    "1_ton": 81.2,
+    "1_ton_bonne_minoritaire": 52.5,
+    "1_ton_bonne_majoritaire": 91.7,
+    "1_autre": 79.5,
+    "2": 79.2,
+    "3+": 69.6
+   }
+  },
+  "contribution_moyenne_vers_bonne_hyp_nats": {
+   "audio.mod": {
+    "toutes": 2.90977,
+    "1_ton": 2.11343,
+    "1_ton_bonne_minoritaire": 0.75085,
+    "1_ton_bonne_majoritaire": 2.37988,
+    "1_autre": 3.47427,
+    "2": 3.51835,
+    "3+": 2.97838
+   },
+   "audio.suf": {
+    "toutes": 1.46956,
+    "1_ton": 1.69116,
+    "1_ton_bonne_minoritaire": 0.427,
+    "1_ton_bonne_majoritaire": 2.01414,
+    "1_autre": 1.78636,
+    "2": 1.23815,
+    "3+": 0.84412
+   },
+   "audio.eos": {
+    "toutes": 0.35436,
+    "1_ton": 0.26035,
+    "1_ton_bonne_minoritaire": 0.05911,
+    "1_ton_bonne_majoritaire": 0.3932,
+    "1_autre": 0.40037,
+    "2": 0.44176,
+    "3+": 0.35544
+   },
+   "audio.modsuf": {
+    "toutes": 4.37933,
+    "1_ton": 3.80459,
+    "1_ton_bonne_minoritaire": 1.17786,
+    "1_ton_bonne_majoritaire": 4.39402,
+    "1_autre": 5.26063,
+    "2": 4.7565,
+    "3+": 3.82249
+   },
+   "audio.tot": {
+    "toutes": 4.73369,
+    "1_ton": 4.06494,
+    "1_ton_bonne_minoritaire": 1.23696,
+    "1_ton_bonne_majoritaire": 4.78722,
+    "1_autre": 5.661,
+    "2": 5.19827,
+    "3+": 4.17793
+   },
+   "silence.mod": {
+    "toutes": 0.97571,
+    "1_ton": 0.88968,
+    "1_ton_bonne_minoritaire": -0.54577,
+    "1_ton_bonne_majoritaire": 1.53239,
+    "1_autre": 0.5956,
+    "2": 1.2537,
+    "3+": 1.146
+   },
+   "silence.suf": {
+    "toutes": 1.2487,
+    "1_ton": 1.46673,
+    "1_ton_bonne_minoritaire": -0.13627,
+    "1_ton_bonne_majoritaire": 2.20883,
+    "1_autre": 1.4973,
+    "2": 1.0808,
+    "3+": 0.58011
+   },
+   "silence.eos": {
+    "toutes": 0.28668,
+    "1_ton": 0.25126,
+    "1_ton_bonne_minoritaire": -0.00912,
+    "1_ton_bonne_majoritaire": 0.38916,
+    "1_autre": 0.34053,
+    "2": 0.31797,
+    "3+": 0.23221
+   },
+   "silence.modsuf": {
+    "toutes": 2.22442,
+    "1_ton": 2.35641,
+    "1_ton_bonne_minoritaire": -0.68204,
+    "1_ton_bonne_majoritaire": 3.74122,
+    "1_autre": 2.0929,
+    "2": 2.3345,
+    "3+": 1.72611
+   },
+   "silence.tot": {
+    "toutes": 2.5111,
+    "1_ton": 2.60767,
+    "1_ton_bonne_minoritaire": -0.69116,
+    "1_ton_bonne_majoritaire": 4.13038,
+    "1_autre": 2.43344,
+    "2": 2.65248,
+    "3+": 1.95831
+   },
+   "audio_permute.mod": {
+    "toutes": 0.85572,
+    "1_ton": 0.9219,
+    "1_ton_bonne_minoritaire": -0.60606,
+    "1_ton_bonne_majoritaire": 1.56622,
+    "1_autre": 0.42273,
+    "2": 1.20321,
+    "3+": 0.44063
+   },
+   "audio_permute.suf": {
+    "toutes": 1.28716,
+    "1_ton": 1.61102,
+    "1_ton_bonne_minoritaire": -0.23707,
+    "1_ton_bonne_majoritaire": 2.42993,
+    "1_autre": 1.51426,
+    "2": 1.0452,
+    "3+": 0.50504
+   },
+   "audio_permute.eos": {
+    "toutes": 0.33387,
+    "1_ton": 0.31375,
+    "1_ton_bonne_minoritaire": -0.01707,
+    "1_ton_bonne_majoritaire": 0.49092,
+    "1_autre": 0.38227,
+    "2": 0.37272,
+    "3+": 0.21927
+   },
+   "audio_permute.modsuf": {
+    "toutes": 2.14288,
+    "1_ton": 2.53292,
+    "1_ton_bonne_minoritaire": -0.84313,
+    "1_ton_bonne_majoritaire": 3.99615,
+    "1_autre": 1.93699,
+    "2": 2.24841,
+    "3+": 0.94567
+   },
+   "audio_permute.tot": {
+    "toutes": 2.47675,
+    "1_ton": 2.84667,
+    "1_ton_bonne_minoritaire": -0.8602,
+    "1_ton_bonne_majoritaire": 4.48707,
+    "1_autre": 2.31927,
+    "2": 2.62113,
+    "3+": 1.16494
+   },
+   "acoustique_audio_moins_silence.mod": {
+    "toutes": 1.93406,
+    "1_ton": 1.22375,
+    "1_ton_bonne_minoritaire": 1.29663,
+    "1_ton_bonne_majoritaire": 0.84749,
+    "1_autre": 2.87867,
+    "2": 2.26465,
+    "3+": 1.83238
+   },
+   "acoustique_audio_moins_silence.suf": {
+    "toutes": 0.22086,
+    "1_ton": 0.22443,
+    "1_ton_bonne_minoritaire": 0.56327,
+    "1_ton_bonne_majoritaire": -0.19469,
+    "1_autre": 0.28906,
+    "2": 0.15735,
+    "3+": 0.26401
+   },
+   "acoustique_audio_moins_silence.eos": {
+    "toutes": 0.06767,
+    "1_ton": 0.00909,
+    "1_ton_bonne_minoritaire": 0.06823,
+    "1_ton_bonne_majoritaire": 0.00404,
+    "1_autre": 0.05983,
+    "2": 0.12379,
+    "3+": 0.12323
+   },
+   "acoustique_audio_moins_silence.modsuf": {
+    "toutes": 2.15492,
+    "1_ton": 1.44818,
+    "1_ton_bonne_minoritaire": 1.8599,
+    "1_ton_bonne_majoritaire": 0.6528,
+    "1_autre": 3.16773,
+    "2": 2.422,
+    "3+": 2.09639
+   },
+   "acoustique_audio_moins_silence.tot": {
+    "toutes": 2.22259,
+    "1_ton": 1.45726,
+    "1_ton_bonne_minoritaire": 1.92813,
+    "1_ton_bonne_majoritaire": 0.65684,
+    "1_autre": 3.22756,
+    "2": 2.54579,
+    "3+": 2.21962
+   }
+  },
+  "controles_longueur_tokenisation": {
+   "pct_paires_meme_nb_jetons_zone_modifiee": {
+    "toutes": 14.1,
+    "1_ton": 2.7,
+    "1_ton_bonne_minoritaire": 3.6,
+    "1_ton_bonne_majoritaire": 2.2,
+    "1_autre": 25.7,
+    "2": 21.4,
+    "3+": 13.5
+   },
+   "pct_paires_meme_longueur_totale": {
+    "toutes": 14.1,
+    "1_ton": 2.7,
+    "1_ton_bonne_minoritaire": 3.6,
+    "1_ton_bonne_majoritaire": 2.2,
+    "1_autre": 25.7,
+    "2": 21.4,
+    "3+": 13.5
+   },
+   "pct_paires_avec_suffixe_commun": {
+    "toutes": 88.5,
+    "1_ton": 92.9,
+    "1_ton_bonne_minoritaire": 93.5,
+    "1_ton_bonne_majoritaire": 91.1,
+    "1_autre": 91.6,
+    "2": 85.9,
+    "3+": 76.1
+   },
+   "precision_si_meme_nb_jetons_modifies": {
+    "a_tot": {
+     "toutes": 79.0,
+     "1_ton": 73.0,
+     "1_ton_bonne_minoritaire": 65.2,
+     "1_ton_bonne_majoritaire": 78.6,
+     "1_autre": 82.0,
+     "2": 78.8,
+     "3+": 74.2
+    },
+    "a_mod": {
+     "toutes": 74.5,
+     "1_ton": 71.2,
+     "1_ton_bonne_minoritaire": 65.2,
+     "1_ton_bonne_majoritaire": 73.2,
+     "1_autre": 78.7,
+     "2": 72.9,
+     "3+": 70.4
+    },
+    "a_suf": {
+     "toutes": 61.6,
+     "1_ton": 58.1,
+     "1_ton_bonne_minoritaire": 52.3,
+     "1_ton_bonne_majoritaire": 58.0,
+     "1_autre": 69.8,
+     "2": 58.2,
+     "3+": 52.7
+    },
+    "s_tot": {
+     "toutes": 65.1,
+     "1_ton": 65.5,
+     "1_ton_bonne_minoritaire": 59.1,
+     "1_ton_bonne_majoritaire": 75.9,
+     "1_autre": 66.6,
+     "2": 65.2,
+     "3+": 59.2
+    },
+    "ac_tot": {
+     "toutes": 62.5,
+     "1_ton": 50.2,
+     "1_ton_bonne_minoritaire": 47.0,
+     "1_ton_bonne_majoritaire": 42.0,
+     "1_autre": 68.1,
+     "2": 60.7,
+     "3+": 60.7
+    },
+    "dcomb": {
+     "toutes": 80.7,
+     "1_ton": 73.8,
+     "1_ton_bonne_minoritaire": 63.6,
+     "1_ton_bonne_majoritaire": 83.9,
+     "1_autre": 83.1,
+     "2": 81.1,
+     "3+": 76.1
+    }
+   },
+   "precision_si_meme_longueur_totale": {
+    "a_tot": {
+     "toutes": 79.0,
+     "1_ton": 73.0,
+     "1_ton_bonne_minoritaire": 65.2,
+     "1_ton_bonne_majoritaire": 78.6,
+     "1_autre": 82.0,
+     "2": 78.8,
+     "3+": 74.2
+    },
+    "a_mod": {
+     "toutes": 74.5,
+     "1_ton": 71.2,
+     "1_ton_bonne_minoritaire": 65.2,
+     "1_ton_bonne_majoritaire": 73.2,
+     "1_autre": 78.7,
+     "2": 72.9,
+     "3+": 70.4
+    },
+    "a_suf": {
+     "toutes": 61.6,
+     "1_ton": 58.1,
+     "1_ton_bonne_minoritaire": 52.3,
+     "1_ton_bonne_majoritaire": 58.0,
+     "1_autre": 69.8,
+     "2": 58.2,
+     "3+": 52.7
+    },
+    "s_tot": {
+     "toutes": 65.1,
+     "1_ton": 65.5,
+     "1_ton_bonne_minoritaire": 59.1,
+     "1_ton_bonne_majoritaire": 75.9,
+     "1_autre": 66.6,
+     "2": 65.2,
+     "3+": 59.2
+    },
+    "ac_tot": {
+     "toutes": 62.5,
+     "1_ton": 50.2,
+     "1_ton_bonne_minoritaire": 47.0,
+     "1_ton_bonne_majoritaire": 42.0,
+     "1_autre": 68.1,
+     "2": 60.7,
+     "3+": 60.7
+    },
+    "dcomb": {
+     "toutes": 80.7,
+     "1_ton": 73.8,
+     "1_ton_bonne_minoritaire": 63.6,
+     "1_ton_bonne_majoritaire": 83.9,
+     "1_autre": 83.1,
+     "2": 81.1,
+     "3+": 76.1
+    }
+   },
+   "precision_si_longueur_differente": {
+    "a_tot": {
+     "toutes": 77.6,
+     "1_ton": 80.9,
+     "1_ton_bonne_minoritaire": 55.8,
+     "1_ton_bonne_majoritaire": 90.0,
+     "1_autre": 77.6,
+     "2": 76.8,
+     "3+": 67.7
+    },
+    "s_tot": {
+     "toutes": 65.5,
+     "1_ton": 70.5,
+     "1_ton_bonne_minoritaire": 43.0,
+     "1_ton_bonne_majoritaire": 82.6,
+     "1_autre": 60.8,
+     "2": 63.8,
+     "3+": 58.2
+    },
+    "ac_tot": {
+     "toutes": 60.4,
+     "1_ton": 59.9,
+     "1_ton_bonne_minoritaire": 63.6,
+     "1_ton_bonne_majoritaire": 54.1,
+     "1_autre": 65.0,
+     "2": 60.0,
+     "3+": 56.7
+    },
+    "dcomb": {
+     "toutes": 78.6,
+     "1_ton": 81.4,
+     "1_ton_bonne_minoritaire": 52.0,
+     "1_ton_bonne_majoritaire": 91.8,
+     "1_autre": 78.3,
+     "2": 78.7,
+     "3+": 68.5
+    }
+   }
+  },
+  "accord_signe_silence_acoustique_pct": {
+   "toutes": 38.2,
+   "1_ton": 39.9,
+   "1_ton_bonne_minoritaire": 30.3,
+   "1_ton_bonne_majoritaire": 40.3,
+   "1_autre": 38.1,
+   "2": 37.9,
+   "3+": 33.7
+  }
+ },
+ "reclassement": {
+  "P_production_16hyp": {
+   "_reference": {
+    "production": {
+     "general": 0.11414,
+     "religieux": 0.03877,
+     "composite": 0.13353
+    },
+    "oracle": {
+     "general": 0.0818,
+     "religieux": 0.02214,
+     "composite": 0.09287
+    },
+    "ecart_oracle": 0.04066
+   },
+   "controle_ctc_kenlm_reregle": {
+    "score": {
+     "general": 0.11402,
+     "religieux": 0.03846,
+     "composite": 0.13325
+    },
+    "delta_vs_production": -0.00028,
+    "bootstrap_vs_production": {
+     "delta_moy": -0.00029,
+     "ic95": [
+      -0.00085,
+      0.00032
+     ],
+     "p_aucun_gain": 0.168
+    },
+    "bootstrap_vs_controle": null,
+    "config": {
+     "a": 0.5,
+     "b": 0.5,
+     "feat": []
+    },
+    "choix_different_pct": 5.8,
+    "hyp_hors_production_pct": 0.0,
+    "part_ecart_oracle_pct": 0.7
+   },
+   "plus_whisper_audio": {
+    "score": {
+     "general": 0.11061,
+     "religieux": 0.03831,
+     "composite": 0.12976
+    },
+    "delta_vs_production": -0.00377,
+    "bootstrap_vs_production": {
+     "delta_moy": -0.0038,
+     "ic95": [
+      -0.0053,
+      -0.00231
+     ],
+     "p_aucun_gain": 0.0
+    },
+    "bootstrap_vs_controle": {
+     "delta_moy": -0.00351,
+     "ic95": [
+      -0.00495,
+      -0.00195
+     ],
+     "p_aucun_gain": 0.0
+    },
+    "config": {
+     "a": 0.25,
+     "b": 1.0,
+     "feat": [
+      [
+       "Wa",
+       0.5
+      ]
+     ]
+    },
+    "choix_different_pct": 35.9,
+    "hyp_hors_production_pct": 0.0,
+    "part_ecart_oracle_pct": 9.3
+   },
+   "plus_whisper_silence": {
+    "score": {
+     "general": 0.11357,
+     "religieux": 0.03886,
+     "composite": 0.133
+    },
+    "delta_vs_production": -0.00053,
+    "bootstrap_vs_production": {
+     "delta_moy": -0.00053,
+     "ic95": [
+      -0.00182,
+      0.00071
+     ],
+     "p_aucun_gain": 0.209
+    },
+    "bootstrap_vs_controle": {
+     "delta_moy": -0.00025,
+     "ic95": [
+      -0.00149,
+      0.00101
+     ],
+     "p_aucun_gain": 0.342
+    },
+    "config": {
+     "a": 0.25,
+     "b": 0.0,
+     "feat": [
+      [
+       "Ws",
+       0.1
+      ]
+     ]
+    },
+    "choix_different_pct": 25.4,
+    "hyp_hors_production_pct": 0.0,
+    "part_ecart_oracle_pct": 1.3
+   },
+   "plus_whisper_audio_permute": {
+    "score": {
+     "general": 0.11339,
+     "religieux": 0.03917,
+     "composite": 0.13298
+    },
+    "delta_vs_production": -0.00055,
+    "bootstrap_vs_production": {
+     "delta_moy": -0.00056,
+     "ic95": [
+      -0.00181,
+      0.00069
+     ],
+     "p_aucun_gain": 0.194
+    },
+    "bootstrap_vs_controle": {
+     "delta_moy": -0.00027,
+     "ic95": [
+      -0.00143,
+      0.00096
+     ],
+     "p_aucun_gain": 0.326
+    },
+    "config": {
+     "a": 0.25,
+     "b": 0.0,
+     "feat": [
+      [
+       "Wp",
+       0.05
+      ]
+     ]
+    },
+    "choix_different_pct": 23.6,
+    "hyp_hors_production_pct": 0.0,
+    "part_ecart_oracle_pct": 1.4
+   },
+   "plus_acoustique_audio_moins_silence": {
+    "score": {
+     "general": 0.11289,
+     "religieux": 0.03852,
+     "composite": 0.13215
+    },
+    "delta_vs_production": -0.00138,
+    "bootstrap_vs_production": {
+     "delta_moy": -0.00138,
+     "ic95": [
+      -0.00246,
+      -0.00035
+     ],
+     "p_aucun_gain": 0.006
+    },
+    "bootstrap_vs_controle": {
+     "delta_moy": -0.0011,
+     "ic95": [
+      -0.00206,
+      -8e-05
+     ],
+     "p_aucun_gain": 0.017
+    },
+    "config": {
+     "a": 0.5,
+     "b": 0.0,
+     "feat": [
+      [
+       "Wac",
+       0.1
+      ]
+     ]
+    },
+    "choix_different_pct": 18.9,
+    "hyp_hors_production_pct": 0.0,
+    "part_ecart_oracle_pct": 3.4
+   },
+   "plus_silence_et_acoustique_separes": {
+    "score": {
+     "general": 0.11061,
+     "religieux": 0.03831,
+     "composite": 0.12976
+    },
+    "delta_vs_production": -0.00377,
+    "bootstrap_vs_production": {
+     "delta_moy": -0.0038,
+     "ic95": [
+      -0.0053,
+      -0.00231
+     ],
+     "p_aucun_gain": 0.0
+    },
+    "bootstrap_vs_controle": {
+     "delta_moy": -0.00351,
+     "ic95": [
+      -0.00495,
+      -0.00195
+     ],
+     "p_aucun_gain": 0.0
+    },
+    "config": {
+     "a": 0.25,
+     "b": 1.0,
+     "feat": [
+      [
+       "Ws",
+       0.5
+      ],
+      [
+       "Wac",
+       0.5
+      ]
+     ]
+    },
+    "choix_different_pct": 35.9,
+    "hyp_hors_production_pct": 0.0,
+    "part_ecart_oracle_pct": 9.3
+   },
+   "score_faisceau_plus_audio": {
+    "score": {
+     "general": 0.10972,
+     "religieux": 0.03832,
+     "composite": 0.12888
+    },
+    "delta_vs_production": -0.00465,
+    "bootstrap_vs_production": {
+     "delta_moy": -0.00465,
+     "ic95": [
+      -0.00603,
+      -0.0033
+     ],
+     "p_aucun_gain": 0.0
+    },
+    "bootstrap_vs_controle": {
+     "delta_moy": -0.00436,
+     "ic95": [
+      -0.00572,
+      -0.00298
+     ],
+     "p_aucun_gain": 0.0
+    },
+    "config": {
+     "beam": "comb32",
+     "feat": [
+      [
+       "Wa",
+       0.5
+      ]
+     ]
+    },
+    "choix_different_pct": 30.2,
+    "hyp_hors_production_pct": 0.0,
+    "part_ecart_oracle_pct": 11.4
+   },
+   "score_faisceau_plus_audio_selectif": {
+    "score": {
+     "general": 0.10972,
+     "religieux": 0.03849,
+     "composite": 0.12896
+    },
+    "delta_vs_production": -0.00457,
+    "bootstrap_vs_production": {
+     "delta_moy": -0.00456,
+     "ic95": [
+      -0.00589,
+      -0.00325
+     ],
+     "p_aucun_gain": 0.0
+    },
+    "bootstrap_vs_controle": {
+     "delta_moy": -0.00428,
+     "ic95": [
+      -0.00559,
+      -0.00287
+     ],
+     "p_aucun_gain": 0.0
+    },
+    "config": {
+     "beam": "comb32",
+     "feat": [
+      [
+       "Wa",
+       0.5
+      ]
+     ],
+     "tau": 2.0
+    },
+    "choix_different_pct": 29.2,
+    "hyp_hors_production_pct": 0.0,
+    "part_ecart_oracle_pct": 11.2
+   }
+  },
+  "E_faisceau64_32hyp": {
+   "_reference": {
+    "production": {
+     "general": 0.11414,
+     "religieux": 0.03877,
+     "composite": 0.13353
+    },
+    "oracle": {
+     "general": 0.07469,
+     "religieux": 0.02059,
+     "composite": 0.08499
+    },
+    "ecart_oracle": 0.04854
+   },
+   "controle_ctc_kenlm_reregle": {
+    "score": {
+     "general": 0.11432,
+     "religieux": 0.03848,
+     "composite": 0.13356
+    },
+    "delta_vs_production": 3e-05,
+    "bootstrap_vs_production": {
+     "delta_moy": 3e-05,
+     "ic95": [
+      -0.00129,
+      0.00148
+     ],
+     "p_aucun_gain": 0.509
+    },
+    "bootstrap_vs_controle": null,
+    "config": {
+     "a": 0.5,
+     "b": 1.0,
+     "feat": []
+    },
+    "choix_different_pct": 13.8,
+    "hyp_hors_production_pct": 5.8,
+    "part_ecart_oracle_pct": -0.1
+   },
+   "plus_whisper_audio": {
+    "score": {
+     "general": 0.11023,
+     "religieux": 0.03839,
+     "composite": 0.12942
+    },
+    "delta_vs_production": -0.00411,
+    "bootstrap_vs_production": {
+     "delta_moy": -0.00411,
+     "ic95": [
+      -0.00583,
+      -0.00245
+     ],
+     "p_aucun_gain": 0.0
+    },
+    "bootstrap_vs_controle": {
+     "delta_moy": -0.00414,
+     "ic95": [
+      -0.00546,
+      -0.00288
+     ],
+     "p_aucun_gain": 0.0
+    },
+    "config": {
+     "a": 0.5,
+     "b": 1.0,
+     "feat": [
+      [
+       "Wa",
+       0.3
+      ]
+     ]
+    },
+    "choix_different_pct": 28.9,
+    "hyp_hors_production_pct": 7.4,
+    "part_ecart_oracle_pct": 8.5
+   },
+   "plus_whisper_silence": {
+    "score": {
+     "general": 0.1134,
+     "religieux": 0.03887,
+     "composite": 0.13284
+    },
+    "delta_vs_production": -0.00069,
+    "bootstrap_vs_production": {
+     "delta_moy": -0.00071,
+     "ic95": [
+      -0.00229,
+      0.00078
+     ],
+     "p_aucun_gain": 0.177
+    },
+    "bootstrap_vs_controle": {
+     "delta_moy": -0.00073,
+     "ic95": [
+      -0.00225,
+      0.00071
+     ],
+     "p_aucun_gain": 0.164
+    },
+    "config": {
+     "a": 0.25,
+     "b": 0.0,
+     "feat": [
+      [
+       "Ws",
+       0.1
+      ]
+     ]
+    },
+    "choix_different_pct": 28.7,
+    "hyp_hors_production_pct": 5.6,
+    "part_ecart_oracle_pct": 1.4
+   },
+   "plus_whisper_audio_permute": {
+    "score": {
+     "general": 0.11353,
+     "religieux": 0.03921,
+     "composite": 0.13314
+    },
+    "delta_vs_production": -0.00039,
+    "bootstrap_vs_production": {
+     "delta_moy": -0.00041,
+     "ic95": [
+      -0.00208,
+      0.00117
+     ],
+     "p_aucun_gain": 0.327
+    },
+    "bootstrap_vs_controle": {
+     "delta_moy": -0.00044,
+     "ic95": [
+      -0.00154,
+      0.00077
+     ],
+     "p_aucun_gain": 0.213
+    },
+    "config": {
+     "a": 0.25,
+     "b": 1.0,
+     "feat": [
+      [
+       "Wp",
+       0.05
+      ]
+     ]
+    },
+    "choix_different_pct": 28.3,
+    "hyp_hors_production_pct": 6.1,
+    "part_ecart_oracle_pct": 0.8
+   },
+   "plus_acoustique_audio_moins_silence": {
+    "score": {
+     "general": 0.11269,
+     "religieux": 0.03847,
+     "composite": 0.13192
+    },
+    "delta_vs_production": -0.00161,
+    "bootstrap_vs_production": {
+     "delta_moy": -0.0016,
+     "ic95": [
+      -0.00318,
+      5e-05
+     ],
+     "p_aucun_gain": 0.031
+    },
+    "bootstrap_vs_controle": {
+     "delta_moy": -0.00163,
+     "ic95": [
+      -0.00281,
+      -0.00046
+     ],
+     "p_aucun_gain": 0.002
+    },
+    "config": {
+     "a": 0.5,
+     "b": 0.0,
+     "feat": [
+      [
+       "Wac",
+       0.1
+      ]
+     ]
+    },
+    "choix_different_pct": 22.4,
+    "hyp_hors_production_pct": 5.9,
+    "part_ecart_oracle_pct": 3.3
+   },
+   "plus_silence_et_acoustique_separes": {
+    "score": {
+     "general": 0.11023,
+     "religieux": 0.03839,
+     "composite": 0.12942
+    },
+    "delta_vs_production": -0.00411,
+    "bootstrap_vs_production": {
+     "delta_moy": -0.00411,
+     "ic95": [
+      -0.00583,
+      -0.00245
+     ],
+     "p_aucun_gain": 0.0
+    },
+    "bootstrap_vs_controle": {
+     "delta_moy": -0.00414,
+     "ic95": [
+      -0.00546,
+      -0.00288
+     ],
+     "p_aucun_gain": 0.0
+    },
+    "config": {
+     "a": 0.5,
+     "b": 1.0,
+     "feat": [
+      [
+       "Ws",
+       0.3
+      ],
+      [
+       "Wac",
+       0.3
+      ]
+     ]
+    },
+    "choix_different_pct": 28.9,
+    "hyp_hors_production_pct": 7.4,
+    "part_ecart_oracle_pct": 8.5
+   },
+   "score_faisceau_plus_audio": {
+    "score": {
+     "general": 0.1102,
+     "religieux": 0.0386,
+     "composite": 0.1295
+    },
+    "delta_vs_production": -0.00403,
+    "bootstrap_vs_production": {
+     "delta_moy": -0.00403,
+     "ic95": [
+      -0.00574,
+      -0.00236
+     ],
+     "p_aucun_gain": 0.0
+    },
+    "bootstrap_vs_controle": {
+     "delta_moy": -0.00406,
+     "ic95": [
+      -0.00539,
+      -0.00275
+     ],
+     "p_aucun_gain": 0.0
+    },
+    "config": {
+     "beam": "comb64",
+     "feat": [
+      [
+       "Wa",
+       0.3
+      ]
+     ]
+    },
+    "choix_different_pct": 27.8,
+    "hyp_hors_production_pct": 6.4,
+    "part_ecart_oracle_pct": 8.3
+   },
+   "score_faisceau_plus_audio_selectif": {
+    "score": {
+     "general": 0.10926,
+     "religieux": 0.03848,
+     "composite": 0.1285
+    },
+    "delta_vs_production": -0.00503,
+    "bootstrap_vs_production": {
+     "delta_moy": -0.00504,
+     "ic95": [
+      -0.00673,
+      -0.00328
+     ],
+     "p_aucun_gain": 0.0
+    },
+    "bootstrap_vs_controle": {
+     "delta_moy": -0.00507,
+     "ic95": [
+      -0.00681,
+      -0.00347
+     ],
+     "p_aucun_gain": 0.0
+    },
+    "config": {
+     "beam": "comb64",
+     "feat": [
+      [
+       "Wa",
+       0.5
+      ]
+     ],
+     "tau": 2.0
+    },
+    "choix_different_pct": 32.6,
+    "hyp_hors_production_pct": 7.3,
+    "part_ecart_oracle_pct": 10.4
+   }
+  },
+  "U_w2v16_plus_whisper8": {
+   "_reference": {
+    "production": {
+     "general": 0.11414,
+     "religieux": 0.03877,
+     "composite": 0.13353
+    },
+    "oracle": {
+     "general": 0.0657,
+     "religieux": 0.01596,
+     "composite": 0.07368
+    },
+    "ecart_oracle": 0.05985
+   },
+   "controle_ctc_kenlm_reregle": {
+    "score": {
+     "general": 0.11341,
+     "religieux": 0.03802,
+     "composite": 0.13242
+    },
+    "delta_vs_production": -0.00111,
+    "bootstrap_vs_production": {
+     "delta_moy": -0.00111,
+     "ic95": [
+      -0.00265,
+      0.00079
+     ],
+     "p_aucun_gain": 0.116
+    },
+    "bootstrap_vs_controle": null,
+    "config": {
+     "a": 0.5,
+     "b": 0.0,
+     "feat": []
+    },
+    "choix_different_pct": 11.5,
+    "hyp_hors_production_pct": 4.6,
+    "part_ecart_oracle_pct": 1.9
+   },
+   "plus_whisper_audio": {
+    "score": {
+     "general": 0.10828,
+     "religieux": 0.03822,
+     "composite": 0.12739
+    },
+    "delta_vs_production": -0.00614,
+    "bootstrap_vs_production": {
+     "delta_moy": -0.00618,
+     "ic95": [
+      -0.00884,
+      -0.00311
+     ],
+     "p_aucun_gain": 0.0
+    },
+    "bootstrap_vs_controle": {
+     "delta_moy": -0.00507,
+     "ic95": [
+      -0.00721,
+      -0.00272
+     ],
+     "p_aucun_gain": 0.0
+    },
+    "config": {
+     "a": 0.75,
+     "b": 0.0,
+     "feat": [
+      [
+       "Wa",
+       0.75
+      ]
+     ]
+    },
+    "choix_different_pct": 39.5,
+    "hyp_hors_production_pct": 12.7,
+    "part_ecart_oracle_pct": 10.3
+   },
+   "plus_whisper_silence": {
+    "score": {
+     "general": 0.11373,
+     "religieux": 0.03814,
+     "composite": 0.1328
+    },
+    "delta_vs_production": -0.00073,
+    "bootstrap_vs_production": {
+     "delta_moy": -0.00074,
+     "ic95": [
+      -0.0027,
+      0.00144
+     ],
+     "p_aucun_gain": 0.217
+    },
+    "bootstrap_vs_controle": {
+     "delta_moy": 0.00037,
+     "ic95": [
+      -0.0013,
+      0.00202
+     ],
+     "p_aucun_gain": 0.667
+    },
+    "config": {
+     "a": 0.25,
+     "b": 0.0,
+     "feat": [
+      [
+       "Ws",
+       0.2
+      ]
+     ]
+    },
+    "choix_different_pct": 32.6,
+    "hyp_hors_production_pct": 3.7,
+    "part_ecart_oracle_pct": 1.2
+   },
+   "plus_whisper_audio_permute": {
+    "score": {
+     "general": 0.1134,
+     "religieux": 0.03854,
+     "composite": 0.13267
+    },
+    "delta_vs_production": -0.00086,
+    "bootstrap_vs_production": {
+     "delta_moy": -0.00087,
+     "ic95": [
+      -0.00282,
+      0.00103
+     ],
+     "p_aucun_gain": 0.191
+    },
+    "bootstrap_vs_controle": {
+     "delta_moy": 0.00024,
+     "ic95": [
+      -0.00147,
+      0.00189
+     ],
+     "p_aucun_gain": 0.607
+    },
+    "config": {
+     "a": 0.25,
+     "b": 0.0,
+     "feat": [
+      [
+       "Wp",
+       0.1
+      ]
+     ]
+    },
+    "choix_different_pct": 27.9,
+    "hyp_hors_production_pct": 3.0,
+    "part_ecart_oracle_pct": 1.4
+   },
+   "plus_acoustique_audio_moins_silence": {
+    "score": {
+     "general": 0.1143,
+     "religieux": 0.03863,
+     "composite": 0.13361
+    },
+    "delta_vs_production": 8e-05,
+    "bootstrap_vs_production": {
+     "delta_moy": 6e-05,
+     "ic95": [
+      -0.0027,
+      0.00324
+     ],
+     "p_aucun_gain": 0.509
+    },
+    "bootstrap_vs_controle": {
+     "delta_moy": 0.00117,
+     "ic95": [
+      -0.00121,
+      0.00393
+     ],
+     "p_aucun_gain": 0.814
+    },
+    "config": {
+     "a": 0.25,
+     "b": 0.0,
+     "feat": [
+      [
+       "Wac",
+       0.05
+      ]
+     ]
+    },
+    "choix_different_pct": 27.3,
+    "hyp_hors_production_pct": 3.1,
+    "part_ecart_oracle_pct": -0.1
+   },
+   "plus_silence_et_acoustique_separes": {
+    "score": {
+     "general": 0.10926,
+     "religieux": 0.03852,
+     "composite": 0.12852
+    },
+    "delta_vs_production": -0.00501,
+    "bootstrap_vs_production": {
+     "delta_moy": -0.005,
+     "ic95": [
+      -0.00761,
+      -0.00211
+     ],
+     "p_aucun_gain": 0.0
+    },
+    "bootstrap_vs_controle": {
+     "delta_moy": -0.00389,
+     "ic95": [
+      -0.00625,
+      -0.00153
+     ],
+     "p_aucun_gain": 0.0
+    },
+    "config": {
+     "a": 0.5,
+     "b": 0.0,
+     "feat": [
+      [
+       "Ws",
+       0.75
+      ],
+      [
+       "Wac",
+       0.5
+      ]
+     ]
+    },
+    "choix_different_pct": 39.7,
+    "hyp_hors_production_pct": 10.5,
+    "part_ecart_oracle_pct": 8.4
+   }
+  }
+ },
+ "marge_faisceau": {
+  "0.5": {
+   "pct_clips": 30.6,
+   "hyp_moy": 14.3
+  },
+  "1.0": {
+   "pct_clips": 48.8,
+   "hyp_moy": 14.0
+  },
+  "2.0": {
+   "pct_clips": 66.1,
+   "hyp_moy": 13.5
+  },
+  "3.0": {
+   "pct_clips": 75.6,
+   "hyp_moy": 13.1
+  },
+  "5.0": {
+   "pct_clips": 86.9,
+   "hyp_moy": 12.0
+  }
+ },
+ "hyp_moy_production": 10.8,
+ "duree_s": 31
+}

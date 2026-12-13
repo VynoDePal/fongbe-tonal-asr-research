@@ -1,0 +1,353 @@
+{
+ "tag": "train_nolm",
+ "split": "train",
+ "kenlm": null,
+ "elagage": false,
+ "K": 16,
+ "clips": 1000,
+ "scores": {
+  "e_top": {
+   "general": 0.08227,
+   "religieux": 0.01226,
+   "composite": 0.0884
+  },
+  "e_orc": {
+   "general": 0.05281,
+   "religieux": 0.00506,
+   "composite": 0.05534
+  },
+  "e_rand": {
+   "general": 0.10644,
+   "religieux": 0.03844,
+   "composite": 0.12566
+  },
+  "e_worst": {
+   "general": 0.15234,
+   "religieux": 0.07617,
+   "composite": 0.19043
+  },
+  "e_ctc0": {
+   "general": 0.08227,
+   "religieux": 0.01226,
+   "composite": 0.0884
+  }
+ },
+ "pct_clips_oracle_meilleur": 45.0,
+ "hyp_distinctes_moy": 13.89,
+ "rang_oracle": {
+  "8-15": 97,
+  "2": 82,
+  "4-7": 119,
+  "1": 99,
+  "3": 53
+ },
+ "distance_top1_oracle_syllabes": {
+  "1": 339,
+  "2": 99,
+  "3": 10,
+  "4+": 2
+ },
+ "part_du_gain_oracle_par_distance_pct": {
+  "1": 61.3,
+  "2": 33.1,
+  "3": 4.1,
+  "4+": 1.5
+ },
+ "editions_top1_vers_oracle": {
+  "ton": 372,
+  "lettres": 101,
+  "suppression": 53,
+  "insertion": 49
+ },
+ "erreurs_corrigees_par_oracle": {
+  "ton": 362,
+  "lettres": 120,
+  "insertion": 60,
+  "suppression": 68
+ },
+ "erreurs_creees_par_oracle": {
+  "insertion": 8,
+  "suppression": 20,
+  "ton": 5,
+  "lettres": 12
+ },
+ "qui_fait_perdre_l_oracle_pct": {
+  "acoustique_contre_lm_contre": 96.0,
+  "acoustique_pour_lm_contre": 4.0
+ },
+ "ecart_score_fusion_oracle_moins_top1": {
+  "mediane": -1.094,
+  "pct_moins_0_5_nat": 24.4,
+  "pct_moins_1_nat": 46.7,
+  "pct_moins_2_nat": 77.3
+ },
+ "ecart_proba_ctc_exacte_oracle_moins_top1": {
+  "mediane": -0.922,
+  "pct_positif": 4.0
+ },
+ "alternatives_une_edition": {
+  "n": 7048,
+  "pct_meilleure": 13.8,
+  "pct_pire": 74.0,
+  "par_type": {
+   "ton": {
+    "n": 4616,
+    "pct_meilleure": 14.9,
+    "pct_pire": 78.3
+   },
+   "lettres": {
+    "n": 1415,
+    "pct_meilleure": 9.8,
+    "pct_pire": 63.5
+   },
+   "insertion": {
+    "n": 638,
+    "pct_meilleure": 9.7,
+    "pct_pire": 70.5
+   },
+   "suppression": {
+    "n": 379,
+    "pct_meilleure": 22.4,
+    "pct_pire": 68.1
+   }
+  },
+  "calibration_fusion": [
+   {
+    "intervalle": [
+     0,
+     0.05
+    ],
+    "n": 2635,
+    "proba_predite": 0.019,
+    "pct_meilleure": 5.0,
+    "pct_pire": 89.9,
+    "p_meilleure_si_decisive": 0.053
+   },
+   {
+    "intervalle": [
+     0.05,
+     0.1
+    ],
+    "n": 1061,
+    "proba_predite": 0.073,
+    "pct_meilleure": 9.3,
+    "pct_pire": 80.1,
+    "p_meilleure_si_decisive": 0.104
+   },
+   {
+    "intervalle": [
+     0.1,
+     0.2
+    ],
+    "n": 1276,
+    "proba_predite": 0.147,
+    "pct_meilleure": 15.8,
+    "pct_pire": 68.8,
+    "p_meilleure_si_decisive": 0.187
+   },
+   {
+    "intervalle": [
+     0.2,
+     0.3
+    ],
+    "n": 921,
+    "proba_predite": 0.247,
+    "pct_meilleure": 22.5,
+    "pct_pire": 60.5,
+    "p_meilleure_si_decisive": 0.271
+   },
+   {
+    "intervalle": [
+     0.3,
+     0.4
+    ],
+    "n": 618,
+    "proba_predite": 0.349,
+    "pct_meilleure": 28.2,
+    "pct_pire": 52.9,
+    "p_meilleure_si_decisive": 0.347
+   },
+   {
+    "intervalle": [
+     0.4,
+     0.5
+    ],
+    "n": 516,
+    "proba_predite": 0.449,
+    "pct_meilleure": 28.5,
+    "pct_pire": 45.3,
+    "p_meilleure_si_decisive": 0.386
+   },
+   {
+    "intervalle": [
+     0.5,
+     1.0
+    ],
+    "n": 21,
+    "proba_predite": 0.5,
+    "pct_meilleure": 42.9,
+    "pct_pire": 19.0,
+    "p_meilleure_si_decisive": 0.692
+   }
+  ],
+  "calibration_fusion_ton": [
+   {
+    "intervalle": [
+     0,
+     0.05
+    ],
+    "n": 1836,
+    "proba_predite": 0.019,
+    "pct_meilleure": 5.3,
+    "pct_pire": 92.4,
+    "p_meilleure_si_decisive": 0.054
+   },
+   {
+    "intervalle": [
+     0.05,
+     0.1
+    ],
+    "n": 703,
+    "proba_predite": 0.072,
+    "pct_meilleure": 9.8,
+    "pct_pire": 85.2,
+    "p_meilleure_si_decisive": 0.103
+   },
+   {
+    "intervalle": [
+     0.1,
+     0.2
+    ],
+    "n": 779,
+    "proba_predite": 0.146,
+    "pct_meilleure": 17.5,
+    "pct_pire": 72.4,
+    "p_meilleure_si_decisive": 0.194
+   },
+   {
+    "intervalle": [
+     0.2,
+     0.3
+    ],
+    "n": 572,
+    "proba_predite": 0.247,
+    "pct_meilleure": 25.5,
+    "pct_pire": 64.5,
+    "p_meilleure_si_decisive": 0.283
+   },
+   {
+    "intervalle": [
+     0.3,
+     0.4
+    ],
+    "n": 391,
+    "proba_predite": 0.348,
+    "pct_meilleure": 31.7,
+    "pct_pire": 56.3,
+    "p_meilleure_si_decisive": 0.36
+   },
+   {
+    "intervalle": [
+     0.4,
+     0.5
+    ],
+    "n": 328,
+    "proba_predite": 0.448,
+    "pct_meilleure": 33.8,
+    "pct_pire": 49.1,
+    "p_meilleure_si_decisive": 0.408
+   },
+   {
+    "intervalle": [
+     0.5,
+     1.0
+    ],
+    "n": 7,
+    "proba_predite": 0.5,
+    "pct_meilleure": 42.9,
+    "pct_pire": 42.9,
+    "p_meilleure_si_decisive": 0.5
+   }
+  ],
+  "calibration_ctc_exacte": [
+   {
+    "intervalle": [
+     0,
+     0.05
+    ],
+    "n": 2315,
+    "proba_predite": 0.02,
+    "pct_meilleure": 4.2,
+    "pct_pire": 91.8,
+    "p_meilleure_si_decisive": 0.044
+   },
+   {
+    "intervalle": [
+     0.05,
+     0.1
+    ],
+    "n": 933,
+    "proba_predite": 0.073,
+    "pct_meilleure": 8.1,
+    "pct_pire": 85.0,
+    "p_meilleure_si_decisive": 0.087
+   },
+   {
+    "intervalle": [
+     0.1,
+     0.2
+    ],
+    "n": 1227,
+    "proba_predite": 0.146,
+    "pct_meilleure": 14.5,
+    "pct_pire": 73.3,
+    "p_meilleure_si_decisive": 0.165
+   },
+   {
+    "intervalle": [
+     0.2,
+     0.3
+    ],
+    "n": 996,
+    "proba_predite": 0.248,
+    "pct_meilleure": 21.4,
+    "pct_pire": 64.0,
+    "p_meilleure_si_decisive": 0.251
+   },
+   {
+    "intervalle": [
+     0.3,
+     0.4
+    ],
+    "n": 823,
+    "proba_predite": 0.348,
+    "pct_meilleure": 23.8,
+    "pct_pire": 52.0,
+    "p_meilleure_si_decisive": 0.314
+   },
+   {
+    "intervalle": [
+     0.4,
+     0.5
+    ],
+    "n": 643,
+    "proba_predite": 0.448,
+    "pct_meilleure": 28.8,
+    "pct_pire": 44.8,
+    "p_meilleure_si_decisive": 0.391
+   },
+   {
+    "intervalle": [
+     0.5,
+     1.0
+    ],
+    "n": 111,
+    "proba_predite": 0.56,
+    "pct_meilleure": 23.4,
+    "pct_pire": 42.3,
+    "p_meilleure_si_decisive": 0.356
+   }
+  ]
+ },
+ "duree_s": 9
+}

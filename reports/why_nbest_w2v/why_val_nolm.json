@@ -1,0 +1,540 @@
+{
+ "tag": "val_nolm",
+ "split": "val",
+ "kenlm": null,
+ "elagage": false,
+ "K": 16,
+ "clips": 1000,
+ "scores": {
+  "e_top": {
+   "general": 0.12589,
+   "religieux": 0.0394,
+   "composite": 0.14559
+  },
+  "e_orc": {
+   "general": 0.09405,
+   "religieux": 0.02048,
+   "composite": 0.10429
+  },
+  "e_rand": {
+   "general": 0.14355,
+   "religieux": 0.06327,
+   "composite": 0.17519
+  },
+  "e_worst": {
+   "general": 0.18755,
+   "religieux": 0.10682,
+   "composite": 0.24096
+  },
+  "e_ctc0": {
+   "general": 0.12589,
+   "religieux": 0.0394,
+   "composite": 0.14559
+  }
+ },
+ "pct_clips_oracle_meilleur": 56.4,
+ "hyp_distinctes_moy": 14.23,
+ "rang_oracle": {
+  "2": 88,
+  "3": 56,
+  "8-15": 130,
+  "1": 135,
+  "4-7": 155
+ },
+ "distance_top1_oracle_syllabes": {
+  "1": 422,
+  "2": 123,
+  "3": 17,
+  "4+": 2
+ },
+ "part_du_gain_oracle_par_distance_pct": {
+  "1": 60.4,
+  "2": 32.4,
+  "3": 6.1,
+  "4+": 1.2
+ },
+ "editions_top1_vers_oracle": {
+  "ton": 401,
+  "suppression": 77,
+  "insertion": 59,
+  "lettres": 191
+ },
+ "erreurs_corrigees_par_oracle": {
+  "ton": 386,
+  "insertion": 80,
+  "lettres": 219,
+  "suppression": 82
+ },
+ "erreurs_creees_par_oracle": {
+  "insertion": 12,
+  "lettres": 9,
+  "suppression": 32,
+  "ton": 10
+ },
+ "qui_fait_perdre_l_oracle_pct": {
+  "acoustique_contre_lm_contre": 96.3,
+  "acoustique_pour_lm_contre": 3.7
+ },
+ "ecart_score_fusion_oracle_moins_top1": {
+  "mediane": -1.017,
+  "pct_moins_0_5_nat": 26.6,
+  "pct_moins_1_nat": 48.8,
+  "pct_moins_2_nat": 79.6
+ },
+ "ecart_proba_ctc_exacte_oracle_moins_top1": {
+  "mediane": -0.777,
+  "pct_positif": 3.7
+ },
+ "alternatives_une_edition": {
+  "n": 7093,
+  "pct_meilleure": 16.7,
+  "pct_pire": 62.7,
+  "par_type": {
+   "ton": {
+    "n": 3938,
+    "pct_meilleure": 18.2,
+    "pct_pire": 69.8
+   },
+   "lettres": {
+    "n": 2003,
+    "pct_meilleure": 12.2,
+    "pct_pire": 50.9
+   },
+   "insertion": {
+    "n": 701,
+    "pct_meilleure": 14.4,
+    "pct_pire": 61.6
+   },
+   "suppression": {
+    "n": 451,
+    "pct_meilleure": 27.1,
+    "pct_pire": 54.1
+   }
+  },
+  "calibration_fusion": [
+   {
+    "intervalle": [
+     0,
+     0.05
+    ],
+    "n": 2195,
+    "proba_predite": 0.018,
+    "pct_meilleure": 8.5,
+    "pct_pire": 81.2,
+    "p_meilleure_si_decisive": 0.094
+   },
+   {
+    "intervalle": [
+     0.05,
+     0.1
+    ],
+    "n": 925,
+    "proba_predite": 0.072,
+    "pct_meilleure": 12.1,
+    "pct_pire": 70.2,
+    "p_meilleure_si_decisive": 0.147
+   },
+   {
+    "intervalle": [
+     0.1,
+     0.2
+    ],
+    "n": 1394,
+    "proba_predite": 0.148,
+    "pct_meilleure": 16.1,
+    "pct_pire": 60.4,
+    "p_meilleure_si_decisive": 0.211
+   },
+   {
+    "intervalle": [
+     0.2,
+     0.3
+    ],
+    "n": 1068,
+    "proba_predite": 0.248,
+    "pct_meilleure": 21.0,
+    "pct_pire": 52.1,
+    "p_meilleure_si_decisive": 0.287
+   },
+   {
+    "intervalle": [
+     0.3,
+     0.4
+    ],
+    "n": 848,
+    "proba_predite": 0.347,
+    "pct_meilleure": 27.8,
+    "pct_pire": 43.5,
+    "p_meilleure_si_decisive": 0.39
+   },
+   {
+    "intervalle": [
+     0.4,
+     0.5
+    ],
+    "n": 641,
+    "proba_predite": 0.45,
+    "pct_meilleure": 30.9,
+    "pct_pire": 36.8,
+    "p_meilleure_si_decisive": 0.456
+   },
+   {
+    "intervalle": [
+     0.5,
+     1.0
+    ],
+    "n": 22,
+    "proba_predite": 0.5,
+    "pct_meilleure": 13.6,
+    "pct_pire": 40.9,
+    "p_meilleure_si_decisive": 0.25
+   }
+  ],
+  "calibration_fusion_ton": [
+   {
+    "intervalle": [
+     0,
+     0.05
+    ],
+    "n": 1325,
+    "proba_predite": 0.018,
+    "pct_meilleure": 9.9,
+    "pct_pire": 84.9,
+    "p_meilleure_si_decisive": 0.104
+   },
+   {
+    "intervalle": [
+     0.05,
+     0.1
+    ],
+    "n": 519,
+    "proba_predite": 0.072,
+    "pct_meilleure": 13.3,
+    "pct_pire": 77.6,
+    "p_meilleure_si_decisive": 0.146
+   },
+   {
+    "intervalle": [
+     0.1,
+     0.2
+    ],
+    "n": 753,
+    "proba_predite": 0.146,
+    "pct_meilleure": 16.6,
+    "pct_pire": 67.2,
+    "p_meilleure_si_decisive": 0.198
+   },
+   {
+    "intervalle": [
+     0.2,
+     0.3
+    ],
+    "n": 564,
+    "proba_predite": 0.248,
+    "pct_meilleure": 24.5,
+    "pct_pire": 58.7,
+    "p_meilleure_si_decisive": 0.294
+   },
+   {
+    "intervalle": [
+     0.3,
+     0.4
+    ],
+    "n": 438,
+    "proba_predite": 0.347,
+    "pct_meilleure": 31.7,
+    "pct_pire": 52.1,
+    "p_meilleure_si_decisive": 0.379
+   },
+   {
+    "intervalle": [
+     0.4,
+     0.5
+    ],
+    "n": 332,
+    "proba_predite": 0.45,
+    "pct_meilleure": 34.0,
+    "pct_pire": 46.1,
+    "p_meilleure_si_decisive": 0.425
+   },
+   {
+    "intervalle": [
+     0.5,
+     1.0
+    ],
+    "n": 7,
+    "proba_predite": 0.5,
+    "pct_meilleure": 28.6,
+    "pct_pire": 28.6,
+    "p_meilleure_si_decisive": 0.5
+   }
+  ],
+  "calibration_ctc_exacte": [
+   {
+    "intervalle": [
+     0,
+     0.05
+    ],
+    "n": 1889,
+    "proba_predite": 0.018,
+    "pct_meilleure": 7.9,
+    "pct_pire": 83.5,
+    "p_meilleure_si_decisive": 0.087
+   },
+   {
+    "intervalle": [
+     0.05,
+     0.1
+    ],
+    "n": 848,
+    "proba_predite": 0.073,
+    "pct_meilleure": 11.6,
+    "pct_pire": 73.2,
+    "p_meilleure_si_decisive": 0.136
+   },
+   {
+    "intervalle": [
+     0.1,
+     0.2
+    ],
+    "n": 1154,
+    "proba_predite": 0.147,
+    "pct_meilleure": 15.2,
+    "pct_pire": 65.8,
+    "p_meilleure_si_decisive": 0.187
+   },
+   {
+    "intervalle": [
+     0.2,
+     0.3
+    ],
+    "n": 1098,
+    "proba_predite": 0.251,
+    "pct_meilleure": 18.4,
+    "pct_pire": 55.6,
+    "p_meilleure_si_decisive": 0.248
+   },
+   {
+    "intervalle": [
+     0.3,
+     0.4
+    ],
+    "n": 1040,
+    "proba_predite": 0.349,
+    "pct_meilleure": 25.7,
+    "pct_pire": 44.5,
+    "p_meilleure_si_decisive": 0.366
+   },
+   {
+    "intervalle": [
+     0.4,
+     0.5
+    ],
+    "n": 886,
+    "proba_predite": 0.448,
+    "pct_meilleure": 28.2,
+    "pct_pire": 39.2,
+    "p_meilleure_si_decisive": 0.419
+   },
+   {
+    "intervalle": [
+     0.5,
+     1.0
+    ],
+    "n": 178,
+    "proba_predite": 0.568,
+    "pct_meilleure": 23.6,
+    "pct_pire": 37.1,
+    "p_meilleure_si_decisive": 0.389
+   }
+  ]
+ },
+ "tons_et_references": {
+  "erreurs_ton_top1": {
+   "hyp_majoritaire_ref_minoritaire": 323,
+   "ref_majoritaire": 203,
+   "contexte_rare": 279,
+   "aucune_majoritaire": 21
+  },
+  "erreurs_ton_ctc_seul": {
+   "hyp_majoritaire_ref_minoritaire": 323,
+   "ref_majoritaire": 203,
+   "contexte_rare": 279,
+   "aucune_majoritaire": 21
+  },
+  "erreurs_ton_corrigees_par_oracle": {
+   "hyp_majoritaire_ref_minoritaire": 130,
+   "contexte_rare": 124,
+   "ref_majoritaire": 125,
+   "aucune_majoritaire": 7
+  },
+  "pct_syllabes_correctes_ref_minoritaire": 4.0,
+  "proba_train_ton_ref_si_correct": 0.93,
+  "proba_train_ton_ref_si_erreur_ton": 0.397
+ },
+ "coherence_tons_references_train": {
+  "par_syllabe": {
+   "nɔ": {
+    "occurrences": 34855,
+    "tons": {
+     "": 22405,
+     "1": 12251,
+     "3": 199
+    },
+    "part_ton_majoritaire": 0.643,
+    "part_majoritaire_dans_contexte": 0.816
+   },
+   "e": {
+    "occurrences": 85207,
+    "tons": {
+     "1": 50880,
+     "": 24335,
+     "2": 9844,
+     "3": 147
+    },
+    "part_ton_majoritaire": 0.597,
+    "part_majoritaire_dans_contexte": 0.824
+   },
+   "lɔ": {
+    "occurrences": 14478,
+    "tons": {
+     "": 10943,
+     "1": 3394,
+     "3": 141
+    },
+    "part_ton_majoritaire": 0.756,
+    "part_majoritaire_dans_contexte": 0.791
+   },
+   "nɛ": {
+    "occurrences": 9985,
+    "tons": {
+     "1": 4813,
+     "": 4389,
+     "3": 783
+    },
+    "part_ton_majoritaire": 0.482,
+    "part_majoritaire_dans_contexte": 0.824
+   },
+   "bo": {
+    "occurrences": 23623,
+    "tons": {
+     "1": 17816,
+     "": 5727,
+     "3": 79,
+     "2": 1
+    },
+    "part_ton_majoritaire": 0.754,
+    "part_majoritaire_dans_contexte": 0.848
+   },
+   "ɔ": {
+    "occurrences": 56700,
+    "tons": {
+     "1": 55262,
+     "": 1437,
+     "11": 1
+    },
+    "part_ton_majoritaire": 0.975,
+    "part_majoritaire_dans_contexte": 0.981
+   },
+   "a": {
+    "occurrences": 77844,
+    "tons": {
+     "": 71665,
+     "3": 5721,
+     "1": 442,
+     "2": 16
+    },
+    "part_ton_majoritaire": 0.921,
+    "part_majoritaire_dans_contexte": 0.961
+   },
+   "mi": {
+    "occurrences": 27730,
+    "tons": {
+     "3": 10993,
+     "": 10531,
+     "2": 4833,
+     "1": 1373
+    },
+    "part_ton_majoritaire": 0.396,
+    "part_majoritaire_dans_contexte": 0.763
+   },
+   "na": {
+    "occurrences": 29927,
+    "tons": {
+     "1": 21813,
+     "3": 4769,
+     "": 3341,
+     "2": 4
+    },
+    "part_ton_majoritaire": 0.729,
+    "part_majoritaire_dans_contexte": 0.884
+   },
+   "yi": {
+    "occurrences": 20305,
+    "tons": {
+     "": 11695,
+     "1": 5216,
+     "3": 3378,
+     "2": 16
+    },
+    "part_ton_majoritaire": 0.576,
+    "part_majoritaire_dans_contexte": 0.885
+   },
+   "do": {
+    "occurrences": 24365,
+    "tons": {
+     "1": 18007,
+     "": 5810,
+     "3": 546,
+     "2": 2
+    },
+    "part_ton_majoritaire": 0.739,
+    "part_majoritaire_dans_contexte": 0.962
+   },
+   "ma": {
+    "occurrences": 17259,
+    "tons": {
+     "": 14088,
+     "1": 2623,
+     "3": 547,
+     "2": 1
+    },
+    "part_ton_majoritaire": 0.816,
+    "part_majoritaire_dans_contexte": 0.951
+   },
+   "wɛ": {
+    "occurrences": 25572,
+    "tons": {
+     "": 24990,
+     "1": 570,
+     "3": 12
+    },
+    "part_ton_majoritaire": 0.977,
+    "part_majoritaire_dans_contexte": 0.98
+   },
+   "ka": {
+    "occurrences": 12681,
+    "tons": {
+     "1": 7659,
+     "": 5021,
+     "3": 1
+    },
+    "part_ton_majoritaire": 0.604,
+    "part_majoritaire_dans_contexte": 0.866
+   },
+   "ɛ": {
+    "occurrences": 35962,
+    "tons": {
+     "": 35635,
+     "1": 326,
+     "3": 1
+    },
+    "part_ton_majoritaire": 0.991,
+    "part_majoritaire_dans_contexte": 0.995
+   }
+  },
+  "toutes_syllabes_part_majoritaire_dans_contexte": 0.9388,
+  "couverture_contextes_5plus": 0.816
+ },
+ "duree_s": 11
+}

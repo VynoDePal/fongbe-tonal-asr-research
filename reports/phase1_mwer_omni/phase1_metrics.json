@@ -1,0 +1,5540 @@
+{
+ "audit": {
+  "candidats": {
+   "b1": {
+    "pas": 8000,
+    "general": {
+     "score": 0.17456,
+     "TSER": 0.17464,
+     "TER_conditional": 0.06111
+    },
+    "religieux": {
+     "score": 0.05684,
+     "TSER": 0.05594,
+     "TER_conditional": 0.02883
+    },
+    "arch": {},
+    "init": null,
+    "donnees_incertaines": null,
+    "steps": 8000
+   },
+   "b1u": {
+    "pas": 6000,
+    "general": {
+     "score": 0.17103,
+     "TSER": 0.17116,
+     "TER_conditional": 0.06395
+    },
+    "religieux": {
+     "score": 0.05072,
+     "TSER": 0.05013,
+     "TER_conditional": 0.02526
+    },
+    "arch": {},
+    "init": "runs/b1/best.pt",
+    "donnees_incertaines": "scripts/uncertain_keep.txt",
+    "steps": 6000
+   },
+   "kd": {
+    "pas": 6000,
+    "general": {
+     "score": 0.16214,
+     "TSER": 0.1637,
+     "TER_conditional": 0.05981
+    },
+    "religieux": {
+     "score": 0.0483,
+     "TSER": 0.04768,
+     "TER_conditional": 0.02498
+    },
+    "arch": {},
+    "init": "runs/b1u/best.pt",
+    "donnees_incertaines": "scripts/uncertain_keep.txt",
+    "steps": 6000
+   }
+  },
+  "vocabulaire": {
+   "taille": 36,
+   "symboles": [
+    "<blank>",
+    " ",
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "j",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "q",
+    "r",
+    "s",
+    "t",
+    "u",
+    "v",
+    "w",
+    "x",
+    "y",
+    "z",
+    "ɔ",
+    "ɖ",
+    "ɛ",
+    "̀",
+    "́",
+    "̂",
+    "̄",
+    "̌"
+   ],
+   "identique_vocab_b1": true,
+   "identique_int8_b1u_full": true,
+   "identique_w2v": true,
+   "blank_id": 0,
+   "blank_symbole": "<blank>",
+   "espace_id": 1
+  },
+  "kenlm_systemes": {
+   "system_b1u_lm": {
+    "kenlm": "lm.bin",
+    "unigrams": "unigrams.txt",
+    "alpha": 0.8,
+    "beta": 1.0,
+    "beam": 32
+   },
+   "system_b1u_full": {
+    "kenlm": "lm.bin",
+    "unigrams": "unigrams.txt",
+    "alpha": 0.8,
+    "beta": 1.0,
+    "beam": 32
+   },
+   "system_combo_full": {
+    "char": {
+     "alpha": 0.8,
+     "beta": 1.0
+    },
+    "syl": {
+     "alpha": 0.5,
+     "beta": 2.0
+    },
+    "beam": 32,
+    "thr": 0.005
+   }
+  },
+  "modele": {
+   "parametres_M": 315.5,
+   "tete": [
+    36,
+    1024
+   ],
+   "couches": 24,
+   "dim": 1024
+  },
+  "diacritiques": {
+   "transcriptions": 66598,
+   "caracteres_hors_vocab": {},
+   "transcriptions_par_marque_tonale": {
+    "U+0301": 66543,
+    "U+030C": 57135,
+    "U+0300": 13215,
+    "U+0302": 156,
+    "U+0304": 2
+   },
+   "aller_retour_vocab_syllabes_identique_pct": 100.0
+  },
+  "cadence_trames": {
+   "b1u": {
+    "trames_par_seconde_moy": 49.878,
+    "min": 49.769,
+    "max": 49.983
+   },
+   "w2v": {
+    "trames_par_seconde_moy": 49.856,
+    "min": 49.665,
+    "max": 49.943
+   }
+  },
+  "differentiabilite": {
+   "perte_mwer": -0.07387442141771317,
+   "hypotheses_par_clip": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "clips_avec_signal": 4,
+   "gradient_logits_fini": true,
+   "norme_gradient_logits": 0.005847633816301823,
+   "norme_gradient_tete": 0.2141830176115036,
+   "trames_de_remplissage_sans_gradient": [
+    true,
+    true,
+    true
+   ],
+   "lot_vs_clip_seul": [
+    {
+     "id": "<clip>",
+     "trames_lot": 299,
+     "trames_seul": 299,
+     "accord_argmax": 1.0
+    },
+    {
+     "id": "<clip>",
+     "trames_lot": 404,
+     "trames_seul": 404,
+     "accord_argmax": 1.0
+    },
+    {
+     "id": "<clip>",
+     "trames_lot": 617,
+     "trames_seul": 617,
+     "accord_argmax": 1.0
+    },
+    {
+     "id": "<clip>",
+     "trames_lot": 332,
+     "trames_seul": 332,
+     "accord_argmax": 1.0
+    }
+   ],
+   "perte_finie": true
+  }
+ },
+ "reglage_kenlm_b1u": [
+  "configurations 31",
+  "A_4 0.8 1 32 general 0.13289 religieux 0.03863 rtf 0.0027",
+  "A_5 0.8 1 32 general 0.13413 religieux 0.03772 rtf 0.0029",
+  "A_5 0.8 2 32 general 0.13467 religieux 0.0384 rtf 0.0026",
+  "A_5 0.6 1 32 general 0.13445 religieux 0.03928 rtf 0.0032",
+  "A_5 0.8 0.5 32 general 0.13542 religieux 0.03785 rtf 0.0031",
+  "A_4 0.8 0.5 32 general 0.13496 religieux 0.03891 rtf 0.0028",
+  "A_4 0.8 2 32 general 0.13496 religieux 0.03931 rtf 0.0028",
+  "A_5 1 2 32 general 0.13575 religieux 0.03775 rtf 0.0017",
+  "A_5 0.6 0.5 32 general 0.13582 religieux 0.03819 rtf 0.0032",
+  "A_4 1 2 32 general 0.13629 religieux 0.03798 rtf 0.0027",
+  "glouton [(0.17711, 0.04914)]"
+ ],
+ "b1u_train_A4": {
+  "tag": "b1u_train_A4",
+  "modele": "b1u",
+  "split": "train",
+  "pkl": "lm/train_logprobs_b1u.pkl",
+  "kenlm": [
+   "A_4.bin",
+   0.8,
+   1.0
+  ],
+  "faisceau": 32,
+  "echantillonnage": [
+   48,
+   16
+  ],
+  "clips": 1000,
+  "clips_general": 700,
+  "clips_religieux": 300,
+  "ids_sha1": "985bb906630c0e24",
+  "glouton": {
+   "general": 0.12202,
+   "religieux": 0.02485,
+   "composite": 0.13445
+  },
+  "transcriptions_distinctes_sur_49_tirages": {
+   "tous": 32.672,
+   "general": 40.7914,
+   "religieux": 13.7267
+  },
+  "configs": {
+   "A": {
+    "top1": {
+     "general": 0.11985,
+     "religieux": 0.02483,
+     "composite": 0.13226
+    },
+    "argmax_poids": {
+     "general": 0.11999,
+     "religieux": 0.02516,
+     "composite": 0.13257
+    },
+    "mbr16": {
+     "general": 0.11998,
+     "religieux": 0.02471,
+     "composite": 0.13234
+    },
+    "oracle@1": {
+     "general": 0.11985,
+     "religieux": 0.02483,
+     "composite": 0.13226
+    },
+    "oracle@2": {
+     "general": 0.10971,
+     "religieux": 0.01759,
+     "composite": 0.1185
+    },
+    "oracle@4": {
+     "general": 0.10068,
+     "religieux": 0.01199,
+     "composite": 0.10668
+    },
+    "oracle@8": {
+     "general": 0.09181,
+     "religieux": 0.00956,
+     "composite": 0.09659
+    },
+    "oracle@16": {
+     "general": 0.0835,
+     "religieux": 0.00826,
+     "composite": 0.08763
+    },
+    "oracle@32": {
+     "general": 0.08035,
+     "religieux": 0.00758,
+     "composite": 0.08414
+    },
+    "marge_oracle16_abs": 0.04463,
+    "marge_oracle16_rel_pct": 33.74,
+    "marge_oracle32_abs": 0.04812,
+    "marge_oracle32_rel_pct": 36.38,
+    "risque_attendu": {
+     "general": 0.13224,
+     "religieux": 0.03252,
+     "composite": 0.1485
+    },
+    "hyp_distinctes": {
+     "tous": 24.364,
+     "general": 27.5143,
+     "religieux": 17.0133
+    },
+    "pct_clips_meilleure_que_top1": {
+     "tous": 60.0,
+     "general": 71.0,
+     "religieux": 34.3333
+    },
+    "pct_clips_recompenses_differentes": {
+     "tous": 98.9,
+     "general": 99.8571,
+     "religieux": 96.6667
+    },
+    "ecart_type_erreurs": {
+     "tous": 0.0344,
+     "general": 0.0353,
+     "religieux": 0.0323
+    },
+    "ecart_type_risque_sous_p": {
+     "tous": 0.0283,
+     "general": 0.0314,
+     "religieux": 0.0208
+    },
+    "entropie": {
+     "tous": 2.298,
+     "general": 2.7285,
+     "religieux": 1.2932
+    },
+    "entropie_normalisee": {
+     "tous": 0.7149,
+     "general": 0.8278,
+     "religieux": 0.4515
+    },
+    "masse_meilleures_hyp": {
+     "tous": 0.3167,
+     "general": 0.2172,
+     "religieux": 0.5489
+    },
+    "p_top1": {
+     "tous": 0.3245,
+     "general": 0.2028,
+     "religieux": 0.6083
+    },
+    "pct_argmax_poids_est_meilleure": {
+     "tous": 40.2,
+     "general": 29.4286,
+     "religieux": 65.3333
+    },
+    "spearman_poids_erreur": {
+     "tous": -0.3286,
+     "general": -0.3011,
+     "religieux": -0.3961
+    },
+    "clips_spearman": 984
+   },
+   "S": {
+    "top1": {
+     "general": 0.12202,
+     "religieux": 0.02485,
+     "composite": 0.13445
+    },
+    "argmax_poids": {
+     "general": 0.12171,
+     "religieux": 0.02528,
+     "composite": 0.13435
+    },
+    "mbr16": {
+     "general": 0.12193,
+     "religieux": 0.02462,
+     "composite": 0.13424
+    },
+    "oracle@1": {
+     "general": 0.12202,
+     "religieux": 0.02485,
+     "composite": 0.13445
+    },
+    "oracle@2": {
+     "general": 0.11593,
+     "religieux": 0.01732,
+     "composite": 0.12459
+    },
+    "oracle@4": {
+     "general": 0.10834,
+     "religieux": 0.01365,
+     "composite": 0.11517
+    },
+    "oracle@8": {
+     "general": 0.10212,
+     "religieux": 0.01112,
+     "composite": 0.10768
+    },
+    "oracle@16": {
+     "general": 0.09557,
+     "religieux": 0.00987,
+     "composite": 0.1005
+    },
+    "oracle@32": {
+     "general": 0.09557,
+     "religieux": 0.00987,
+     "composite": 0.1005
+    },
+    "marge_oracle16_abs": 0.03395,
+    "marge_oracle16_rel_pct": 25.25,
+    "marge_oracle32_abs": 0.03395,
+    "marge_oracle32_rel_pct": 25.25,
+    "risque_attendu": {
+     "general": 0.12878,
+     "religieux": 0.0305,
+     "composite": 0.14403
+    },
+    "hyp_distinctes": {
+     "tous": 14.2,
+     "general": 15.7786,
+     "religieux": 10.5167
+    },
+    "pct_clips_meilleure_que_top1": {
+     "tous": 43.0,
+     "general": 48.4286,
+     "religieux": 30.3333
+    },
+    "pct_clips_recompenses_differentes": {
+     "tous": 99.7,
+     "general": 100.0,
+     "religieux": 99.0
+    },
+    "ecart_type_erreurs": {
+     "tous": 0.0467,
+     "general": 0.0527,
+     "religieux": 0.0328
+    },
+    "ecart_type_risque_sous_p": {
+     "tous": 0.0216,
+     "general": 0.0229,
+     "religieux": 0.0186
+    },
+    "entropie": {
+     "tous": 1.0569,
+     "general": 1.0951,
+     "religieux": 0.9678
+    },
+    "entropie_normalisee": {
+     "tous": 0.3986,
+     "general": 0.3974,
+     "religieux": 0.4014
+    },
+    "masse_meilleures_hyp": {
+     "tous": 0.4924,
+     "general": 0.4424,
+     "religieux": 0.6091
+    },
+    "p_top1": {
+     "tous": 0.612,
+     "general": 0.5933,
+     "religieux": 0.6557
+    },
+    "pct_argmax_poids_est_meilleure": {
+     "tous": 57.2,
+     "general": 52.0,
+     "religieux": 69.3333
+    },
+    "spearman_poids_erreur": {
+     "tous": -0.5608,
+     "general": -0.5721,
+     "religieux": -0.5338
+    },
+    "clips_spearman": 993
+   },
+   "B": {
+    "top1": {
+     "general": 0.05582,
+     "religieux": 0.00942,
+     "composite": 0.06053
+    },
+    "argmax_poids": {
+     "general": 0.07937,
+     "religieux": 0.01653,
+     "composite": 0.08763
+    },
+    "mbr16": {
+     "general": 0.07711,
+     "religieux": 0.01652,
+     "composite": 0.08537
+    },
+    "oracle@1": {
+     "general": 0.05582,
+     "religieux": 0.00942,
+     "composite": 0.06053
+    },
+    "oracle@2": {
+     "general": 0.04722,
+     "religieux": 0.00832,
+     "composite": 0.05138
+    },
+    "oracle@4": {
+     "general": 0.04142,
+     "religieux": 0.00794,
+     "composite": 0.04539
+    },
+    "oracle@8": {
+     "general": 0.03885,
+     "religieux": 0.00794,
+     "composite": 0.04282
+    },
+    "oracle@16": {
+     "general": 0.03838,
+     "religieux": 0.00794,
+     "composite": 0.04235
+    },
+    "oracle@32": {
+     "general": 0.03827,
+     "religieux": 0.00794,
+     "composite": 0.04224
+    },
+    "marge_oracle16_abs": 0.01818,
+    "marge_oracle16_rel_pct": 30.03,
+    "marge_oracle32_abs": 0.01829,
+    "marge_oracle32_rel_pct": 30.22,
+    "risque_attendu": {
+     "general": 0.08021,
+     "religieux": 0.01699,
+     "composite": 0.08871
+    },
+    "hyp_distinctes": {
+     "tous": 6.089,
+     "general": 7.8257,
+     "religieux": 2.0367
+    },
+    "pct_clips_meilleure_que_top1": {
+     "tous": 25.1,
+     "general": 34.4286,
+     "religieux": 3.3333
+    },
+    "pct_clips_recompenses_differentes": {
+     "tous": 79.6,
+     "general": 95.0,
+     "religieux": 43.6667
+    },
+    "ecart_type_erreurs": {
+     "tous": 0.023,
+     "general": 0.0285,
+     "religieux": 0.0099
+    },
+    "ecart_type_risque_sous_p": {
+     "tous": 0.0159,
+     "general": 0.02,
+     "religieux": 0.0063
+    },
+    "entropie": {
+     "tous": 0.8342,
+     "general": 1.0816,
+     "religieux": 0.257
+    },
+    "entropie_normalisee": {
+     "tous": 0.4707,
+     "general": 0.5685,
+     "religieux": 0.2425
+    },
+    "masse_meilleures_hyp": {
+     "tous": 0.4869,
+     "general": 0.3501,
+     "religieux": 0.8062
+    },
+    "p_top1": {
+     "tous": 0.487,
+     "general": 0.361,
+     "religieux": 0.7809
+    },
+    "pct_argmax_poids_est_meilleure": {
+     "tous": 50.4,
+     "general": 36.8571,
+     "religieux": 82.0
+    },
+    "spearman_poids_erreur": {
+     "tous": -0.1077,
+     "general": -0.1013,
+     "religieux": -0.1776
+    },
+    "clips_spearman": 663
+   },
+   "C": {
+    "top1": {
+     "general": 0.05582,
+     "religieux": 0.00942,
+     "composite": 0.06053
+    },
+    "argmax_poids": {
+     "general": 0.05582,
+     "religieux": 0.00942,
+     "composite": 0.06053
+    },
+    "mbr16": {
+     "general": 0.05651,
+     "religieux": 0.00942,
+     "composite": 0.06122
+    },
+    "oracle@1": {
+     "general": 0.05582,
+     "religieux": 0.00942,
+     "composite": 0.06053
+    },
+    "oracle@2": {
+     "general": 0.04722,
+     "religieux": 0.00832,
+     "composite": 0.05138
+    },
+    "oracle@4": {
+     "general": 0.04142,
+     "religieux": 0.00794,
+     "composite": 0.04539
+    },
+    "oracle@8": {
+     "general": 0.03885,
+     "religieux": 0.00794,
+     "composite": 0.04282
+    },
+    "oracle@16": {
+     "general": 0.03838,
+     "religieux": 0.00794,
+     "composite": 0.04235
+    },
+    "oracle@32": {
+     "general": 0.03827,
+     "religieux": 0.00794,
+     "composite": 0.04224
+    },
+    "marge_oracle16_abs": 0.01818,
+    "marge_oracle16_rel_pct": 30.03,
+    "marge_oracle32_abs": 0.01829,
+    "marge_oracle32_rel_pct": 30.22,
+    "risque_attendu": {
+     "general": 0.05854,
+     "religieux": 0.00968,
+     "composite": 0.06338
+    },
+    "hyp_distinctes": {
+     "tous": 6.089,
+     "general": 7.8257,
+     "religieux": 2.0367
+    },
+    "pct_clips_meilleure_que_top1": {
+     "tous": 25.1,
+     "general": 34.4286,
+     "religieux": 3.3333
+    },
+    "pct_clips_recompenses_differentes": {
+     "tous": 79.6,
+     "general": 95.0,
+     "religieux": 43.6667
+    },
+    "ecart_type_erreurs": {
+     "tous": 0.023,
+     "general": 0.0285,
+     "religieux": 0.0099
+    },
+    "ecart_type_risque_sous_p": {
+     "tous": 0.0105,
+     "general": 0.0141,
+     "religieux": 0.0021
+    },
+    "entropie": {
+     "tous": 0.4584,
+     "general": 0.6237,
+     "religieux": 0.0727
+    },
+    "entropie_normalisee": {
+     "tous": 0.2298,
+     "general": 0.3034,
+     "religieux": 0.0578
+    },
+    "masse_meilleures_hyp": {
+     "tous": 0.7251,
+     "general": 0.6234,
+     "religieux": 0.9623
+    },
+    "p_top1": {
+     "tous": 0.8288,
+     "general": 0.7663,
+     "religieux": 0.9748
+    },
+    "pct_argmax_poids_est_meilleure": {
+     "tous": 74.9,
+     "general": 65.5714,
+     "religieux": 96.6667
+    },
+    "spearman_poids_erreur": {
+     "tous": -0.5014,
+     "general": -0.4834,
+     "religieux": -0.6959
+    },
+    "clips_spearman": 663
+   }
+  },
+  "score_faisceau_vs_proba_exacte": {
+   "A": {
+    "spearman": {
+     "tous": 0.9229,
+     "general": 0.9012,
+     "religieux": 0.9756
+    },
+    "ecart_abs_moyen_nats": {
+     "tous": 0.5034,
+     "general": 0.6066,
+     "religieux": 0.2625
+    }
+   },
+   "B": {
+    "spearman": {
+     "tous": 0.9681,
+     "general": 0.9704,
+     "religieux": 0.9461
+    },
+    "ecart_abs_moyen_nats": {
+     "tous": 0.3379,
+     "general": 0.4141,
+     "religieux": 0.1602
+    }
+   }
+  },
+  "decomposition_erreurs": {
+   "glouton": {
+    "general": {
+     "insertions": 0.01321,
+     "suppressions": 0.01817,
+     "substitutions": 0.09317,
+     "erreurs_ton_seul": 0.04775,
+     "erreurs_independantes_des_tons": 0.07679,
+     "total": 0.12454,
+     "confusions_ton": {
+      "high>sans_ton": 351,
+      "sans_ton>high": 283,
+      "sans_ton>rising": 61,
+      "high>rising": 40,
+      "rising>sans_ton": 36,
+      "rising>high": 30,
+      "sans_ton>low": 17,
+      "low>sans_ton": 15,
+      "high>low": 10,
+      "low>high": 6
+     },
+     "syllabes_ref": 17946
+    },
+    "religieux": {
+     "insertions": 0.00112,
+     "suppressions": 0.00378,
+     "substitutions": 0.01917,
+     "erreurs_ton_seul": 0.01455,
+     "erreurs_independantes_des_tons": 0.00951,
+     "total": 0.02407,
+     "confusions_ton": {
+      "sans_ton>high": 58,
+      "high>sans_ton": 30,
+      "rising>high": 7,
+      "rising>sans_ton": 4,
+      "high>rising": 3,
+      "sans_ton>rising": 2
+     },
+     "syllabes_ref": 7147
+    }
+   },
+   "A_top1": {
+    "general": {
+     "insertions": 0.01309,
+     "suppressions": 0.017,
+     "substitutions": 0.092,
+     "erreurs_ton_seul": 0.04725,
+     "erreurs_independantes_des_tons": 0.07484,
+     "total": 0.12209,
+     "confusions_ton": {
+      "high>sans_ton": 339,
+      "sans_ton>high": 295,
+      "sans_ton>rising": 60,
+      "high>rising": 39,
+      "rising>sans_ton": 34,
+      "rising>high": 30,
+      "sans_ton>low": 16,
+      "low>sans_ton": 12,
+      "high>low": 9,
+      "low>high": 6
+     },
+     "syllabes_ref": 17946
+    },
+    "religieux": {
+     "insertions": 0.00126,
+     "suppressions": 0.00378,
+     "substitutions": 0.01903,
+     "erreurs_ton_seul": 0.01441,
+     "erreurs_independantes_des_tons": 0.00965,
+     "total": 0.02407,
+     "confusions_ton": {
+      "sans_ton>high": 58,
+      "high>sans_ton": 29,
+      "rising>high": 7,
+      "rising>sans_ton": 4,
+      "high>rising": 3,
+      "sans_ton>rising": 2
+     },
+     "syllabes_ref": 7147
+    }
+   },
+   "A_or16": {
+    "general": {
+     "insertions": 0.0102,
+     "suppressions": 0.01471,
+     "substitutions": 0.06202,
+     "erreurs_ton_seul": 0.02859,
+     "erreurs_independantes_des_tons": 0.05834,
+     "total": 0.08693,
+     "confusions_ton": {
+      "high>sans_ton": 188,
+      "sans_ton>high": 174,
+      "sans_ton>rising": 42,
+      "rising>sans_ton": 30,
+      "high>rising": 28,
+      "rising>high": 20,
+      "sans_ton>low": 8,
+      "high>low": 8,
+      "low>sans_ton": 7,
+      "low>high": 4
+     },
+     "syllabes_ref": 17946
+    },
+    "religieux": {
+     "insertions": 0.00042,
+     "suppressions": 0.00322,
+     "substitutions": 0.0042,
+     "erreurs_ton_seul": 0.00266,
+     "erreurs_independantes_des_tons": 0.00518,
+     "total": 0.00784,
+     "confusions_ton": {
+      "sans_ton>high": 8,
+      "rising>high": 5,
+      "rising>sans_ton": 2,
+      "high>sans_ton": 2,
+      "high>rising": 1,
+      "sans_ton>rising": 1
+     },
+     "syllabes_ref": 7147
+    }
+   },
+   "A_or32": {
+    "general": {
+     "insertions": 0.0097,
+     "suppressions": 0.01449,
+     "substitutions": 0.05962,
+     "erreurs_ton_seul": 0.02719,
+     "erreurs_independantes_des_tons": 0.05661,
+     "total": 0.08381,
+     "confusions_ton": {
+      "high>sans_ton": 182,
+      "sans_ton>high": 163,
+      "sans_ton>rising": 41,
+      "high>rising": 28,
+      "rising>sans_ton": 26,
+      "rising>high": 18,
+      "high>low": 8,
+      "sans_ton>low": 7,
+      "low>sans_ton": 7,
+      "low>high": 4
+     },
+     "syllabes_ref": 17946
+    },
+    "religieux": {
+     "insertions": 0.00042,
+     "suppressions": 0.00308,
+     "substitutions": 0.00364,
+     "erreurs_ton_seul": 0.00224,
+     "erreurs_independantes_des_tons": 0.0049,
+     "total": 0.00714,
+     "confusions_ton": {
+      "sans_ton>high": 5,
+      "rising>high": 5,
+      "rising>sans_ton": 2,
+      "high>sans_ton": 2,
+      "high>rising": 1,
+      "sans_ton>rising": 1
+     },
+     "syllabes_ref": 7147
+    }
+   },
+   "B_top1": {
+    "general": {
+     "insertions": 0.00602,
+     "suppressions": 0.01505,
+     "substitutions": 0.03572,
+     "erreurs_ton_seul": 0.01805,
+     "erreurs_independantes_des_tons": 0.03873,
+     "total": 0.05678,
+     "confusions_ton": {
+      "high>sans_ton": 123,
+      "sans_ton>high": 116,
+      "sans_ton>rising": 22,
+      "rising>high": 14,
+      "high>rising": 13,
+      "rising>sans_ton": 11,
+      "low>sans_ton": 8,
+      "sans_ton>low": 7,
+      "low>high": 6,
+      "high>low": 3
+     },
+     "syllabes_ref": 17946
+    },
+    "religieux": {
+     "insertions": 0.00084,
+     "suppressions": 0.00322,
+     "substitutions": 0.0042,
+     "erreurs_ton_seul": 0.00252,
+     "erreurs_independantes_des_tons": 0.00574,
+     "total": 0.00826,
+     "confusions_ton": {
+      "sans_ton>high": 8,
+      "rising>high": 5,
+      "high>sans_ton": 3,
+      "sans_ton>rising": 1,
+      "rising>sans_ton": 1
+     },
+     "syllabes_ref": 7147
+    }
+   },
+   "B_or16": {
+    "general": {
+     "insertions": 0.00451,
+     "suppressions": 0.01293,
+     "substitutions": 0.02218,
+     "erreurs_ton_seul": 0.00858,
+     "erreurs_independantes_des_tons": 0.03104,
+     "total": 0.03962,
+     "confusions_ton": {
+      "sans_ton>high": 53,
+      "high>sans_ton": 53,
+      "sans_ton>rising": 10,
+      "rising>sans_ton": 8,
+      "rising>high": 8,
+      "high>rising": 8,
+      "low>high": 5,
+      "low>sans_ton": 4,
+      "sans_ton>low": 3,
+      "high>low": 1
+     },
+     "syllabes_ref": 17946
+    },
+    "religieux": {
+     "insertions": 0.0007,
+     "suppressions": 0.00294,
+     "substitutions": 0.00322,
+     "erreurs_ton_seul": 0.00182,
+     "erreurs_independantes_des_tons": 0.00504,
+     "total": 0.00686,
+     "confusions_ton": {
+      "rising>high": 5,
+      "sans_ton>high": 4,
+      "high>sans_ton": 2,
+      "sans_ton>rising": 1,
+      "rising>sans_ton": 1
+     },
+     "syllabes_ref": 7147
+    }
+   },
+   "B_or32": {
+    "general": {
+     "insertions": 0.00451,
+     "suppressions": 0.01293,
+     "substitutions": 0.02207,
+     "erreurs_ton_seul": 0.00847,
+     "erreurs_independantes_des_tons": 0.03104,
+     "total": 0.03951,
+     "confusions_ton": {
+      "high>sans_ton": 53,
+      "sans_ton>high": 51,
+      "sans_ton>rising": 10,
+      "rising>sans_ton": 8,
+      "rising>high": 8,
+      "high>rising": 8,
+      "low>high": 5,
+      "low>sans_ton": 4,
+      "sans_ton>low": 3,
+      "high>low": 1
+     },
+     "syllabes_ref": 17946
+    },
+    "religieux": {
+     "insertions": 0.0007,
+     "suppressions": 0.00294,
+     "substitutions": 0.00322,
+     "erreurs_ton_seul": 0.00182,
+     "erreurs_independantes_des_tons": 0.00504,
+     "total": 0.00686,
+     "confusions_ton": {
+      "rising>high": 5,
+      "sans_ton>high": 4,
+      "high>sans_ton": 2,
+      "sans_ton>rising": 1,
+      "rising>sans_ton": 1
+     },
+     "syllabes_ref": 7147
+    }
+   }
+  },
+  "corrigeable_par_oracle": {
+   "A_or16": {
+    "general": {
+     "insertions": 0.00289,
+     "suppressions": 0.00229,
+     "substitutions": 0.02998,
+     "erreurs_ton_seul": 0.01866,
+     "erreurs_independantes_des_tons": 0.0165,
+     "total": 0.03516
+    },
+    "religieux": {
+     "insertions": 0.00084,
+     "suppressions": 0.00056,
+     "substitutions": 0.01483,
+     "erreurs_ton_seul": 0.01175,
+     "erreurs_independantes_des_tons": 0.00447,
+     "total": 0.01623
+    }
+   },
+   "A_or32": {
+    "general": {
+     "insertions": 0.00339,
+     "suppressions": 0.00251,
+     "substitutions": 0.03238,
+     "erreurs_ton_seul": 0.02006,
+     "erreurs_independantes_des_tons": 0.01823,
+     "total": 0.03828
+    },
+    "religieux": {
+     "insertions": 0.00084,
+     "suppressions": 0.0007,
+     "substitutions": 0.01539,
+     "erreurs_ton_seul": 0.01217,
+     "erreurs_independantes_des_tons": 0.00475,
+     "total": 0.01693
+    }
+   },
+   "B_or16": {
+    "general": {
+     "insertions": 0.00151,
+     "suppressions": 0.00212,
+     "substitutions": 0.01354,
+     "erreurs_ton_seul": 0.00947,
+     "erreurs_independantes_des_tons": 0.00769,
+     "total": 0.01716
+    },
+    "religieux": {
+     "insertions": 0.00014,
+     "suppressions": 0.00028,
+     "substitutions": 0.00098,
+     "erreurs_ton_seul": 0.0007,
+     "erreurs_independantes_des_tons": 0.0007,
+     "total": 0.0014
+    }
+   },
+   "B_or32": {
+    "general": {
+     "insertions": 0.00151,
+     "suppressions": 0.00212,
+     "substitutions": 0.01365,
+     "erreurs_ton_seul": 0.00958,
+     "erreurs_independantes_des_tons": 0.00769,
+     "total": 0.01727
+    },
+    "religieux": {
+     "insertions": 0.00014,
+     "suppressions": 0.00028,
+     "substitutions": 0.00098,
+     "erreurs_ton_seul": 0.0007,
+     "erreurs_independantes_des_tons": 0.0007,
+     "total": 0.0014
+    }
+   }
+  },
+  "duree_s": 12
+ },
+ "b1u_val_A4": {
+  "tag": "b1u_val_A4",
+  "modele": "b1u",
+  "split": "val",
+  "pkl": "lm/val_logprobs.pkl",
+  "kenlm": [
+   "A_4.bin",
+   0.8,
+   1.0
+  ],
+  "faisceau": 32,
+  "echantillonnage": [
+   48,
+   16
+  ],
+  "clips": 1000,
+  "clips_general": 700,
+  "clips_religieux": 300,
+  "ids_sha1": "df5798f4165e7d31",
+  "glouton": {
+   "general": 0.17711,
+   "religieux": 0.04914,
+   "composite": 0.20168
+  },
+  "transcriptions_distinctes_sur_49_tirages": {
+   "tous": 35.541,
+   "general": 43.6943,
+   "religieux": 16.5167
+  },
+  "configs": {
+   "A": {
+    "top1": {
+     "general": 0.17503,
+     "religieux": 0.04927,
+     "composite": 0.19966
+    },
+    "argmax_poids": {
+     "general": 0.17552,
+     "religieux": 0.04964,
+     "composite": 0.20034
+    },
+    "mbr16": {
+     "general": 0.17544,
+     "religieux": 0.04968,
+     "composite": 0.20028
+    },
+    "oracle@1": {
+     "general": 0.17503,
+     "religieux": 0.04927,
+     "composite": 0.19966
+    },
+    "oracle@2": {
+     "general": 0.1656,
+     "religieux": 0.03899,
+     "composite": 0.1851
+    },
+    "oracle@4": {
+     "general": 0.1561,
+     "religieux": 0.03177,
+     "composite": 0.17198
+    },
+    "oracle@8": {
+     "general": 0.14699,
+     "religieux": 0.02553,
+     "composite": 0.15976
+    },
+    "oracle@16": {
+     "general": 0.13998,
+     "religieux": 0.02082,
+     "composite": 0.15039
+    },
+    "oracle@32": {
+     "general": 0.13494,
+     "religieux": 0.01945,
+     "composite": 0.14467
+    },
+    "marge_oracle16_abs": 0.04927,
+    "marge_oracle16_rel_pct": 24.68,
+    "marge_oracle32_abs": 0.05499,
+    "marge_oracle32_rel_pct": 27.54,
+    "risque_attendu": {
+     "general": 0.18564,
+     "religieux": 0.05757,
+     "composite": 0.21443
+    },
+    "hyp_distinctes": {
+     "tous": 24.769,
+     "general": 27.3414,
+     "religieux": 18.7667
+    },
+    "pct_clips_meilleure_que_top1": {
+     "tous": 66.3,
+     "general": 73.2857,
+     "religieux": 50.0
+    },
+    "pct_clips_recompenses_differentes": {
+     "tous": 99.0,
+     "general": 99.2857,
+     "religieux": 98.3333
+    },
+    "ecart_type_erreurs": {
+     "tous": 0.0341,
+     "general": 0.0334,
+     "religieux": 0.036
+    },
+    "ecart_type_risque_sous_p": {
+     "tous": 0.0288,
+     "general": 0.0302,
+     "religieux": 0.0256
+    },
+    "entropie": {
+     "tous": 2.4857,
+     "general": 2.8565,
+     "religieux": 1.6208
+    },
+    "entropie_normalisee": {
+     "tous": 0.772,
+     "general": 0.8674,
+     "religieux": 0.5492
+    },
+    "masse_meilleures_hyp": {
+     "tous": 0.2744,
+     "general": 0.2133,
+     "religieux": 0.417
+    },
+    "p_top1": {
+     "tous": 0.2654,
+     "general": 0.1635,
+     "religieux": 0.5033
+    },
+    "pct_argmax_poids_est_meilleure": {
+     "tous": 33.6,
+     "general": 26.5714,
+     "religieux": 50.0
+    },
+    "spearman_poids_erreur": {
+     "tous": -0.2885,
+     "general": -0.2608,
+     "religieux": -0.3547
+    },
+    "clips_spearman": 986
+   },
+   "S": {
+    "top1": {
+     "general": 0.17711,
+     "religieux": 0.04914,
+     "composite": 0.20168
+    },
+    "argmax_poids": {
+     "general": 0.17694,
+     "religieux": 0.04916,
+     "composite": 0.20152
+    },
+    "mbr16": {
+     "general": 0.17734,
+     "religieux": 0.04941,
+     "composite": 0.20205
+    },
+    "oracle@1": {
+     "general": 0.17711,
+     "religieux": 0.04914,
+     "composite": 0.20168
+    },
+    "oracle@2": {
+     "general": 0.16842,
+     "religieux": 0.03885,
+     "composite": 0.18784
+    },
+    "oracle@4": {
+     "general": 0.16307,
+     "religieux": 0.03142,
+     "composite": 0.17878
+    },
+    "oracle@8": {
+     "general": 0.15845,
+     "religieux": 0.02646,
+     "composite": 0.17168
+    },
+    "oracle@16": {
+     "general": 0.15121,
+     "religieux": 0.02366,
+     "composite": 0.16304
+    },
+    "oracle@32": {
+     "general": 0.15121,
+     "religieux": 0.02366,
+     "composite": 0.16304
+    },
+    "marge_oracle16_abs": 0.03864,
+    "marge_oracle16_rel_pct": 19.16,
+    "marge_oracle32_abs": 0.03864,
+    "marge_oracle32_rel_pct": 19.16,
+    "risque_attendu": {
+     "general": 0.18178,
+     "religieux": 0.05553,
+     "composite": 0.20955
+    },
+    "hyp_distinctes": {
+     "tous": 14.608,
+     "general": 15.7586,
+     "religieux": 11.9233
+    },
+    "pct_clips_meilleure_que_top1": {
+     "tous": 43.4,
+     "general": 42.7143,
+     "religieux": 45.0
+    },
+    "pct_clips_recompenses_differentes": {
+     "tous": 100.0,
+     "general": 100.0,
+     "religieux": 100.0
+    },
+    "ecart_type_erreurs": {
+     "tous": 0.0509,
+     "general": 0.0569,
+     "religieux": 0.0367
+    },
+    "ecart_type_risque_sous_p": {
+     "tous": 0.0204,
+     "general": 0.0192,
+     "religieux": 0.0232
+    },
+    "entropie": {
+     "tous": 0.9507,
+     "general": 0.8209,
+     "religieux": 1.2536
+    },
+    "entropie_normalisee": {
+     "tous": 0.3585,
+     "general": 0.2986,
+     "religieux": 0.4983
+    },
+    "masse_meilleures_hyp": {
+     "tous": 0.5035,
+     "general": 0.5176,
+     "religieux": 0.4705
+    },
+    "p_top1": {
+     "tous": 0.6515,
+     "general": 0.6957,
+     "religieux": 0.5483
+    },
+    "pct_argmax_poids_est_meilleure": {
+     "tous": 56.7,
+     "general": 57.2857,
+     "religieux": 55.3333
+    },
+    "spearman_poids_erreur": {
+     "tous": -0.5489,
+     "general": -0.5693,
+     "religieux": -0.5005
+    },
+    "clips_spearman": 995
+   },
+   "B": {
+    "top1": {
+     "general": 0.13703,
+     "religieux": 0.03844,
+     "composite": 0.15625
+    },
+    "argmax_poids": {
+     "general": 0.14485,
+     "religieux": 0.04442,
+     "composite": 0.16706
+    },
+    "mbr16": {
+     "general": 0.14348,
+     "religieux": 0.04456,
+     "composite": 0.16576
+    },
+    "oracle@1": {
+     "general": 0.13703,
+     "religieux": 0.03844,
+     "composite": 0.15625
+    },
+    "oracle@2": {
+     "general": 0.12537,
+     "religieux": 0.02925,
+     "composite": 0.14
+    },
+    "oracle@4": {
+     "general": 0.11804,
+     "religieux": 0.02326,
+     "composite": 0.12967
+    },
+    "oracle@8": {
+     "general": 0.1125,
+     "religieux": 0.02083,
+     "composite": 0.12291
+    },
+    "oracle@16": {
+     "general": 0.1099,
+     "religieux": 0.01952,
+     "composite": 0.11966
+    },
+    "oracle@32": {
+     "general": 0.10941,
+     "religieux": 0.01938,
+     "composite": 0.1191
+    },
+    "marge_oracle16_abs": 0.03659,
+    "marge_oracle16_rel_pct": 23.42,
+    "marge_oracle32_abs": 0.03715,
+    "marge_oracle32_rel_pct": 23.78,
+    "risque_attendu": {
+     "general": 0.14867,
+     "religieux": 0.04818,
+     "composite": 0.17276
+    },
+    "hyp_distinctes": {
+     "tous": 11.133,
+     "general": 12.7143,
+     "religieux": 7.4433
+    },
+    "pct_clips_meilleure_que_top1": {
+     "tous": 46.4,
+     "general": 51.5714,
+     "religieux": 34.3333
+    },
+    "pct_clips_recompenses_differentes": {
+     "tous": 93.1,
+     "general": 96.0,
+     "religieux": 86.3333
+    },
+    "ecart_type_erreurs": {
+     "tous": 0.0295,
+     "general": 0.0302,
+     "religieux": 0.0278
+    },
+    "ecart_type_risque_sous_p": {
+     "tous": 0.0211,
+     "general": 0.0222,
+     "religieux": 0.0185
+    },
+    "entropie": {
+     "tous": 1.2787,
+     "general": 1.4564,
+     "religieux": 0.864
+    },
+    "entropie_normalisee": {
+     "tous": 0.5556,
+     "general": 0.6017,
+     "religieux": 0.4482
+    },
+    "masse_meilleures_hyp": {
+     "tous": 0.3965,
+     "general": 0.3333,
+     "religieux": 0.5441
+    },
+    "p_top1": {
+     "tous": 0.3742,
+     "general": 0.2874,
+     "religieux": 0.5768
+    },
+    "pct_argmax_poids_est_meilleure": {
+     "tous": 44.0,
+     "general": 37.4286,
+     "religieux": 59.3333
+    },
+    "spearman_poids_erreur": {
+     "tous": -0.301,
+     "general": -0.2684,
+     "religieux": -0.3987
+    },
+    "clips_spearman": 874
+   },
+   "C": {
+    "top1": {
+     "general": 0.13703,
+     "religieux": 0.03844,
+     "composite": 0.15625
+    },
+    "argmax_poids": {
+     "general": 0.13703,
+     "religieux": 0.03844,
+     "composite": 0.15625
+    },
+    "mbr16": {
+     "general": 0.13731,
+     "religieux": 0.03857,
+     "composite": 0.15659
+    },
+    "oracle@1": {
+     "general": 0.13703,
+     "religieux": 0.03844,
+     "composite": 0.15625
+    },
+    "oracle@2": {
+     "general": 0.12537,
+     "religieux": 0.02925,
+     "composite": 0.14
+    },
+    "oracle@4": {
+     "general": 0.11804,
+     "religieux": 0.02326,
+     "composite": 0.12967
+    },
+    "oracle@8": {
+     "general": 0.1125,
+     "religieux": 0.02083,
+     "composite": 0.12291
+    },
+    "oracle@16": {
+     "general": 0.1099,
+     "religieux": 0.01952,
+     "composite": 0.11966
+    },
+    "oracle@32": {
+     "general": 0.10941,
+     "religieux": 0.01938,
+     "composite": 0.1191
+    },
+    "marge_oracle16_abs": 0.03659,
+    "marge_oracle16_rel_pct": 23.42,
+    "marge_oracle32_abs": 0.03715,
+    "marge_oracle32_rel_pct": 23.78,
+    "risque_attendu": {
+     "general": 0.14003,
+     "religieux": 0.04124,
+     "composite": 0.16065
+    },
+    "hyp_distinctes": {
+     "tous": 11.133,
+     "general": 12.7143,
+     "religieux": 7.4433
+    },
+    "pct_clips_meilleure_que_top1": {
+     "tous": 46.4,
+     "general": 51.5714,
+     "religieux": 34.3333
+    },
+    "pct_clips_recompenses_differentes": {
+     "tous": 93.1,
+     "general": 96.0,
+     "religieux": 86.3333
+    },
+    "ecart_type_erreurs": {
+     "tous": 0.0295,
+     "general": 0.0302,
+     "religieux": 0.0278
+    },
+    "ecart_type_risque_sous_p": {
+     "tous": 0.0173,
+     "general": 0.0184,
+     "religieux": 0.0147
+    },
+    "entropie": {
+     "tous": 0.9575,
+     "general": 1.1033,
+     "religieux": 0.6172
+    },
+    "entropie_normalisee": {
+     "tous": 0.3943,
+     "general": 0.4363,
+     "religieux": 0.2964
+    },
+    "masse_meilleures_hyp": {
+     "tous": 0.5026,
+     "general": 0.4484,
+     "religieux": 0.6293
+    },
+    "p_top1": {
+     "tous": 0.6541,
+     "general": 0.6008,
+     "religieux": 0.7784
+    },
+    "pct_argmax_poids_est_meilleure": {
+     "tous": 53.6,
+     "general": 48.4286,
+     "religieux": 65.6667
+    },
+    "spearman_poids_erreur": {
+     "tous": -0.3848,
+     "general": -0.3529,
+     "religieux": -0.4804
+    },
+    "clips_spearman": 874
+   }
+  },
+  "score_faisceau_vs_proba_exacte": {
+   "A": {
+    "spearman": {
+     "tous": 0.9032,
+     "general": 0.8717,
+     "religieux": 0.9789
+    },
+    "ecart_abs_moyen_nats": {
+     "tous": 0.5791,
+     "general": 0.7076,
+     "religieux": 0.2793
+    }
+   },
+   "B": {
+    "spearman": {
+     "tous": 0.9583,
+     "general": 0.9538,
+     "religieux": 0.9719
+    },
+    "ecart_abs_moyen_nats": {
+     "tous": 0.6291,
+     "general": 0.6913,
+     "religieux": 0.4841
+    }
+   }
+  },
+  "decomposition_erreurs": {
+   "glouton": {
+    "general": {
+     "insertions": 0.02725,
+     "suppressions": 0.02588,
+     "substitutions": 0.12377,
+     "erreurs_ton_seul": 0.05229,
+     "erreurs_independantes_des_tons": 0.12461,
+     "total": 0.1769,
+     "confusions_ton": {
+      "high>sans_ton": 399,
+      "sans_ton>high": 336,
+      "rising>sans_ton": 67,
+      "sans_ton>rising": 62,
+      "rising>high": 53,
+      "sans_ton>low": 27,
+      "high>rising": 22,
+      "low>sans_ton": 14,
+      "high>low": 6,
+      "high>high+high": 4
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00164,
+     "suppressions": 0.00388,
+     "substitutions": 0.04355,
+     "erreurs_ton_seul": 0.02521,
+     "erreurs_independantes_des_tons": 0.02386,
+     "total": 0.04907,
+     "confusions_ton": {
+      "sans_ton>high": 83,
+      "high>sans_ton": 57,
+      "rising>high": 11,
+      "rising>sans_ton": 6,
+      "sans_ton>rising": 5,
+      "high>rising": 3,
+      "low>sans_ton": 2,
+      "rising>low": 1,
+      "sans_ton>low": 1
+     },
+     "syllabes_ref": 6705
+    }
+   },
+   "A_top1": {
+    "general": {
+     "insertions": 0.02741,
+     "suppressions": 0.0252,
+     "substitutions": 0.12225,
+     "erreurs_ton_seul": 0.05139,
+     "erreurs_independantes_des_tons": 0.12345,
+     "total": 0.17485,
+     "confusions_ton": {
+      "high>sans_ton": 372,
+      "sans_ton>high": 352,
+      "sans_ton>rising": 64,
+      "rising>sans_ton": 63,
+      "rising>high": 55,
+      "sans_ton>low": 27,
+      "high>rising": 22,
+      "low>sans_ton": 13,
+      "high>low": 5,
+      "low>high": 1
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00194,
+     "suppressions": 0.00388,
+     "substitutions": 0.0434,
+     "erreurs_ton_seul": 0.02491,
+     "erreurs_independantes_des_tons": 0.02431,
+     "total": 0.04922,
+     "confusions_ton": {
+      "sans_ton>high": 86,
+      "high>sans_ton": 54,
+      "rising>high": 11,
+      "rising>sans_ton": 5,
+      "sans_ton>rising": 5,
+      "high>rising": 3,
+      "rising>low": 1,
+      "sans_ton>low": 1,
+      "low>sans_ton": 1
+     },
+     "syllabes_ref": 6705
+    }
+   },
+   "A_or16": {
+    "general": {
+     "insertions": 0.02409,
+     "suppressions": 0.02335,
+     "substitutions": 0.09389,
+     "erreurs_ton_seul": 0.03503,
+     "erreurs_independantes_des_tons": 0.10631,
+     "total": 0.14134,
+     "confusions_ton": {
+      "high>sans_ton": 244,
+      "sans_ton>high": 231,
+      "rising>sans_ton": 49,
+      "rising>high": 42,
+      "sans_ton>rising": 41,
+      "sans_ton>low": 22,
+      "high>rising": 19,
+      "low>sans_ton": 9,
+      "high>low": 5,
+      "low>high": 1
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00104,
+     "suppressions": 0.00239,
+     "substitutions": 0.01775,
+     "erreurs_ton_seul": 0.00835,
+     "erreurs_independantes_des_tons": 0.01283,
+     "total": 0.02118,
+     "confusions_ton": {
+      "sans_ton>high": 24,
+      "high>sans_ton": 20,
+      "rising>sans_ton": 4,
+      "rising>high": 4,
+      "sans_ton>rising": 2,
+      "rising>low": 1,
+      "high>rising": 1
+     },
+     "syllabes_ref": 6705
+    }
+   },
+   "A_or32": {
+    "general": {
+     "insertions": 0.02351,
+     "suppressions": 0.02293,
+     "substitutions": 0.09021,
+     "erreurs_ton_seul": 0.03345,
+     "erreurs_independantes_des_tons": 0.1032,
+     "total": 0.13666,
+     "confusions_ton": {
+      "high>sans_ton": 231,
+      "sans_ton>high": 220,
+      "rising>sans_ton": 47,
+      "rising>high": 44,
+      "sans_ton>rising": 38,
+      "sans_ton>low": 22,
+      "high>rising": 19,
+      "low>sans_ton": 8,
+      "high>low": 4,
+      "low>rising": 1
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00104,
+     "suppressions": 0.00239,
+     "substitutions": 0.01641,
+     "erreurs_ton_seul": 0.00746,
+     "erreurs_independantes_des_tons": 0.01238,
+     "total": 0.01984,
+     "confusions_ton": {
+      "sans_ton>high": 21,
+      "high>sans_ton": 19,
+      "rising>sans_ton": 4,
+      "rising>high": 3,
+      "sans_ton>rising": 1,
+      "rising>low": 1,
+      "high>rising": 1
+     },
+     "syllabes_ref": 6705
+    }
+   },
+   "B_top1": {
+    "general": {
+     "insertions": 0.01867,
+     "suppressions": 0.03277,
+     "substitutions": 0.08653,
+     "erreurs_ton_seul": 0.03908,
+     "erreurs_independantes_des_tons": 0.09889,
+     "total": 0.13797,
+     "confusions_ton": {
+      "high>sans_ton": 292,
+      "sans_ton>high": 274,
+      "rising>sans_ton": 42,
+      "rising>high": 36,
+      "sans_ton>rising": 29,
+      "high>rising": 25,
+      "sans_ton>low": 24,
+      "low>sans_ton": 12,
+      "low>high": 4,
+      "high>low": 3
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00194,
+     "suppressions": 0.00582,
+     "substitutions": 0.02983,
+     "erreurs_ton_seul": 0.01775,
+     "erreurs_independantes_des_tons": 0.01984,
+     "total": 0.03758,
+     "confusions_ton": {
+      "sans_ton>high": 55,
+      "high>sans_ton": 40,
+      "rising>high": 11,
+      "rising>sans_ton": 7,
+      "sans_ton>rising": 3,
+      "high>rising": 2,
+      "low>sans_ton": 1
+     },
+     "syllabes_ref": 6705
+    }
+   },
+   "B_or16": {
+    "general": {
+     "insertions": 0.01646,
+     "suppressions": 0.02993,
+     "substitutions": 0.0657,
+     "erreurs_ton_seul": 0.02556,
+     "erreurs_independantes_des_tons": 0.08653,
+     "total": 0.11209,
+     "confusions_ton": {
+      "high>sans_ton": 184,
+      "sans_ton>high": 173,
+      "rising>sans_ton": 31,
+      "rising>high": 23,
+      "sans_ton>low": 21,
+      "sans_ton>rising": 20,
+      "high>rising": 19,
+      "low>sans_ton": 10,
+      "low>high": 3,
+      "high>low": 2
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00089,
+     "suppressions": 0.00418,
+     "substitutions": 0.01372,
+     "erreurs_ton_seul": 0.00567,
+     "erreurs_independantes_des_tons": 0.01312,
+     "total": 0.01879,
+     "confusions_ton": {
+      "high>sans_ton": 15,
+      "sans_ton>high": 14,
+      "rising>high": 4,
+      "rising>sans_ton": 2,
+      "rising>low": 1,
+      "high>rising": 1,
+      "low>sans_ton": 1
+     },
+     "syllabes_ref": 6705
+    }
+   },
+   "B_or32": {
+    "general": {
+     "insertions": 0.01641,
+     "suppressions": 0.02982,
+     "substitutions": 0.06538,
+     "erreurs_ton_seul": 0.02535,
+     "erreurs_independantes_des_tons": 0.08627,
+     "total": 0.11162,
+     "confusions_ton": {
+      "high>sans_ton": 180,
+      "sans_ton>high": 173,
+      "rising>sans_ton": 31,
+      "rising>high": 23,
+      "sans_ton>low": 21,
+      "sans_ton>rising": 20,
+      "high>rising": 19,
+      "low>sans_ton": 10,
+      "low>high": 3,
+      "high>low": 2
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00089,
+     "suppressions": 0.00418,
+     "substitutions": 0.01357,
+     "erreurs_ton_seul": 0.00552,
+     "erreurs_independantes_des_tons": 0.01312,
+     "total": 0.01864,
+     "confusions_ton": {
+      "high>sans_ton": 14,
+      "sans_ton>high": 14,
+      "rising>high": 4,
+      "rising>sans_ton": 2,
+      "rising>low": 1,
+      "high>rising": 1,
+      "low>sans_ton": 1
+     },
+     "syllabes_ref": 6705
+    }
+   }
+  },
+  "corrigeable_par_oracle": {
+   "A_or16": {
+    "general": {
+     "insertions": 0.00332,
+     "suppressions": 0.00185,
+     "substitutions": 0.02836,
+     "erreurs_ton_seul": 0.01636,
+     "erreurs_independantes_des_tons": 0.01714,
+     "total": 0.03351
+    },
+    "religieux": {
+     "insertions": 0.0009,
+     "suppressions": 0.00149,
+     "substitutions": 0.02565,
+     "erreurs_ton_seul": 0.01656,
+     "erreurs_independantes_des_tons": 0.01148,
+     "total": 0.02804
+    }
+   },
+   "A_or32": {
+    "general": {
+     "insertions": 0.0039,
+     "suppressions": 0.00227,
+     "substitutions": 0.03204,
+     "erreurs_ton_seul": 0.01794,
+     "erreurs_independantes_des_tons": 0.02025,
+     "total": 0.03819
+    },
+    "religieux": {
+     "insertions": 0.0009,
+     "suppressions": 0.00149,
+     "substitutions": 0.02699,
+     "erreurs_ton_seul": 0.01745,
+     "erreurs_independantes_des_tons": 0.01193,
+     "total": 0.02938
+    }
+   },
+   "B_or16": {
+    "general": {
+     "insertions": 0.00221,
+     "suppressions": 0.00284,
+     "substitutions": 0.02083,
+     "erreurs_ton_seul": 0.01352,
+     "erreurs_independantes_des_tons": 0.01236,
+     "total": 0.02588
+    },
+    "religieux": {
+     "insertions": 0.00105,
+     "suppressions": 0.00164,
+     "substitutions": 0.01611,
+     "erreurs_ton_seul": 0.01208,
+     "erreurs_independantes_des_tons": 0.00672,
+     "total": 0.01879
+    }
+   },
+   "B_or32": {
+    "general": {
+     "insertions": 0.00226,
+     "suppressions": 0.00295,
+     "substitutions": 0.02115,
+     "erreurs_ton_seul": 0.01373,
+     "erreurs_independantes_des_tons": 0.01262,
+     "total": 0.02635
+    },
+    "religieux": {
+     "insertions": 0.00105,
+     "suppressions": 0.00164,
+     "substitutions": 0.01626,
+     "erreurs_ton_seul": 0.01223,
+     "erreurs_independantes_des_tons": 0.00672,
+     "total": 0.01894
+    }
+   }
+  },
+  "duree_s": 15
+ },
+ "b1u_val_A5": {
+  "tag": "b1u_val_A5",
+  "modele": "b1u",
+  "split": "val",
+  "pkl": "lm/val_logprobs.pkl",
+  "kenlm": [
+   "A_5.bin",
+   0.5,
+   0.5
+  ],
+  "faisceau": 32,
+  "echantillonnage": [
+   48,
+   16
+  ],
+  "clips": 1000,
+  "clips_general": 700,
+  "clips_religieux": 300,
+  "ids_sha1": "df5798f4165e7d31",
+  "glouton": {
+   "general": 0.17711,
+   "religieux": 0.04914,
+   "composite": 0.20168
+  },
+  "transcriptions_distinctes_sur_49_tirages": {
+   "tous": 35.541,
+   "general": 43.6943,
+   "religieux": 16.5167
+  },
+  "configs": {
+   "A": {
+    "top1": {
+     "general": 0.17503,
+     "religieux": 0.04927,
+     "composite": 0.19966
+    },
+    "argmax_poids": {
+     "general": 0.17552,
+     "religieux": 0.04964,
+     "composite": 0.20034
+    },
+    "mbr16": {
+     "general": 0.17544,
+     "religieux": 0.04968,
+     "composite": 0.20028
+    },
+    "oracle@1": {
+     "general": 0.17503,
+     "religieux": 0.04927,
+     "composite": 0.19966
+    },
+    "oracle@2": {
+     "general": 0.1656,
+     "religieux": 0.03899,
+     "composite": 0.1851
+    },
+    "oracle@4": {
+     "general": 0.1561,
+     "religieux": 0.03177,
+     "composite": 0.17198
+    },
+    "oracle@8": {
+     "general": 0.14699,
+     "religieux": 0.02553,
+     "composite": 0.15976
+    },
+    "oracle@16": {
+     "general": 0.13998,
+     "religieux": 0.02082,
+     "composite": 0.15039
+    },
+    "oracle@32": {
+     "general": 0.13494,
+     "religieux": 0.01945,
+     "composite": 0.14467
+    },
+    "marge_oracle16_abs": 0.04927,
+    "marge_oracle16_rel_pct": 24.68,
+    "marge_oracle32_abs": 0.05499,
+    "marge_oracle32_rel_pct": 27.54,
+    "risque_attendu": {
+     "general": 0.18564,
+     "religieux": 0.05757,
+     "composite": 0.21443
+    },
+    "hyp_distinctes": {
+     "tous": 24.769,
+     "general": 27.3414,
+     "religieux": 18.7667
+    },
+    "pct_clips_meilleure_que_top1": {
+     "tous": 66.3,
+     "general": 73.2857,
+     "religieux": 50.0
+    },
+    "pct_clips_recompenses_differentes": {
+     "tous": 99.0,
+     "general": 99.2857,
+     "religieux": 98.3333
+    },
+    "ecart_type_erreurs": {
+     "tous": 0.0341,
+     "general": 0.0334,
+     "religieux": 0.036
+    },
+    "ecart_type_risque_sous_p": {
+     "tous": 0.0288,
+     "general": 0.0302,
+     "religieux": 0.0256
+    },
+    "entropie": {
+     "tous": 2.4857,
+     "general": 2.8565,
+     "religieux": 1.6208
+    },
+    "entropie_normalisee": {
+     "tous": 0.772,
+     "general": 0.8674,
+     "religieux": 0.5492
+    },
+    "masse_meilleures_hyp": {
+     "tous": 0.2744,
+     "general": 0.2133,
+     "religieux": 0.417
+    },
+    "p_top1": {
+     "tous": 0.2654,
+     "general": 0.1635,
+     "religieux": 0.5033
+    },
+    "pct_argmax_poids_est_meilleure": {
+     "tous": 33.6,
+     "general": 26.5714,
+     "religieux": 50.0
+    },
+    "spearman_poids_erreur": {
+     "tous": -0.2885,
+     "general": -0.2608,
+     "religieux": -0.3547
+    },
+    "clips_spearman": 986
+   },
+   "S": {
+    "top1": {
+     "general": 0.17711,
+     "religieux": 0.04914,
+     "composite": 0.20168
+    },
+    "argmax_poids": {
+     "general": 0.17694,
+     "religieux": 0.04916,
+     "composite": 0.20152
+    },
+    "mbr16": {
+     "general": 0.17734,
+     "religieux": 0.04941,
+     "composite": 0.20205
+    },
+    "oracle@1": {
+     "general": 0.17711,
+     "religieux": 0.04914,
+     "composite": 0.20168
+    },
+    "oracle@2": {
+     "general": 0.16842,
+     "religieux": 0.03885,
+     "composite": 0.18784
+    },
+    "oracle@4": {
+     "general": 0.16307,
+     "religieux": 0.03142,
+     "composite": 0.17878
+    },
+    "oracle@8": {
+     "general": 0.15845,
+     "religieux": 0.02646,
+     "composite": 0.17168
+    },
+    "oracle@16": {
+     "general": 0.15121,
+     "religieux": 0.02366,
+     "composite": 0.16304
+    },
+    "oracle@32": {
+     "general": 0.15121,
+     "religieux": 0.02366,
+     "composite": 0.16304
+    },
+    "marge_oracle16_abs": 0.03864,
+    "marge_oracle16_rel_pct": 19.16,
+    "marge_oracle32_abs": 0.03864,
+    "marge_oracle32_rel_pct": 19.16,
+    "risque_attendu": {
+     "general": 0.18178,
+     "religieux": 0.05553,
+     "composite": 0.20955
+    },
+    "hyp_distinctes": {
+     "tous": 14.608,
+     "general": 15.7586,
+     "religieux": 11.9233
+    },
+    "pct_clips_meilleure_que_top1": {
+     "tous": 43.4,
+     "general": 42.7143,
+     "religieux": 45.0
+    },
+    "pct_clips_recompenses_differentes": {
+     "tous": 100.0,
+     "general": 100.0,
+     "religieux": 100.0
+    },
+    "ecart_type_erreurs": {
+     "tous": 0.0509,
+     "general": 0.0569,
+     "religieux": 0.0367
+    },
+    "ecart_type_risque_sous_p": {
+     "tous": 0.0204,
+     "general": 0.0192,
+     "religieux": 0.0232
+    },
+    "entropie": {
+     "tous": 0.9507,
+     "general": 0.8209,
+     "religieux": 1.2536
+    },
+    "entropie_normalisee": {
+     "tous": 0.3585,
+     "general": 0.2986,
+     "religieux": 0.4983
+    },
+    "masse_meilleures_hyp": {
+     "tous": 0.5035,
+     "general": 0.5176,
+     "religieux": 0.4705
+    },
+    "p_top1": {
+     "tous": 0.6515,
+     "general": 0.6957,
+     "religieux": 0.5483
+    },
+    "pct_argmax_poids_est_meilleure": {
+     "tous": 56.7,
+     "general": 57.2857,
+     "religieux": 55.3333
+    },
+    "spearman_poids_erreur": {
+     "tous": -0.5489,
+     "general": -0.5693,
+     "religieux": -0.5005
+    },
+    "clips_spearman": 995
+   },
+   "B": {
+    "top1": {
+     "general": 0.13826,
+     "religieux": 0.0391,
+     "composite": 0.15781
+    },
+    "argmax_poids": {
+     "general": 0.14977,
+     "religieux": 0.04586,
+     "composite": 0.1727
+    },
+    "mbr16": {
+     "general": 0.14816,
+     "religieux": 0.04607,
+     "composite": 0.17119
+    },
+    "oracle@1": {
+     "general": 0.13826,
+     "religieux": 0.0391,
+     "composite": 0.15781
+    },
+    "oracle@2": {
+     "general": 0.12692,
+     "religieux": 0.0285,
+     "composite": 0.14117
+    },
+    "oracle@4": {
+     "general": 0.11763,
+     "religieux": 0.02337,
+     "composite": 0.12931
+    },
+    "oracle@8": {
+     "general": 0.11145,
+     "religieux": 0.0197,
+     "composite": 0.1213
+    },
+    "oracle@16": {
+     "general": 0.10832,
+     "religieux": 0.018,
+     "composite": 0.11732
+    },
+    "oracle@32": {
+     "general": 0.10717,
+     "religieux": 0.01787,
+     "composite": 0.1161
+    },
+    "marge_oracle16_abs": 0.04049,
+    "marge_oracle16_rel_pct": 25.66,
+    "marge_oracle32_abs": 0.04171,
+    "marge_oracle32_rel_pct": 26.43,
+    "risque_attendu": {
+     "general": 0.15408,
+     "religieux": 0.04945,
+     "composite": 0.1788
+    },
+    "hyp_distinctes": {
+     "tous": 14.991,
+     "general": 17.2986,
+     "religieux": 9.6067
+    },
+    "pct_clips_meilleure_que_top1": {
+     "tous": 52.3,
+     "general": 58.8571,
+     "religieux": 37.0
+    },
+    "pct_clips_recompenses_differentes": {
+     "tous": 96.6,
+     "general": 98.4286,
+     "religieux": 92.3333
+    },
+    "ecart_type_erreurs": {
+     "tous": 0.0318,
+     "general": 0.0322,
+     "religieux": 0.0308
+    },
+    "ecart_type_risque_sous_p": {
+     "tous": 0.0233,
+     "general": 0.0248,
+     "religieux": 0.0197
+    },
+    "entropie": {
+     "tous": 1.576,
+     "general": 1.8191,
+     "religieux": 1.0085
+    },
+    "entropie_normalisee": {
+     "tous": 0.5943,
+     "general": 0.6523,
+     "religieux": 0.4589
+    },
+    "masse_meilleures_hyp": {
+     "tous": 0.3306,
+     "general": 0.2545,
+     "religieux": 0.5079
+    },
+    "p_top1": {
+     "tous": 0.3204,
+     "general": 0.2324,
+     "religieux": 0.5257
+    },
+    "pct_argmax_poids_est_meilleure": {
+     "tous": 37.6,
+     "general": 30.0,
+     "religieux": 55.3333
+    },
+    "spearman_poids_erreur": {
+     "tous": -0.2647,
+     "general": -0.2261,
+     "religieux": -0.3705
+    },
+    "clips_spearman": 936
+   },
+   "C": {
+    "top1": {
+     "general": 0.13826,
+     "religieux": 0.0391,
+     "composite": 0.15781
+    },
+    "argmax_poids": {
+     "general": 0.13826,
+     "religieux": 0.0391,
+     "composite": 0.15781
+    },
+    "mbr16": {
+     "general": 0.13743,
+     "religieux": 0.04041,
+     "composite": 0.15763
+    },
+    "oracle@1": {
+     "general": 0.13826,
+     "religieux": 0.0391,
+     "composite": 0.15781
+    },
+    "oracle@2": {
+     "general": 0.12692,
+     "religieux": 0.0285,
+     "composite": 0.14117
+    },
+    "oracle@4": {
+     "general": 0.11763,
+     "religieux": 0.02337,
+     "composite": 0.12931
+    },
+    "oracle@8": {
+     "general": 0.11145,
+     "religieux": 0.0197,
+     "composite": 0.1213
+    },
+    "oracle@16": {
+     "general": 0.10832,
+     "religieux": 0.018,
+     "composite": 0.11732
+    },
+    "oracle@32": {
+     "general": 0.10717,
+     "religieux": 0.01787,
+     "composite": 0.1161
+    },
+    "marge_oracle16_abs": 0.04049,
+    "marge_oracle16_rel_pct": 25.66,
+    "marge_oracle32_abs": 0.04171,
+    "marge_oracle32_rel_pct": 26.43,
+    "risque_attendu": {
+     "general": 0.14274,
+     "religieux": 0.04282,
+     "composite": 0.16415
+    },
+    "hyp_distinctes": {
+     "tous": 14.991,
+     "general": 17.2986,
+     "religieux": 9.6067
+    },
+    "pct_clips_meilleure_que_top1": {
+     "tous": 52.3,
+     "general": 58.8571,
+     "religieux": 37.0
+    },
+    "pct_clips_recompenses_differentes": {
+     "tous": 96.6,
+     "general": 98.4286,
+     "religieux": 92.3333
+    },
+    "ecart_type_erreurs": {
+     "tous": 0.0318,
+     "general": 0.0322,
+     "religieux": 0.0308
+    },
+    "ecart_type_risque_sous_p": {
+     "tous": 0.0204,
+     "general": 0.0215,
+     "religieux": 0.0179
+    },
+    "entropie": {
+     "tous": 1.2284,
+     "general": 1.419,
+     "religieux": 0.7836
+    },
+    "entropie_normalisee": {
+     "tous": 0.4503,
+     "general": 0.4981,
+     "religieux": 0.3389
+    },
+    "masse_meilleures_hyp": {
+     "tous": 0.4429,
+     "general": 0.3778,
+     "religieux": 0.5948
+    },
+    "p_top1": {
+     "tous": 0.5804,
+     "general": 0.517,
+     "religieux": 0.7283
+    },
+    "pct_argmax_poids_est_meilleure": {
+     "tous": 47.7,
+     "general": 41.1429,
+     "religieux": 63.0
+    },
+    "spearman_poids_erreur": {
+     "tous": -0.3802,
+     "general": -0.3533,
+     "religieux": -0.4542
+    },
+    "clips_spearman": 936
+   }
+  },
+  "score_faisceau_vs_proba_exacte": {
+   "A": {
+    "spearman": {
+     "tous": 0.9032,
+     "general": 0.8717,
+     "religieux": 0.9789
+    },
+    "ecart_abs_moyen_nats": {
+     "tous": 0.5791,
+     "general": 0.7076,
+     "religieux": 0.2793
+    }
+   },
+   "B": {
+    "spearman": {
+     "tous": 0.9608,
+     "general": 0.9561,
+     "religieux": 0.9736
+    },
+    "ecart_abs_moyen_nats": {
+     "tous": 0.4869,
+     "general": 0.5683,
+     "religieux": 0.297
+    }
+   }
+  },
+  "decomposition_erreurs": {
+   "glouton": {
+    "general": {
+     "insertions": 0.02725,
+     "suppressions": 0.02588,
+     "substitutions": 0.12377,
+     "erreurs_ton_seul": 0.05229,
+     "erreurs_independantes_des_tons": 0.12461,
+     "total": 0.1769,
+     "confusions_ton": {
+      "high>sans_ton": 399,
+      "sans_ton>high": 336,
+      "rising>sans_ton": 67,
+      "sans_ton>rising": 62,
+      "rising>high": 53,
+      "sans_ton>low": 27,
+      "high>rising": 22,
+      "low>sans_ton": 14,
+      "high>low": 6,
+      "high>high+high": 4
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00164,
+     "suppressions": 0.00388,
+     "substitutions": 0.04355,
+     "erreurs_ton_seul": 0.02521,
+     "erreurs_independantes_des_tons": 0.02386,
+     "total": 0.04907,
+     "confusions_ton": {
+      "sans_ton>high": 83,
+      "high>sans_ton": 57,
+      "rising>high": 11,
+      "rising>sans_ton": 6,
+      "sans_ton>rising": 5,
+      "high>rising": 3,
+      "low>sans_ton": 2,
+      "rising>low": 1,
+      "sans_ton>low": 1
+     },
+     "syllabes_ref": 6705
+    }
+   },
+   "A_top1": {
+    "general": {
+     "insertions": 0.02741,
+     "suppressions": 0.0252,
+     "substitutions": 0.12225,
+     "erreurs_ton_seul": 0.05139,
+     "erreurs_independantes_des_tons": 0.12345,
+     "total": 0.17485,
+     "confusions_ton": {
+      "high>sans_ton": 372,
+      "sans_ton>high": 352,
+      "sans_ton>rising": 64,
+      "rising>sans_ton": 63,
+      "rising>high": 55,
+      "sans_ton>low": 27,
+      "high>rising": 22,
+      "low>sans_ton": 13,
+      "high>low": 5,
+      "low>high": 1
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00194,
+     "suppressions": 0.00388,
+     "substitutions": 0.0434,
+     "erreurs_ton_seul": 0.02491,
+     "erreurs_independantes_des_tons": 0.02431,
+     "total": 0.04922,
+     "confusions_ton": {
+      "sans_ton>high": 86,
+      "high>sans_ton": 54,
+      "rising>high": 11,
+      "rising>sans_ton": 5,
+      "sans_ton>rising": 5,
+      "high>rising": 3,
+      "rising>low": 1,
+      "sans_ton>low": 1,
+      "low>sans_ton": 1
+     },
+     "syllabes_ref": 6705
+    }
+   },
+   "A_or16": {
+    "general": {
+     "insertions": 0.02409,
+     "suppressions": 0.02335,
+     "substitutions": 0.09389,
+     "erreurs_ton_seul": 0.03503,
+     "erreurs_independantes_des_tons": 0.10631,
+     "total": 0.14134,
+     "confusions_ton": {
+      "high>sans_ton": 244,
+      "sans_ton>high": 231,
+      "rising>sans_ton": 49,
+      "rising>high": 42,
+      "sans_ton>rising": 41,
+      "sans_ton>low": 22,
+      "high>rising": 19,
+      "low>sans_ton": 9,
+      "high>low": 5,
+      "low>high": 1
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00104,
+     "suppressions": 0.00239,
+     "substitutions": 0.01775,
+     "erreurs_ton_seul": 0.00835,
+     "erreurs_independantes_des_tons": 0.01283,
+     "total": 0.02118,
+     "confusions_ton": {
+      "sans_ton>high": 24,
+      "high>sans_ton": 20,
+      "rising>sans_ton": 4,
+      "rising>high": 4,
+      "sans_ton>rising": 2,
+      "rising>low": 1,
+      "high>rising": 1
+     },
+     "syllabes_ref": 6705
+    }
+   },
+   "A_or32": {
+    "general": {
+     "insertions": 0.02351,
+     "suppressions": 0.02293,
+     "substitutions": 0.09021,
+     "erreurs_ton_seul": 0.03345,
+     "erreurs_independantes_des_tons": 0.1032,
+     "total": 0.13666,
+     "confusions_ton": {
+      "high>sans_ton": 231,
+      "sans_ton>high": 220,
+      "rising>sans_ton": 47,
+      "rising>high": 44,
+      "sans_ton>rising": 38,
+      "sans_ton>low": 22,
+      "high>rising": 19,
+      "low>sans_ton": 8,
+      "high>low": 4,
+      "low>rising": 1
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00104,
+     "suppressions": 0.00239,
+     "substitutions": 0.01641,
+     "erreurs_ton_seul": 0.00746,
+     "erreurs_independantes_des_tons": 0.01238,
+     "total": 0.01984,
+     "confusions_ton": {
+      "sans_ton>high": 21,
+      "high>sans_ton": 19,
+      "rising>sans_ton": 4,
+      "rising>high": 3,
+      "sans_ton>rising": 1,
+      "rising>low": 1,
+      "high>rising": 1
+     },
+     "syllabes_ref": 6705
+    }
+   },
+   "B_top1": {
+    "general": {
+     "insertions": 0.02094,
+     "suppressions": 0.02888,
+     "substitutions": 0.08884,
+     "erreurs_ton_seul": 0.03961,
+     "erreurs_independantes_des_tons": 0.09905,
+     "total": 0.13866,
+     "confusions_ton": {
+      "high>sans_ton": 308,
+      "sans_ton>high": 274,
+      "rising>sans_ton": 44,
+      "rising>high": 34,
+      "sans_ton>rising": 28,
+      "sans_ton>low": 26,
+      "high>rising": 19,
+      "low>sans_ton": 12,
+      "high>low": 4,
+      "low>high": 2
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00179,
+     "suppressions": 0.00582,
+     "substitutions": 0.03087,
+     "erreurs_ton_seul": 0.0182,
+     "erreurs_independantes_des_tons": 0.02028,
+     "total": 0.03848,
+     "confusions_ton": {
+      "sans_ton>high": 60,
+      "high>sans_ton": 41,
+      "rising>high": 11,
+      "rising>sans_ton": 5,
+      "sans_ton>rising": 3,
+      "high>rising": 2
+     },
+     "syllabes_ref": 6705
+    }
+   },
+   "B_or16": {
+    "general": {
+     "insertions": 0.01809,
+     "suppressions": 0.02635,
+     "substitutions": 0.06544,
+     "erreurs_ton_seul": 0.02546,
+     "erreurs_independantes_des_tons": 0.08442,
+     "total": 0.10988,
+     "confusions_ton": {
+      "high>sans_ton": 186,
+      "sans_ton>high": 163,
+      "rising>sans_ton": 36,
+      "rising>high": 25,
+      "sans_ton>rising": 22,
+      "sans_ton>low": 21,
+      "high>rising": 17,
+      "low>sans_ton": 9,
+      "high>low": 2,
+      "low>high": 1
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00104,
+     "suppressions": 0.00358,
+     "substitutions": 0.01298,
+     "erreurs_ton_seul": 0.00567,
+     "erreurs_independantes_des_tons": 0.01193,
+     "total": 0.0176,
+     "confusions_ton": {
+      "high>sans_ton": 16,
+      "sans_ton>high": 16,
+      "rising>high": 3,
+      "rising>low": 1,
+      "high>rising": 1,
+      "rising>sans_ton": 1
+     },
+     "syllabes_ref": 6705
+    }
+   },
+   "B_or32": {
+    "general": {
+     "insertions": 0.01794,
+     "suppressions": 0.02614,
+     "substitutions": 0.0647,
+     "erreurs_ton_seul": 0.02499,
+     "erreurs_independantes_des_tons": 0.08379,
+     "total": 0.10878,
+     "confusions_ton": {
+      "high>sans_ton": 180,
+      "sans_ton>high": 162,
+      "rising>sans_ton": 36,
+      "rising>high": 23,
+      "sans_ton>rising": 22,
+      "sans_ton>low": 21,
+      "high>rising": 17,
+      "low>sans_ton": 9,
+      "high>low": 2,
+      "low>high": 1
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00104,
+     "suppressions": 0.00358,
+     "substitutions": 0.01283,
+     "erreurs_ton_seul": 0.00567,
+     "erreurs_independantes_des_tons": 0.01178,
+     "total": 0.01745,
+     "confusions_ton": {
+      "high>sans_ton": 16,
+      "sans_ton>high": 16,
+      "rising>high": 3,
+      "rising>low": 1,
+      "high>rising": 1,
+      "rising>sans_ton": 1
+     },
+     "syllabes_ref": 6705
+    }
+   }
+  },
+  "corrigeable_par_oracle": {
+   "A_or16": {
+    "general": {
+     "insertions": 0.00332,
+     "suppressions": 0.00185,
+     "substitutions": 0.02836,
+     "erreurs_ton_seul": 0.01636,
+     "erreurs_independantes_des_tons": 0.01714,
+     "total": 0.03351
+    },
+    "religieux": {
+     "insertions": 0.0009,
+     "suppressions": 0.00149,
+     "substitutions": 0.02565,
+     "erreurs_ton_seul": 0.01656,
+     "erreurs_independantes_des_tons": 0.01148,
+     "total": 0.02804
+    }
+   },
+   "A_or32": {
+    "general": {
+     "insertions": 0.0039,
+     "suppressions": 0.00227,
+     "substitutions": 0.03204,
+     "erreurs_ton_seul": 0.01794,
+     "erreurs_independantes_des_tons": 0.02025,
+     "total": 0.03819
+    },
+    "religieux": {
+     "insertions": 0.0009,
+     "suppressions": 0.00149,
+     "substitutions": 0.02699,
+     "erreurs_ton_seul": 0.01745,
+     "erreurs_independantes_des_tons": 0.01193,
+     "total": 0.02938
+    }
+   },
+   "B_or16": {
+    "general": {
+     "insertions": 0.00285,
+     "suppressions": 0.00253,
+     "substitutions": 0.0234,
+     "erreurs_ton_seul": 0.01415,
+     "erreurs_independantes_des_tons": 0.01463,
+     "total": 0.02878
+    },
+    "religieux": {
+     "insertions": 0.00075,
+     "suppressions": 0.00224,
+     "substitutions": 0.01789,
+     "erreurs_ton_seul": 0.01253,
+     "erreurs_independantes_des_tons": 0.00835,
+     "total": 0.02088
+    }
+   },
+   "B_or32": {
+    "general": {
+     "insertions": 0.003,
+     "suppressions": 0.00274,
+     "substitutions": 0.02414,
+     "erreurs_ton_seul": 0.01462,
+     "erreurs_independantes_des_tons": 0.01526,
+     "total": 0.02988
+    },
+    "religieux": {
+     "insertions": 0.00075,
+     "suppressions": 0.00224,
+     "substitutions": 0.01804,
+     "erreurs_ton_seul": 0.01253,
+     "erreurs_independantes_des_tons": 0.0085,
+     "total": 0.02103
+    }
+   }
+  },
+  "duree_s": 16
+ },
+ "b1u_val_tuned": {
+  "tag": "b1u_val_tuned",
+  "modele": "b1u",
+  "split": "val",
+  "pkl": "lm/val_logprobs.pkl",
+  "kenlm": [
+   "A_4.bin",
+   0.8,
+   1.0
+  ],
+  "faisceau": 32,
+  "echantillonnage": [
+   48,
+   16
+  ],
+  "clips": 1000,
+  "clips_general": 700,
+  "clips_religieux": 300,
+  "ids_sha1": "df5798f4165e7d31",
+  "glouton": {
+   "general": 0.17711,
+   "religieux": 0.04914,
+   "composite": 0.20168
+  },
+  "transcriptions_distinctes_sur_49_tirages": {
+   "tous": 35.541,
+   "general": 43.6943,
+   "religieux": 16.5167
+  },
+  "configs": {
+   "A": {
+    "top1": {
+     "general": 0.17503,
+     "religieux": 0.04927,
+     "composite": 0.19966
+    },
+    "argmax_poids": {
+     "general": 0.17552,
+     "religieux": 0.04964,
+     "composite": 0.20034
+    },
+    "mbr16": {
+     "general": 0.17544,
+     "religieux": 0.04968,
+     "composite": 0.20028
+    },
+    "oracle@1": {
+     "general": 0.17503,
+     "religieux": 0.04927,
+     "composite": 0.19966
+    },
+    "oracle@2": {
+     "general": 0.1656,
+     "religieux": 0.03899,
+     "composite": 0.1851
+    },
+    "oracle@4": {
+     "general": 0.1561,
+     "religieux": 0.03177,
+     "composite": 0.17198
+    },
+    "oracle@8": {
+     "general": 0.14699,
+     "religieux": 0.02553,
+     "composite": 0.15976
+    },
+    "oracle@16": {
+     "general": 0.13998,
+     "religieux": 0.02082,
+     "composite": 0.15039
+    },
+    "oracle@32": {
+     "general": 0.13494,
+     "religieux": 0.01945,
+     "composite": 0.14467
+    },
+    "marge_oracle16_abs": 0.04927,
+    "marge_oracle16_rel_pct": 24.68,
+    "marge_oracle32_abs": 0.05499,
+    "marge_oracle32_rel_pct": 27.54,
+    "risque_attendu": {
+     "general": 0.18564,
+     "religieux": 0.05757,
+     "composite": 0.21443
+    },
+    "hyp_distinctes": {
+     "tous": 24.769,
+     "general": 27.3414,
+     "religieux": 18.7667
+    },
+    "pct_clips_meilleure_que_top1": {
+     "tous": 66.3,
+     "general": 73.2857,
+     "religieux": 50.0
+    },
+    "pct_clips_recompenses_differentes": {
+     "tous": 99.0,
+     "general": 99.2857,
+     "religieux": 98.3333
+    },
+    "ecart_type_erreurs": {
+     "tous": 0.0341,
+     "general": 0.0334,
+     "religieux": 0.036
+    },
+    "ecart_type_risque_sous_p": {
+     "tous": 0.0288,
+     "general": 0.0302,
+     "religieux": 0.0256
+    },
+    "entropie": {
+     "tous": 2.4857,
+     "general": 2.8565,
+     "religieux": 1.6208
+    },
+    "entropie_normalisee": {
+     "tous": 0.772,
+     "general": 0.8674,
+     "religieux": 0.5492
+    },
+    "masse_meilleures_hyp": {
+     "tous": 0.2744,
+     "general": 0.2133,
+     "religieux": 0.417
+    },
+    "p_top1": {
+     "tous": 0.2654,
+     "general": 0.1635,
+     "religieux": 0.5033
+    },
+    "pct_argmax_poids_est_meilleure": {
+     "tous": 33.6,
+     "general": 26.5714,
+     "religieux": 50.0
+    },
+    "spearman_poids_erreur": {
+     "tous": -0.2885,
+     "general": -0.2608,
+     "religieux": -0.3547
+    },
+    "clips_spearman": 986
+   },
+   "S": {
+    "top1": {
+     "general": 0.17711,
+     "religieux": 0.04914,
+     "composite": 0.20168
+    },
+    "argmax_poids": {
+     "general": 0.17694,
+     "religieux": 0.04916,
+     "composite": 0.20152
+    },
+    "mbr16": {
+     "general": 0.17734,
+     "religieux": 0.04941,
+     "composite": 0.20205
+    },
+    "oracle@1": {
+     "general": 0.17711,
+     "religieux": 0.04914,
+     "composite": 0.20168
+    },
+    "oracle@2": {
+     "general": 0.16842,
+     "religieux": 0.03885,
+     "composite": 0.18784
+    },
+    "oracle@4": {
+     "general": 0.16307,
+     "religieux": 0.03142,
+     "composite": 0.17878
+    },
+    "oracle@8": {
+     "general": 0.15845,
+     "religieux": 0.02646,
+     "composite": 0.17168
+    },
+    "oracle@16": {
+     "general": 0.15121,
+     "religieux": 0.02366,
+     "composite": 0.16304
+    },
+    "oracle@32": {
+     "general": 0.15121,
+     "religieux": 0.02366,
+     "composite": 0.16304
+    },
+    "marge_oracle16_abs": 0.03864,
+    "marge_oracle16_rel_pct": 19.16,
+    "marge_oracle32_abs": 0.03864,
+    "marge_oracle32_rel_pct": 19.16,
+    "risque_attendu": {
+     "general": 0.18178,
+     "religieux": 0.05553,
+     "composite": 0.20955
+    },
+    "hyp_distinctes": {
+     "tous": 14.608,
+     "general": 15.7586,
+     "religieux": 11.9233
+    },
+    "pct_clips_meilleure_que_top1": {
+     "tous": 43.4,
+     "general": 42.7143,
+     "religieux": 45.0
+    },
+    "pct_clips_recompenses_differentes": {
+     "tous": 100.0,
+     "general": 100.0,
+     "religieux": 100.0
+    },
+    "ecart_type_erreurs": {
+     "tous": 0.0509,
+     "general": 0.0569,
+     "religieux": 0.0367
+    },
+    "ecart_type_risque_sous_p": {
+     "tous": 0.0204,
+     "general": 0.0192,
+     "religieux": 0.0232
+    },
+    "entropie": {
+     "tous": 0.9507,
+     "general": 0.8209,
+     "religieux": 1.2536
+    },
+    "entropie_normalisee": {
+     "tous": 0.3585,
+     "general": 0.2986,
+     "religieux": 0.4983
+    },
+    "masse_meilleures_hyp": {
+     "tous": 0.5035,
+     "general": 0.5176,
+     "religieux": 0.4705
+    },
+    "p_top1": {
+     "tous": 0.6515,
+     "general": 0.6957,
+     "religieux": 0.5483
+    },
+    "pct_argmax_poids_est_meilleure": {
+     "tous": 56.7,
+     "general": 57.2857,
+     "religieux": 55.3333
+    },
+    "spearman_poids_erreur": {
+     "tous": -0.5489,
+     "general": -0.5693,
+     "religieux": -0.5005
+    },
+    "clips_spearman": 995
+   },
+   "B": {
+    "top1": {
+     "general": 0.13703,
+     "religieux": 0.03844,
+     "composite": 0.15625
+    },
+    "argmax_poids": {
+     "general": 0.14485,
+     "religieux": 0.04442,
+     "composite": 0.16706
+    },
+    "mbr16": {
+     "general": 0.14348,
+     "religieux": 0.04456,
+     "composite": 0.16576
+    },
+    "oracle@1": {
+     "general": 0.13703,
+     "religieux": 0.03844,
+     "composite": 0.15625
+    },
+    "oracle@2": {
+     "general": 0.12537,
+     "religieux": 0.02925,
+     "composite": 0.14
+    },
+    "oracle@4": {
+     "general": 0.11804,
+     "religieux": 0.02326,
+     "composite": 0.12967
+    },
+    "oracle@8": {
+     "general": 0.1125,
+     "religieux": 0.02083,
+     "composite": 0.12291
+    },
+    "oracle@16": {
+     "general": 0.1099,
+     "religieux": 0.01952,
+     "composite": 0.11966
+    },
+    "oracle@32": {
+     "general": 0.10941,
+     "religieux": 0.01938,
+     "composite": 0.1191
+    },
+    "marge_oracle16_abs": 0.03659,
+    "marge_oracle16_rel_pct": 23.42,
+    "marge_oracle32_abs": 0.03715,
+    "marge_oracle32_rel_pct": 23.78,
+    "risque_attendu": {
+     "general": 0.14867,
+     "religieux": 0.04818,
+     "composite": 0.17276
+    },
+    "hyp_distinctes": {
+     "tous": 11.133,
+     "general": 12.7143,
+     "religieux": 7.4433
+    },
+    "pct_clips_meilleure_que_top1": {
+     "tous": 46.4,
+     "general": 51.5714,
+     "religieux": 34.3333
+    },
+    "pct_clips_recompenses_differentes": {
+     "tous": 93.1,
+     "general": 96.0,
+     "religieux": 86.3333
+    },
+    "ecart_type_erreurs": {
+     "tous": 0.0295,
+     "general": 0.0302,
+     "religieux": 0.0278
+    },
+    "ecart_type_risque_sous_p": {
+     "tous": 0.0211,
+     "general": 0.0222,
+     "religieux": 0.0185
+    },
+    "entropie": {
+     "tous": 1.2787,
+     "general": 1.4564,
+     "religieux": 0.864
+    },
+    "entropie_normalisee": {
+     "tous": 0.5556,
+     "general": 0.6017,
+     "religieux": 0.4482
+    },
+    "masse_meilleures_hyp": {
+     "tous": 0.3965,
+     "general": 0.3333,
+     "religieux": 0.5441
+    },
+    "p_top1": {
+     "tous": 0.3742,
+     "general": 0.2874,
+     "religieux": 0.5768
+    },
+    "pct_argmax_poids_est_meilleure": {
+     "tous": 44.0,
+     "general": 37.4286,
+     "religieux": 59.3333
+    },
+    "spearman_poids_erreur": {
+     "tous": -0.301,
+     "general": -0.2684,
+     "religieux": -0.3987
+    },
+    "clips_spearman": 874
+   },
+   "C": {
+    "top1": {
+     "general": 0.13703,
+     "religieux": 0.03844,
+     "composite": 0.15625
+    },
+    "argmax_poids": {
+     "general": 0.13703,
+     "religieux": 0.03844,
+     "composite": 0.15625
+    },
+    "mbr16": {
+     "general": 0.13731,
+     "religieux": 0.03857,
+     "composite": 0.15659
+    },
+    "oracle@1": {
+     "general": 0.13703,
+     "religieux": 0.03844,
+     "composite": 0.15625
+    },
+    "oracle@2": {
+     "general": 0.12537,
+     "religieux": 0.02925,
+     "composite": 0.14
+    },
+    "oracle@4": {
+     "general": 0.11804,
+     "religieux": 0.02326,
+     "composite": 0.12967
+    },
+    "oracle@8": {
+     "general": 0.1125,
+     "religieux": 0.02083,
+     "composite": 0.12291
+    },
+    "oracle@16": {
+     "general": 0.1099,
+     "religieux": 0.01952,
+     "composite": 0.11966
+    },
+    "oracle@32": {
+     "general": 0.10941,
+     "religieux": 0.01938,
+     "composite": 0.1191
+    },
+    "marge_oracle16_abs": 0.03659,
+    "marge_oracle16_rel_pct": 23.42,
+    "marge_oracle32_abs": 0.03715,
+    "marge_oracle32_rel_pct": 23.78,
+    "risque_attendu": {
+     "general": 0.14003,
+     "religieux": 0.04124,
+     "composite": 0.16065
+    },
+    "hyp_distinctes": {
+     "tous": 11.133,
+     "general": 12.7143,
+     "religieux": 7.4433
+    },
+    "pct_clips_meilleure_que_top1": {
+     "tous": 46.4,
+     "general": 51.5714,
+     "religieux": 34.3333
+    },
+    "pct_clips_recompenses_differentes": {
+     "tous": 93.1,
+     "general": 96.0,
+     "religieux": 86.3333
+    },
+    "ecart_type_erreurs": {
+     "tous": 0.0295,
+     "general": 0.0302,
+     "religieux": 0.0278
+    },
+    "ecart_type_risque_sous_p": {
+     "tous": 0.0173,
+     "general": 0.0184,
+     "religieux": 0.0147
+    },
+    "entropie": {
+     "tous": 0.9575,
+     "general": 1.1033,
+     "religieux": 0.6172
+    },
+    "entropie_normalisee": {
+     "tous": 0.3943,
+     "general": 0.4363,
+     "religieux": 0.2964
+    },
+    "masse_meilleures_hyp": {
+     "tous": 0.5026,
+     "general": 0.4484,
+     "religieux": 0.6293
+    },
+    "p_top1": {
+     "tous": 0.6541,
+     "general": 0.6008,
+     "religieux": 0.7784
+    },
+    "pct_argmax_poids_est_meilleure": {
+     "tous": 53.6,
+     "general": 48.4286,
+     "religieux": 65.6667
+    },
+    "spearman_poids_erreur": {
+     "tous": -0.3848,
+     "general": -0.3529,
+     "religieux": -0.4804
+    },
+    "clips_spearman": 874
+   }
+  },
+  "score_faisceau_vs_proba_exacte": {
+   "A": {
+    "spearman": {
+     "tous": 0.9032,
+     "general": 0.8717,
+     "religieux": 0.9789
+    },
+    "ecart_abs_moyen_nats": {
+     "tous": 0.5791,
+     "general": 0.7076,
+     "religieux": 0.2793
+    }
+   },
+   "B": {
+    "spearman": {
+     "tous": 0.9583,
+     "general": 0.9538,
+     "religieux": 0.9719
+    },
+    "ecart_abs_moyen_nats": {
+     "tous": 0.6291,
+     "general": 0.6913,
+     "religieux": 0.4841
+    }
+   }
+  },
+  "decomposition_erreurs": {
+   "glouton": {
+    "general": {
+     "insertions": 0.02725,
+     "suppressions": 0.02588,
+     "substitutions": 0.12377,
+     "erreurs_ton_seul": 0.05229,
+     "erreurs_independantes_des_tons": 0.12461,
+     "total": 0.1769,
+     "confusions_ton": {
+      "high>sans_ton": 399,
+      "sans_ton>high": 336,
+      "rising>sans_ton": 67,
+      "sans_ton>rising": 62,
+      "rising>high": 53,
+      "sans_ton>low": 27,
+      "high>rising": 22,
+      "low>sans_ton": 14,
+      "high>low": 6,
+      "high>high+high": 4
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00164,
+     "suppressions": 0.00388,
+     "substitutions": 0.04355,
+     "erreurs_ton_seul": 0.02521,
+     "erreurs_independantes_des_tons": 0.02386,
+     "total": 0.04907,
+     "confusions_ton": {
+      "sans_ton>high": 83,
+      "high>sans_ton": 57,
+      "rising>high": 11,
+      "rising>sans_ton": 6,
+      "sans_ton>rising": 5,
+      "high>rising": 3,
+      "low>sans_ton": 2,
+      "rising>low": 1,
+      "sans_ton>low": 1
+     },
+     "syllabes_ref": 6705
+    }
+   },
+   "A_top1": {
+    "general": {
+     "insertions": 0.02741,
+     "suppressions": 0.0252,
+     "substitutions": 0.12225,
+     "erreurs_ton_seul": 0.05139,
+     "erreurs_independantes_des_tons": 0.12345,
+     "total": 0.17485,
+     "confusions_ton": {
+      "high>sans_ton": 372,
+      "sans_ton>high": 352,
+      "sans_ton>rising": 64,
+      "rising>sans_ton": 63,
+      "rising>high": 55,
+      "sans_ton>low": 27,
+      "high>rising": 22,
+      "low>sans_ton": 13,
+      "high>low": 5,
+      "low>high": 1
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00194,
+     "suppressions": 0.00388,
+     "substitutions": 0.0434,
+     "erreurs_ton_seul": 0.02491,
+     "erreurs_independantes_des_tons": 0.02431,
+     "total": 0.04922,
+     "confusions_ton": {
+      "sans_ton>high": 86,
+      "high>sans_ton": 54,
+      "rising>high": 11,
+      "rising>sans_ton": 5,
+      "sans_ton>rising": 5,
+      "high>rising": 3,
+      "rising>low": 1,
+      "sans_ton>low": 1,
+      "low>sans_ton": 1
+     },
+     "syllabes_ref": 6705
+    }
+   },
+   "A_or16": {
+    "general": {
+     "insertions": 0.02409,
+     "suppressions": 0.02335,
+     "substitutions": 0.09389,
+     "erreurs_ton_seul": 0.03503,
+     "erreurs_independantes_des_tons": 0.10631,
+     "total": 0.14134,
+     "confusions_ton": {
+      "high>sans_ton": 244,
+      "sans_ton>high": 231,
+      "rising>sans_ton": 49,
+      "rising>high": 42,
+      "sans_ton>rising": 41,
+      "sans_ton>low": 22,
+      "high>rising": 19,
+      "low>sans_ton": 9,
+      "high>low": 5,
+      "low>high": 1
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00104,
+     "suppressions": 0.00239,
+     "substitutions": 0.01775,
+     "erreurs_ton_seul": 0.00835,
+     "erreurs_independantes_des_tons": 0.01283,
+     "total": 0.02118,
+     "confusions_ton": {
+      "sans_ton>high": 24,
+      "high>sans_ton": 20,
+      "rising>sans_ton": 4,
+      "rising>high": 4,
+      "sans_ton>rising": 2,
+      "rising>low": 1,
+      "high>rising": 1
+     },
+     "syllabes_ref": 6705
+    }
+   },
+   "A_or32": {
+    "general": {
+     "insertions": 0.02351,
+     "suppressions": 0.02293,
+     "substitutions": 0.09021,
+     "erreurs_ton_seul": 0.03345,
+     "erreurs_independantes_des_tons": 0.1032,
+     "total": 0.13666,
+     "confusions_ton": {
+      "high>sans_ton": 231,
+      "sans_ton>high": 220,
+      "rising>sans_ton": 47,
+      "rising>high": 44,
+      "sans_ton>rising": 38,
+      "sans_ton>low": 22,
+      "high>rising": 19,
+      "low>sans_ton": 8,
+      "high>low": 4,
+      "low>rising": 1
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00104,
+     "suppressions": 0.00239,
+     "substitutions": 0.01641,
+     "erreurs_ton_seul": 0.00746,
+     "erreurs_independantes_des_tons": 0.01238,
+     "total": 0.01984,
+     "confusions_ton": {
+      "sans_ton>high": 21,
+      "high>sans_ton": 19,
+      "rising>sans_ton": 4,
+      "rising>high": 3,
+      "sans_ton>rising": 1,
+      "rising>low": 1,
+      "high>rising": 1
+     },
+     "syllabes_ref": 6705
+    }
+   },
+   "B_top1": {
+    "general": {
+     "insertions": 0.01867,
+     "suppressions": 0.03277,
+     "substitutions": 0.08653,
+     "erreurs_ton_seul": 0.03908,
+     "erreurs_independantes_des_tons": 0.09889,
+     "total": 0.13797,
+     "confusions_ton": {
+      "high>sans_ton": 292,
+      "sans_ton>high": 274,
+      "rising>sans_ton": 42,
+      "rising>high": 36,
+      "sans_ton>rising": 29,
+      "high>rising": 25,
+      "sans_ton>low": 24,
+      "low>sans_ton": 12,
+      "low>high": 4,
+      "high>low": 3
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00194,
+     "suppressions": 0.00582,
+     "substitutions": 0.02983,
+     "erreurs_ton_seul": 0.01775,
+     "erreurs_independantes_des_tons": 0.01984,
+     "total": 0.03758,
+     "confusions_ton": {
+      "sans_ton>high": 55,
+      "high>sans_ton": 40,
+      "rising>high": 11,
+      "rising>sans_ton": 7,
+      "sans_ton>rising": 3,
+      "high>rising": 2,
+      "low>sans_ton": 1
+     },
+     "syllabes_ref": 6705
+    }
+   },
+   "B_or16": {
+    "general": {
+     "insertions": 0.01646,
+     "suppressions": 0.02993,
+     "substitutions": 0.0657,
+     "erreurs_ton_seul": 0.02556,
+     "erreurs_independantes_des_tons": 0.08653,
+     "total": 0.11209,
+     "confusions_ton": {
+      "high>sans_ton": 184,
+      "sans_ton>high": 173,
+      "rising>sans_ton": 31,
+      "rising>high": 23,
+      "sans_ton>low": 21,
+      "sans_ton>rising": 20,
+      "high>rising": 19,
+      "low>sans_ton": 10,
+      "low>high": 3,
+      "high>low": 2
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00089,
+     "suppressions": 0.00418,
+     "substitutions": 0.01372,
+     "erreurs_ton_seul": 0.00567,
+     "erreurs_independantes_des_tons": 0.01312,
+     "total": 0.01879,
+     "confusions_ton": {
+      "high>sans_ton": 15,
+      "sans_ton>high": 14,
+      "rising>high": 4,
+      "rising>sans_ton": 2,
+      "rising>low": 1,
+      "high>rising": 1,
+      "low>sans_ton": 1
+     },
+     "syllabes_ref": 6705
+    }
+   },
+   "B_or32": {
+    "general": {
+     "insertions": 0.01641,
+     "suppressions": 0.02982,
+     "substitutions": 0.06538,
+     "erreurs_ton_seul": 0.02535,
+     "erreurs_independantes_des_tons": 0.08627,
+     "total": 0.11162,
+     "confusions_ton": {
+      "high>sans_ton": 180,
+      "sans_ton>high": 173,
+      "rising>sans_ton": 31,
+      "rising>high": 23,
+      "sans_ton>low": 21,
+      "sans_ton>rising": 20,
+      "high>rising": 19,
+      "low>sans_ton": 10,
+      "low>high": 3,
+      "high>low": 2
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00089,
+     "suppressions": 0.00418,
+     "substitutions": 0.01357,
+     "erreurs_ton_seul": 0.00552,
+     "erreurs_independantes_des_tons": 0.01312,
+     "total": 0.01864,
+     "confusions_ton": {
+      "high>sans_ton": 14,
+      "sans_ton>high": 14,
+      "rising>high": 4,
+      "rising>sans_ton": 2,
+      "rising>low": 1,
+      "high>rising": 1,
+      "low>sans_ton": 1
+     },
+     "syllabes_ref": 6705
+    }
+   }
+  },
+  "corrigeable_par_oracle": {
+   "A_or16": {
+    "general": {
+     "insertions": 0.00332,
+     "suppressions": 0.00185,
+     "substitutions": 0.02836,
+     "erreurs_ton_seul": 0.01636,
+     "erreurs_independantes_des_tons": 0.01714,
+     "total": 0.03351
+    },
+    "religieux": {
+     "insertions": 0.0009,
+     "suppressions": 0.00149,
+     "substitutions": 0.02565,
+     "erreurs_ton_seul": 0.01656,
+     "erreurs_independantes_des_tons": 0.01148,
+     "total": 0.02804
+    }
+   },
+   "A_or32": {
+    "general": {
+     "insertions": 0.0039,
+     "suppressions": 0.00227,
+     "substitutions": 0.03204,
+     "erreurs_ton_seul": 0.01794,
+     "erreurs_independantes_des_tons": 0.02025,
+     "total": 0.03819
+    },
+    "religieux": {
+     "insertions": 0.0009,
+     "suppressions": 0.00149,
+     "substitutions": 0.02699,
+     "erreurs_ton_seul": 0.01745,
+     "erreurs_independantes_des_tons": 0.01193,
+     "total": 0.02938
+    }
+   },
+   "B_or16": {
+    "general": {
+     "insertions": 0.00221,
+     "suppressions": 0.00284,
+     "substitutions": 0.02083,
+     "erreurs_ton_seul": 0.01352,
+     "erreurs_independantes_des_tons": 0.01236,
+     "total": 0.02588
+    },
+    "religieux": {
+     "insertions": 0.00105,
+     "suppressions": 0.00164,
+     "substitutions": 0.01611,
+     "erreurs_ton_seul": 0.01208,
+     "erreurs_independantes_des_tons": 0.00672,
+     "total": 0.01879
+    }
+   },
+   "B_or32": {
+    "general": {
+     "insertions": 0.00226,
+     "suppressions": 0.00295,
+     "substitutions": 0.02115,
+     "erreurs_ton_seul": 0.01373,
+     "erreurs_independantes_des_tons": 0.01262,
+     "total": 0.02635
+    },
+    "religieux": {
+     "insertions": 0.00105,
+     "suppressions": 0.00164,
+     "substitutions": 0.01626,
+     "erreurs_ton_seul": 0.01223,
+     "erreurs_independantes_des_tons": 0.00672,
+     "total": 0.01894
+    }
+   }
+  },
+  "duree_s": 15
+ },
+ "w2v_train_A5": {
+  "tag": "w2v_train_A5",
+  "modele": "w2v",
+  "split": "train",
+  "pkl": "lm/train_logprobs_w2v.pkl",
+  "kenlm": [
+   "A_5.bin",
+   0.5,
+   0.5
+  ],
+  "faisceau": 32,
+  "echantillonnage": [
+   48,
+   16
+  ],
+  "clips": 1000,
+  "clips_general": 700,
+  "clips_religieux": 300,
+  "ids_sha1": "985bb906630c0e24",
+  "glouton": {
+   "general": 0.08351,
+   "religieux": 0.0121,
+   "composite": 0.08956
+  },
+  "transcriptions_distinctes_sur_49_tirages": {
+   "tous": 27.32,
+   "general": 35.3486,
+   "religieux": 8.5867
+  },
+  "configs": {
+   "A": {
+    "top1": {
+     "general": 0.08227,
+     "religieux": 0.01226,
+     "composite": 0.0884
+    },
+    "argmax_poids": {
+     "general": 0.08215,
+     "religieux": 0.01226,
+     "composite": 0.08828
+    },
+    "mbr16": {
+     "general": 0.08209,
+     "religieux": 0.01211,
+     "composite": 0.08815
+    },
+    "oracle@1": {
+     "general": 0.08227,
+     "religieux": 0.01226,
+     "composite": 0.0884
+    },
+    "oracle@2": {
+     "general": 0.07438,
+     "religieux": 0.00847,
+     "composite": 0.07862
+    },
+    "oracle@4": {
+     "general": 0.06504,
+     "religieux": 0.00623,
+     "composite": 0.06816
+    },
+    "oracle@8": {
+     "general": 0.05805,
+     "religieux": 0.00578,
+     "composite": 0.06094
+    },
+    "oracle@16": {
+     "general": 0.05281,
+     "religieux": 0.00506,
+     "composite": 0.05534
+    },
+    "oracle@32": {
+     "general": 0.05049,
+     "religieux": 0.00483,
+     "composite": 0.05291
+    },
+    "marge_oracle16_abs": 0.03306,
+    "marge_oracle16_rel_pct": 37.4,
+    "marge_oracle32_abs": 0.03549,
+    "marge_oracle32_rel_pct": 40.15,
+    "risque_attendu": {
+     "general": 0.09608,
+     "religieux": 0.01678,
+     "composite": 0.10447
+    },
+    "hyp_distinctes": {
+     "tous": 21.056,
+     "general": 25.5171,
+     "religieux": 10.6467
+    },
+    "pct_clips_meilleure_que_top1": {
+     "tous": 46.3,
+     "general": 59.5714,
+     "religieux": 15.3333
+    },
+    "pct_clips_recompenses_differentes": {
+     "tous": 95.4,
+     "general": 99.7143,
+     "religieux": 85.3333
+    },
+    "ecart_type_erreurs": {
+     "tous": 0.0319,
+     "general": 0.0338,
+     "religieux": 0.0275
+    },
+    "ecart_type_risque_sous_p": {
+     "tous": 0.0248,
+     "general": 0.0293,
+     "religieux": 0.0141
+    },
+    "entropie": {
+     "tous": 1.9274,
+     "general": 2.4617,
+     "religieux": 0.6806
+    },
+    "entropie_normalisee": {
+     "tous": 0.6191,
+     "general": 0.7651,
+     "religieux": 0.2783
+    },
+    "masse_meilleures_hyp": {
+     "tous": 0.4203,
+     "general": 0.2724,
+     "religieux": 0.7653
+    },
+    "p_top1": {
+     "tous": 0.4268,
+     "general": 0.2717,
+     "religieux": 0.7888
+    },
+    "pct_argmax_poids_est_meilleure": {
+     "tous": 54.2,
+     "general": 41.1429,
+     "religieux": 84.6667
+    },
+    "spearman_poids_erreur": {
+     "tous": -0.319,
+     "general": -0.3234,
+     "religieux": -0.3065
+    },
+    "clips_spearman": 938
+   },
+   "S": {
+    "top1": {
+     "general": 0.08351,
+     "religieux": 0.0121,
+     "composite": 0.08956
+    },
+    "argmax_poids": {
+     "general": 0.08318,
+     "religieux": 0.01237,
+     "composite": 0.08936
+    },
+    "mbr16": {
+     "general": 0.0833,
+     "religieux": 0.01199,
+     "composite": 0.08929
+    },
+    "oracle@1": {
+     "general": 0.08351,
+     "religieux": 0.0121,
+     "composite": 0.08956
+    },
+    "oracle@2": {
+     "general": 0.07609,
+     "religieux": 0.00878,
+     "composite": 0.08048
+    },
+    "oracle@4": {
+     "general": 0.06947,
+     "religieux": 0.00649,
+     "composite": 0.07272
+    },
+    "oracle@8": {
+     "general": 0.06453,
+     "religieux": 0.00575,
+     "composite": 0.06741
+    },
+    "oracle@16": {
+     "general": 0.0595,
+     "religieux": 0.00551,
+     "composite": 0.06225
+    },
+    "oracle@32": {
+     "general": 0.0595,
+     "religieux": 0.00551,
+     "composite": 0.06225
+    },
+    "marge_oracle16_abs": 0.02731,
+    "marge_oracle16_rel_pct": 30.49,
+    "marge_oracle32_abs": 0.02731,
+    "marge_oracle32_rel_pct": 30.49,
+    "risque_attendu": {
+     "general": 0.09191,
+     "religieux": 0.01596,
+     "composite": 0.09989
+    },
+    "hyp_distinctes": {
+     "tous": 12.973,
+     "general": 15.3286,
+     "religieux": 7.4767
+    },
+    "pct_clips_meilleure_que_top1": {
+     "tous": 35.5,
+     "general": 44.2857,
+     "religieux": 15.0
+    },
+    "pct_clips_recompenses_differentes": {
+     "tous": 99.8,
+     "general": 100.0,
+     "religieux": 99.3333
+    },
+    "ecart_type_erreurs": {
+     "tous": 0.0413,
+     "general": 0.0461,
+     "religieux": 0.0302
+    },
+    "ecart_type_risque_sous_p": {
+     "tous": 0.021,
+     "general": 0.0244,
+     "religieux": 0.013
+    },
+    "entropie": {
+     "tous": 1.0569,
+     "general": 1.2709,
+     "religieux": 0.5574
+    },
+    "entropie_normalisee": {
+     "tous": 0.4037,
+     "general": 0.4655,
+     "religieux": 0.2594
+    },
+    "masse_meilleures_hyp": {
+     "tous": 0.5497,
+     "general": 0.4506,
+     "religieux": 0.7807
+    },
+    "p_top1": {
+     "tous": 0.6176,
+     "general": 0.5373,
+     "religieux": 0.8048
+    },
+    "pct_argmax_poids_est_meilleure": {
+     "tous": 64.7,
+     "general": 56.2857,
+     "religieux": 84.3333
+    },
+    "spearman_poids_erreur": {
+     "tous": -0.5801,
+     "general": -0.5688,
+     "religieux": -0.6083
+    },
+    "clips_spearman": 977
+   },
+   "B": {
+    "top1": {
+     "general": 0.04492,
+     "religieux": 0.00792,
+     "composite": 0.04888
+    },
+    "argmax_poids": {
+     "general": 0.07003,
+     "religieux": 0.01184,
+     "composite": 0.07595
+    },
+    "mbr16": {
+     "general": 0.06674,
+     "religieux": 0.01172,
+     "composite": 0.0726
+    },
+    "oracle@1": {
+     "general": 0.04492,
+     "religieux": 0.00792,
+     "composite": 0.04888
+    },
+    "oracle@2": {
+     "general": 0.03697,
+     "religieux": 0.00623,
+     "composite": 0.04009
+    },
+    "oracle@4": {
+     "general": 0.03324,
+     "religieux": 0.00572,
+     "composite": 0.0361
+    },
+    "oracle@8": {
+     "general": 0.03089,
+     "religieux": 0.00559,
+     "composite": 0.03368
+    },
+    "oracle@16": {
+     "general": 0.03023,
+     "religieux": 0.00545,
+     "composite": 0.03295
+    },
+    "oracle@32": {
+     "general": 0.03011,
+     "religieux": 0.00545,
+     "composite": 0.03284
+    },
+    "marge_oracle16_abs": 0.01593,
+    "marge_oracle16_rel_pct": 32.59,
+    "marge_oracle32_abs": 0.01604,
+    "marge_oracle32_rel_pct": 32.82,
+    "risque_attendu": {
+     "general": 0.07316,
+     "religieux": 0.01289,
+     "composite": 0.07961
+    },
+    "hyp_distinctes": {
+     "tous": 7.995,
+     "general": 10.5029,
+     "religieux": 2.1433
+    },
+    "pct_clips_meilleure_que_top1": {
+     "tous": 20.5,
+     "general": 27.0,
+     "religieux": 5.3333
+    },
+    "pct_clips_recompenses_differentes": {
+     "tous": 84.1,
+     "general": 98.1429,
+     "religieux": 51.3333
+    },
+    "ecart_type_erreurs": {
+     "tous": 0.0242,
+     "general": 0.0295,
+     "religieux": 0.0117
+    },
+    "ecart_type_risque_sous_p": {
+     "tous": 0.0182,
+     "general": 0.0229,
+     "religieux": 0.0071
+    },
+    "entropie": {
+     "tous": 1.045,
+     "general": 1.3805,
+     "religieux": 0.2622
+    },
+    "entropie_normalisee": {
+     "tous": 0.5094,
+     "general": 0.6189,
+     "religieux": 0.254
+    },
+    "masse_meilleures_hyp": {
+     "tous": 0.4765,
+     "general": 0.3204,
+     "religieux": 0.8407
+    },
+    "p_top1": {
+     "tous": 0.4717,
+     "general": 0.3206,
+     "religieux": 0.8242
+    },
+    "pct_argmax_poids_est_meilleure": {
+     "tous": 52.0,
+     "general": 37.1429,
+     "religieux": 86.6667
+    },
+    "spearman_poids_erreur": {
+     "tous": -0.2087,
+     "general": -0.1937,
+     "religieux": -0.3545
+    },
+    "clips_spearman": 739
+   },
+   "C": {
+    "top1": {
+     "general": 0.04492,
+     "religieux": 0.00792,
+     "composite": 0.04888
+    },
+    "argmax_poids": {
+     "general": 0.04492,
+     "religieux": 0.00792,
+     "composite": 0.04888
+    },
+    "mbr16": {
+     "general": 0.04511,
+     "religieux": 0.00778,
+     "composite": 0.049
+    },
+    "oracle@1": {
+     "general": 0.04492,
+     "religieux": 0.00792,
+     "composite": 0.04888
+    },
+    "oracle@2": {
+     "general": 0.03697,
+     "religieux": 0.00623,
+     "composite": 0.04009
+    },
+    "oracle@4": {
+     "general": 0.03324,
+     "religieux": 0.00572,
+     "composite": 0.0361
+    },
+    "oracle@8": {
+     "general": 0.03089,
+     "religieux": 0.00559,
+     "composite": 0.03368
+    },
+    "oracle@16": {
+     "general": 0.03023,
+     "religieux": 0.00545,
+     "composite": 0.03295
+    },
+    "oracle@32": {
+     "general": 0.03011,
+     "religieux": 0.00545,
+     "composite": 0.03284
+    },
+    "marge_oracle16_abs": 0.01593,
+    "marge_oracle16_rel_pct": 32.59,
+    "marge_oracle32_abs": 0.01604,
+    "marge_oracle32_rel_pct": 32.82,
+    "risque_attendu": {
+     "general": 0.0488,
+     "religieux": 0.00836,
+     "composite": 0.05298
+    },
+    "hyp_distinctes": {
+     "tous": 7.995,
+     "general": 10.5029,
+     "religieux": 2.1433
+    },
+    "pct_clips_meilleure_que_top1": {
+     "tous": 20.5,
+     "general": 27.0,
+     "religieux": 5.3333
+    },
+    "pct_clips_recompenses_differentes": {
+     "tous": 84.1,
+     "general": 98.1429,
+     "religieux": 51.3333
+    },
+    "ecart_type_erreurs": {
+     "tous": 0.0242,
+     "general": 0.0295,
+     "religieux": 0.0117
+    },
+    "ecart_type_risque_sous_p": {
+     "tous": 0.0116,
+     "general": 0.0155,
+     "religieux": 0.0024
+    },
+    "entropie": {
+     "tous": 0.4923,
+     "general": 0.6667,
+     "religieux": 0.0853
+    },
+    "entropie_normalisee": {
+     "tous": 0.2146,
+     "general": 0.2775,
+     "religieux": 0.0677
+    },
+    "masse_meilleures_hyp": {
+     "tous": 0.7452,
+     "general": 0.6623,
+     "religieux": 0.9385
+    },
+    "p_top1": {
+     "tous": 0.8247,
+     "general": 0.7634,
+     "religieux": 0.9678
+    },
+    "pct_argmax_poids_est_meilleure": {
+     "tous": 79.5,
+     "general": 73.0,
+     "religieux": 94.6667
+    },
+    "spearman_poids_erreur": {
+     "tous": -0.503,
+     "general": -0.4934,
+     "religieux": -0.5955
+    },
+    "clips_spearman": 739
+   }
+  },
+  "score_faisceau_vs_proba_exacte": {
+   "A": {
+    "spearman": {
+     "tous": 0.9421,
+     "general": 0.9269,
+     "religieux": 0.9837
+    },
+    "ecart_abs_moyen_nats": {
+     "tous": 0.3921,
+     "general": 0.462,
+     "religieux": 0.2292
+    }
+   },
+   "B": {
+    "spearman": {
+     "tous": 0.9585,
+     "general": 0.9591,
+     "religieux": 0.9531
+    },
+    "ecart_abs_moyen_nats": {
+     "tous": 0.28,
+     "general": 0.3376,
+     "religieux": 0.1456
+    }
+   }
+  },
+  "decomposition_erreurs": {
+   "glouton": {
+    "general": {
+     "insertions": 0.00975,
+     "suppressions": 0.01538,
+     "substitutions": 0.06141,
+     "erreurs_ton_seul": 0.0355,
+     "erreurs_independantes_des_tons": 0.05104,
+     "total": 0.08654,
+     "confusions_ton": {
+      "high>sans_ton": 270,
+      "sans_ton>high": 228,
+      "sans_ton>rising": 37,
+      "high>rising": 25,
+      "rising>sans_ton": 23,
+      "sans_ton>low": 17,
+      "rising>high": 13,
+      "low>sans_ton": 10,
+      "high>low": 7,
+      "low>high": 4
+     },
+     "syllabes_ref": 17946
+    },
+    "religieux": {
+     "insertions": 0.00042,
+     "suppressions": 0.0028,
+     "substitutions": 0.00826,
+     "erreurs_ton_seul": 0.00644,
+     "erreurs_independantes_des_tons": 0.00504,
+     "total": 0.01147,
+     "confusions_ton": {
+      "sans_ton>high": 24,
+      "high>sans_ton": 10,
+      "rising>high": 5,
+      "high>rising": 4,
+      "rising>sans_ton": 2,
+      "sans_ton>rising": 1
+     },
+     "syllabes_ref": 7147
+    }
+   },
+   "A_top1": {
+    "general": {
+     "insertions": 0.00964,
+     "suppressions": 0.01555,
+     "substitutions": 0.06001,
+     "erreurs_ton_seul": 0.03516,
+     "erreurs_independantes_des_tons": 0.05004,
+     "total": 0.0852,
+     "confusions_ton": {
+      "high>sans_ton": 259,
+      "sans_ton>high": 239,
+      "sans_ton>rising": 37,
+      "high>rising": 25,
+      "rising>sans_ton": 21,
+      "sans_ton>low": 17,
+      "rising>high": 13,
+      "low>sans_ton": 8,
+      "high>low": 7,
+      "low>high": 4
+     },
+     "syllabes_ref": 17946
+    },
+    "religieux": {
+     "insertions": 0.00042,
+     "suppressions": 0.00294,
+     "substitutions": 0.00826,
+     "erreurs_ton_seul": 0.00658,
+     "erreurs_independantes_des_tons": 0.00504,
+     "total": 0.01161,
+     "confusions_ton": {
+      "sans_ton>high": 25,
+      "high>sans_ton": 10,
+      "rising>high": 5,
+      "high>rising": 4,
+      "rising>sans_ton": 2,
+      "sans_ton>rising": 1
+     },
+     "syllabes_ref": 7147
+    }
+   },
+   "A_or16": {
+    "general": {
+     "insertions": 0.0068,
+     "suppressions": 0.01315,
+     "substitutions": 0.03655,
+     "erreurs_ton_seul": 0.01733,
+     "erreurs_independantes_des_tons": 0.03917,
+     "total": 0.0565,
+     "confusions_ton": {
+      "high>sans_ton": 119,
+      "sans_ton>high": 113,
+      "sans_ton>rising": 20,
+      "high>rising": 15,
+      "rising>sans_ton": 14,
+      "rising>high": 9,
+      "high>low": 7,
+      "sans_ton>low": 5,
+      "low>sans_ton": 5,
+      "low>high": 3
+     },
+     "syllabes_ref": 17946
+    },
+    "religieux": {
+     "insertions": 0.00028,
+     "suppressions": 0.00224,
+     "substitutions": 0.0021,
+     "erreurs_ton_seul": 0.0014,
+     "erreurs_independantes_des_tons": 0.00322,
+     "total": 0.00462,
+     "confusions_ton": {
+      "rising>high": 4,
+      "rising>sans_ton": 2,
+      "sans_ton>high": 2,
+      "high>sans_ton": 1,
+      "sans_ton>rising": 1
+     },
+     "syllabes_ref": 7147
+    }
+   },
+   "A_or32": {
+    "general": {
+     "insertions": 0.00635,
+     "suppressions": 0.01293,
+     "substitutions": 0.03494,
+     "erreurs_ton_seul": 0.01616,
+     "erreurs_independantes_des_tons": 0.03806,
+     "total": 0.05422,
+     "confusions_ton": {
+      "high>sans_ton": 115,
+      "sans_ton>high": 97,
+      "sans_ton>rising": 20,
+      "high>rising": 15,
+      "rising>sans_ton": 13,
+      "rising>high": 9,
+      "high>low": 7,
+      "sans_ton>low": 5,
+      "low>sans_ton": 5,
+      "low>high": 3
+     },
+     "syllabes_ref": 17946
+    },
+    "religieux": {
+     "insertions": 0.00028,
+     "suppressions": 0.0021,
+     "substitutions": 0.0021,
+     "erreurs_ton_seul": 0.0014,
+     "erreurs_independantes_des_tons": 0.00308,
+     "total": 0.00448,
+     "confusions_ton": {
+      "rising>high": 4,
+      "rising>sans_ton": 2,
+      "sans_ton>high": 2,
+      "high>sans_ton": 1,
+      "sans_ton>rising": 1
+     },
+     "syllabes_ref": 7147
+    }
+   },
+   "B_top1": {
+    "general": {
+     "insertions": 0.00468,
+     "suppressions": 0.01672,
+     "substitutions": 0.02619,
+     "erreurs_ton_seul": 0.01354,
+     "erreurs_independantes_des_tons": 0.03405,
+     "total": 0.04759,
+     "confusions_ton": {
+      "high>sans_ton": 94,
+      "sans_ton>high": 91,
+      "sans_ton>rising": 14,
+      "high>rising": 11,
+      "rising>sans_ton": 10,
+      "rising>high": 9,
+      "sans_ton>low": 4,
+      "low>high": 4,
+      "low>sans_ton": 4,
+      "high>low": 2
+     },
+     "syllabes_ref": 17946
+    },
+    "religieux": {
+     "insertions": 0.00056,
+     "suppressions": 0.0021,
+     "substitutions": 0.00462,
+     "erreurs_ton_seul": 0.00336,
+     "erreurs_independantes_des_tons": 0.00392,
+     "total": 0.00728,
+     "confusions_ton": {
+      "sans_ton>high": 11,
+      "high>sans_ton": 4,
+      "rising>high": 4,
+      "sans_ton>rising": 3,
+      "high>rising": 1,
+      "rising>sans_ton": 1
+     },
+     "syllabes_ref": 7147
+    }
+   },
+   "B_or16": {
+    "general": {
+     "insertions": 0.00334,
+     "suppressions": 0.01449,
+     "substitutions": 0.01527,
+     "erreurs_ton_seul": 0.00591,
+     "erreurs_independantes_des_tons": 0.02719,
+     "total": 0.0331,
+     "confusions_ton": {
+      "high>sans_ton": 39,
+      "sans_ton>high": 34,
+      "rising>sans_ton": 7,
+      "high>rising": 7,
+      "sans_ton>rising": 6,
+      "rising>high": 5,
+      "low>high": 4,
+      "low>sans_ton": 3,
+      "sans_ton>low": 1
+     },
+     "syllabes_ref": 17946
+    },
+    "religieux": {
+     "insertions": 0.00042,
+     "suppressions": 0.00196,
+     "substitutions": 0.00252,
+     "erreurs_ton_seul": 0.00168,
+     "erreurs_independantes_des_tons": 0.00322,
+     "total": 0.0049,
+     "confusions_ton": {
+      "sans_ton>high": 4,
+      "rising>high": 4,
+      "sans_ton>rising": 2,
+      "high>sans_ton": 1,
+      "rising>sans_ton": 1
+     },
+     "syllabes_ref": 7147
+    }
+   },
+   "B_or32": {
+    "general": {
+     "insertions": 0.00334,
+     "suppressions": 0.01449,
+     "substitutions": 0.01516,
+     "erreurs_ton_seul": 0.0058,
+     "erreurs_independantes_des_tons": 0.02719,
+     "total": 0.03299,
+     "confusions_ton": {
+      "high>sans_ton": 39,
+      "sans_ton>high": 32,
+      "rising>sans_ton": 7,
+      "high>rising": 7,
+      "sans_ton>rising": 6,
+      "rising>high": 5,
+      "low>high": 4,
+      "low>sans_ton": 3,
+      "sans_ton>low": 1
+     },
+     "syllabes_ref": 17946
+    },
+    "religieux": {
+     "insertions": 0.00042,
+     "suppressions": 0.00196,
+     "substitutions": 0.00252,
+     "erreurs_ton_seul": 0.00168,
+     "erreurs_independantes_des_tons": 0.00322,
+     "total": 0.0049,
+     "confusions_ton": {
+      "sans_ton>high": 4,
+      "rising>high": 4,
+      "sans_ton>rising": 2,
+      "high>sans_ton": 1,
+      "rising>sans_ton": 1
+     },
+     "syllabes_ref": 7147
+    }
+   }
+  },
+  "corrigeable_par_oracle": {
+   "A_or16": {
+    "general": {
+     "insertions": 0.00284,
+     "suppressions": 0.0024,
+     "substitutions": 0.02346,
+     "erreurs_ton_seul": 0.01783,
+     "erreurs_independantes_des_tons": 0.01087,
+     "total": 0.0287
+    },
+    "religieux": {
+     "insertions": 0.00014,
+     "suppressions": 0.0007,
+     "substitutions": 0.00616,
+     "erreurs_ton_seul": 0.00518,
+     "erreurs_independantes_des_tons": 0.00182,
+     "total": 0.00699
+    }
+   },
+   "A_or32": {
+    "general": {
+     "insertions": 0.00329,
+     "suppressions": 0.00262,
+     "substitutions": 0.02507,
+     "erreurs_ton_seul": 0.019,
+     "erreurs_independantes_des_tons": 0.01198,
+     "total": 0.03098
+    },
+    "religieux": {
+     "insertions": 0.00014,
+     "suppressions": 0.00084,
+     "substitutions": 0.00616,
+     "erreurs_ton_seul": 0.00518,
+     "erreurs_independantes_des_tons": 0.00196,
+     "total": 0.00713
+    }
+   },
+   "B_or16": {
+    "general": {
+     "insertions": 0.00134,
+     "suppressions": 0.00223,
+     "substitutions": 0.01092,
+     "erreurs_ton_seul": 0.00763,
+     "erreurs_independantes_des_tons": 0.00686,
+     "total": 0.01449
+    },
+    "religieux": {
+     "insertions": 0.00014,
+     "suppressions": 0.00014,
+     "substitutions": 0.0021,
+     "erreurs_ton_seul": 0.00168,
+     "erreurs_independantes_des_tons": 0.0007,
+     "total": 0.00238
+    }
+   },
+   "B_or32": {
+    "general": {
+     "insertions": 0.00134,
+     "suppressions": 0.00223,
+     "substitutions": 0.01103,
+     "erreurs_ton_seul": 0.00774,
+     "erreurs_independantes_des_tons": 0.00686,
+     "total": 0.0146
+    },
+    "religieux": {
+     "insertions": 0.00014,
+     "suppressions": 0.00014,
+     "substitutions": 0.0021,
+     "erreurs_ton_seul": 0.00168,
+     "erreurs_independantes_des_tons": 0.0007,
+     "total": 0.00238
+    }
+   }
+  },
+  "duree_s": 11
+ },
+ "w2v_val_A5": {
+  "tag": "w2v_val_A5",
+  "modele": "w2v",
+  "split": "val",
+  "pkl": "lm/val_logprobs_w2v.pkl",
+  "kenlm": [
+   "A_5.bin",
+   0.5,
+   0.5
+  ],
+  "faisceau": 32,
+  "echantillonnage": [
+   48,
+   16
+  ],
+  "clips": 1000,
+  "clips_general": 700,
+  "clips_religieux": 300,
+  "ids_sha1": "df5798f4165e7d31",
+  "glouton": {
+   "general": 0.12766,
+   "religieux": 0.03989,
+   "composite": 0.1476
+  },
+  "transcriptions_distinctes_sur_49_tirages": {
+   "tous": 30.758,
+   "general": 39.2286,
+   "religieux": 10.9933
+  },
+  "configs": {
+   "A": {
+    "top1": {
+     "general": 0.12589,
+     "religieux": 0.0394,
+     "composite": 0.14559
+    },
+    "argmax_poids": {
+     "general": 0.12664,
+     "religieux": 0.03947,
+     "composite": 0.14638
+    },
+    "mbr16": {
+     "general": 0.12602,
+     "religieux": 0.03919,
+     "composite": 0.14561
+    },
+    "oracle@1": {
+     "general": 0.12589,
+     "religieux": 0.0394,
+     "composite": 0.14559
+    },
+    "oracle@2": {
+     "general": 0.11683,
+     "religieux": 0.03178,
+     "composite": 0.13272
+    },
+    "oracle@4": {
+     "general": 0.10804,
+     "religieux": 0.02718,
+     "composite": 0.12163
+    },
+    "oracle@8": {
+     "general": 0.10036,
+     "religieux": 0.02283,
+     "composite": 0.11177
+    },
+    "oracle@16": {
+     "general": 0.09405,
+     "religieux": 0.02048,
+     "composite": 0.10429
+    },
+    "oracle@32": {
+     "general": 0.09102,
+     "religieux": 0.01968,
+     "composite": 0.10086
+    },
+    "marge_oracle16_abs": 0.0413,
+    "marge_oracle16_rel_pct": 28.37,
+    "marge_oracle32_abs": 0.04473,
+    "marge_oracle32_rel_pct": 30.72,
+    "risque_attendu": {
+     "general": 0.13677,
+     "religieux": 0.04424,
+     "composite": 0.15889
+    },
+    "hyp_distinctes": {
+     "tous": 22.1,
+     "general": 26.2771,
+     "religieux": 12.3533
+    },
+    "pct_clips_meilleure_que_top1": {
+     "tous": 58.1,
+     "general": 68.0,
+     "religieux": 35.0
+    },
+    "pct_clips_recompenses_differentes": {
+     "tous": 96.0,
+     "general": 99.2857,
+     "religieux": 88.3333
+    },
+    "ecart_type_erreurs": {
+     "tous": 0.0317,
+     "general": 0.0323,
+     "religieux": 0.0302
+    },
+    "ecart_type_risque_sous_p": {
+     "tous": 0.0249,
+     "general": 0.0278,
+     "religieux": 0.0182
+    },
+    "entropie": {
+     "tous": 2.1066,
+     "general": 2.5887,
+     "religieux": 0.9819
+    },
+    "entropie_normalisee": {
+     "tous": 0.6689,
+     "general": 0.7933,
+     "religieux": 0.3786
+    },
+    "masse_meilleures_hyp": {
+     "tous": 0.3581,
+     "general": 0.2562,
+     "religieux": 0.5961
+    },
+    "p_top1": {
+     "tous": 0.3711,
+     "general": 0.2343,
+     "religieux": 0.6904
+    },
+    "pct_argmax_poids_est_meilleure": {
+     "tous": 42.3,
+     "general": 32.4286,
+     "religieux": 65.3333
+    },
+    "spearman_poids_erreur": {
+     "tous": -0.2933,
+     "general": -0.2969,
+     "religieux": -0.2833
+    },
+    "clips_spearman": 945
+   },
+   "S": {
+    "top1": {
+     "general": 0.12766,
+     "religieux": 0.03989,
+     "composite": 0.1476
+    },
+    "argmax_poids": {
+     "general": 0.12801,
+     "religieux": 0.03947,
+     "composite": 0.14775
+    },
+    "mbr16": {
+     "general": 0.1277,
+     "religieux": 0.03919,
+     "composite": 0.1473
+    },
+    "oracle@1": {
+     "general": 0.12766,
+     "religieux": 0.03989,
+     "composite": 0.1476
+    },
+    "oracle@2": {
+     "general": 0.12139,
+     "religieux": 0.03208,
+     "composite": 0.13743
+    },
+    "oracle@4": {
+     "general": 0.11479,
+     "religieux": 0.02765,
+     "composite": 0.12862
+    },
+    "oracle@8": {
+     "general": 0.10983,
+     "religieux": 0.02432,
+     "composite": 0.12199
+    },
+    "oracle@16": {
+     "general": 0.10313,
+     "religieux": 0.02296,
+     "composite": 0.11461
+    },
+    "oracle@32": {
+     "general": 0.10313,
+     "religieux": 0.02296,
+     "composite": 0.11461
+    },
+    "marge_oracle16_abs": 0.03299,
+    "marge_oracle16_rel_pct": 22.35,
+    "marge_oracle32_abs": 0.03299,
+    "marge_oracle32_rel_pct": 22.35,
+    "risque_attendu": {
+     "general": 0.13319,
+     "religieux": 0.0434,
+     "composite": 0.15489
+    },
+    "hyp_distinctes": {
+     "tous": 13.32,
+     "general": 15.3414,
+     "religieux": 8.6033
+    },
+    "pct_clips_meilleure_que_top1": {
+     "tous": 40.3,
+     "general": 43.7143,
+     "religieux": 32.3333
+    },
+    "pct_clips_recompenses_differentes": {
+     "tous": 99.3,
+     "general": 100.0,
+     "religieux": 97.6667
+    },
+    "ecart_type_erreurs": {
+     "tous": 0.0445,
+     "general": 0.05,
+     "religieux": 0.0317
+    },
+    "ecart_type_risque_sous_p": {
+     "tous": 0.0194,
+     "general": 0.0206,
+     "religieux": 0.0166
+    },
+    "entropie": {
+     "tous": 0.9435,
+     "general": 1.0191,
+     "religieux": 0.7672
+    },
+    "entropie_normalisee": {
+     "tous": 0.3628,
+     "general": 0.3734,
+     "religieux": 0.338
+    },
+    "masse_meilleures_hyp": {
+     "tous": 0.538,
+     "general": 0.4959,
+     "religieux": 0.636
+    },
+    "p_top1": {
+     "tous": 0.655,
+     "general": 0.625,
+     "religieux": 0.7249
+    },
+    "pct_argmax_poids_est_meilleure": {
+     "tous": 59.1,
+     "general": 55.1429,
+     "religieux": 68.3333
+    },
+    "spearman_poids_erreur": {
+     "tous": -0.5704,
+     "general": -0.5775,
+     "religieux": -0.5528
+    },
+    "clips_spearman": 982
+   },
+   "B": {
+    "top1": {
+     "general": 0.10833,
+     "religieux": 0.03817,
+     "composite": 0.12742
+    },
+    "argmax_poids": {
+     "general": 0.11369,
+     "religieux": 0.03879,
+     "composite": 0.13309
+    },
+    "mbr16": {
+     "general": 0.11279,
+     "religieux": 0.03937,
+     "composite": 0.13248
+    },
+    "oracle@1": {
+     "general": 0.10833,
+     "religieux": 0.03817,
+     "composite": 0.12742
+    },
+    "oracle@2": {
+     "general": 0.09775,
+     "religieux": 0.02964,
+     "composite": 0.11257
+    },
+    "oracle@4": {
+     "general": 0.0882,
+     "religieux": 0.02776,
+     "composite": 0.10208
+    },
+    "oracle@8": {
+     "general": 0.08213,
+     "religieux": 0.02495,
+     "composite": 0.0946
+    },
+    "oracle@16": {
+     "general": 0.07763,
+     "religieux": 0.02412,
+     "composite": 0.08969
+    },
+    "oracle@32": {
+     "general": 0.07701,
+     "religieux": 0.02412,
+     "composite": 0.08907
+    },
+    "marge_oracle16_abs": 0.03773,
+    "marge_oracle16_rel_pct": 29.61,
+    "marge_oracle32_abs": 0.03835,
+    "marge_oracle32_rel_pct": 30.1,
+    "risque_attendu": {
+     "general": 0.11904,
+     "religieux": 0.04278,
+     "composite": 0.14043
+    },
+    "hyp_distinctes": {
+     "tous": 13.476,
+     "general": 16.5757,
+     "religieux": 6.2433
+    },
+    "pct_clips_meilleure_que_top1": {
+     "tous": 48.8,
+     "general": 57.8571,
+     "religieux": 27.6667
+    },
+    "pct_clips_recompenses_differentes": {
+     "tous": 92.6,
+     "general": 97.7143,
+     "religieux": 80.6667
+    },
+    "ecart_type_erreurs": {
+     "tous": 0.0294,
+     "general": 0.0318,
+     "religieux": 0.0238
+    },
+    "ecart_type_risque_sous_p": {
+     "tous": 0.0217,
+     "general": 0.0245,
+     "religieux": 0.015
+    },
+    "entropie": {
+     "tous": 1.4163,
+     "general": 1.7327,
+     "religieux": 0.6779
+    },
+    "entropie_normalisee": {
+     "tous": 0.5516,
+     "general": 0.6267,
+     "religieux": 0.3764
+    },
+    "masse_meilleures_hyp": {
+     "tous": 0.4104,
+     "general": 0.3021,
+     "religieux": 0.6632
+    },
+    "p_top1": {
+     "tous": 0.4229,
+     "general": 0.3004,
+     "religieux": 0.7086
+    },
+    "pct_argmax_poids_est_meilleure": {
+     "tous": 46.4,
+     "general": 35.7143,
+     "religieux": 71.3333
+    },
+    "spearman_poids_erreur": {
+     "tous": -0.3659,
+     "general": -0.3313,
+     "religieux": -0.4889
+    },
+    "clips_spearman": 870
+   },
+   "C": {
+    "top1": {
+     "general": 0.10833,
+     "religieux": 0.03817,
+     "composite": 0.12742
+    },
+    "argmax_poids": {
+     "general": 0.10833,
+     "religieux": 0.03817,
+     "composite": 0.12742
+    },
+    "mbr16": {
+     "general": 0.10836,
+     "religieux": 0.03801,
+     "composite": 0.12737
+    },
+    "oracle@1": {
+     "general": 0.10833,
+     "religieux": 0.03817,
+     "composite": 0.12742
+    },
+    "oracle@2": {
+     "general": 0.09775,
+     "religieux": 0.02964,
+     "composite": 0.11257
+    },
+    "oracle@4": {
+     "general": 0.0882,
+     "religieux": 0.02776,
+     "composite": 0.10208
+    },
+    "oracle@8": {
+     "general": 0.08213,
+     "religieux": 0.02495,
+     "composite": 0.0946
+    },
+    "oracle@16": {
+     "general": 0.07763,
+     "religieux": 0.02412,
+     "composite": 0.08969
+    },
+    "oracle@32": {
+     "general": 0.07701,
+     "religieux": 0.02412,
+     "composite": 0.08907
+    },
+    "marge_oracle16_abs": 0.03773,
+    "marge_oracle16_rel_pct": 29.61,
+    "marge_oracle32_abs": 0.03835,
+    "marge_oracle32_rel_pct": 30.1,
+    "risque_attendu": {
+     "general": 0.11306,
+     "religieux": 0.04069,
+     "composite": 0.1334
+    },
+    "hyp_distinctes": {
+     "tous": 13.476,
+     "general": 16.5757,
+     "religieux": 6.2433
+    },
+    "pct_clips_meilleure_que_top1": {
+     "tous": 48.8,
+     "general": 57.8571,
+     "religieux": 27.6667
+    },
+    "pct_clips_recompenses_differentes": {
+     "tous": 92.6,
+     "general": 97.7143,
+     "religieux": 80.6667
+    },
+    "ecart_type_erreurs": {
+     "tous": 0.0294,
+     "general": 0.0318,
+     "religieux": 0.0238
+    },
+    "ecart_type_risque_sous_p": {
+     "tous": 0.0184,
+     "general": 0.0209,
+     "religieux": 0.0126
+    },
+    "entropie": {
+     "tous": 1.087,
+     "general": 1.3316,
+     "religieux": 0.5164
+    },
+    "entropie_normalisee": {
+     "tous": 0.4073,
+     "general": 0.4683,
+     "religieux": 0.2649
+    },
+    "masse_meilleures_hyp": {
+     "tous": 0.4718,
+     "general": 0.376,
+     "religieux": 0.6952
+    },
+    "p_top1": {
+     "tous": 0.6264,
+     "general": 0.5436,
+     "religieux": 0.8197
+    },
+    "pct_argmax_poids_est_meilleure": {
+     "tous": 51.2,
+     "general": 42.1429,
+     "religieux": 72.3333
+    },
+    "spearman_poids_erreur": {
+     "tous": -0.3961,
+     "general": -0.3712,
+     "religieux": -0.4846
+    },
+    "clips_spearman": 870
+   }
+  },
+  "score_faisceau_vs_proba_exacte": {
+   "A": {
+    "spearman": {
+     "tous": 0.9195,
+     "general": 0.8974,
+     "religieux": 0.9782
+    },
+    "ecart_abs_moyen_nats": {
+     "tous": 0.4584,
+     "general": 0.5511,
+     "religieux": 0.2421
+    }
+   },
+   "B": {
+    "spearman": {
+     "tous": 0.9547,
+     "general": 0.9492,
+     "religieux": 0.9743
+    },
+    "ecart_abs_moyen_nats": {
+     "tous": 0.4376,
+     "general": 0.5155,
+     "religieux": 0.2558
+    }
+   }
+  },
+  "decomposition_erreurs": {
+   "glouton": {
+    "general": {
+     "insertions": 0.02136,
+     "suppressions": 0.01899,
+     "substitutions": 0.08705,
+     "erreurs_ton_seul": 0.03798,
+     "erreurs_independantes_des_tons": 0.08942,
+     "total": 0.1274,
+     "confusions_ton": {
+      "high>sans_ton": 300,
+      "sans_ton>high": 249,
+      "rising>sans_ton": 35,
+      "sans_ton>rising": 34,
+      "rising>high": 32,
+      "sans_ton>low": 29,
+      "high>rising": 25,
+      "low>sans_ton": 6,
+      "high>low": 3,
+      "low>high": 3
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00134,
+     "suppressions": 0.00537,
+     "substitutions": 0.03251,
+     "erreurs_ton_seul": 0.01685,
+     "erreurs_independantes_des_tons": 0.02237,
+     "total": 0.03922,
+     "confusions_ton": {
+      "sans_ton>high": 52,
+      "high>sans_ton": 38,
+      "rising>high": 13,
+      "high>rising": 4,
+      "sans_ton>rising": 3,
+      "rising>sans_ton": 1,
+      "rising>low": 1,
+      "low>sans_ton": 1
+     },
+     "syllabes_ref": 6705
+    }
+   },
+   "A_top1": {
+    "general": {
+     "insertions": 0.02125,
+     "suppressions": 0.01962,
+     "substitutions": 0.08458,
+     "erreurs_ton_seul": 0.03745,
+     "erreurs_independantes_des_tons": 0.088,
+     "total": 0.12545,
+     "confusions_ton": {
+      "high>sans_ton": 289,
+      "sans_ton>high": 252,
+      "rising>sans_ton": 35,
+      "sans_ton>rising": 34,
+      "rising>high": 31,
+      "sans_ton>low": 28,
+      "high>rising": 25,
+      "low>sans_ton": 9,
+      "high>low": 3,
+      "low>high": 3
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00119,
+     "suppressions": 0.00537,
+     "substitutions": 0.03207,
+     "erreurs_ton_seul": 0.017,
+     "erreurs_independantes_des_tons": 0.02163,
+     "total": 0.03863,
+     "confusions_ton": {
+      "sans_ton>high": 54,
+      "high>sans_ton": 37,
+      "rising>high": 13,
+      "high>rising": 4,
+      "sans_ton>rising": 3,
+      "rising>sans_ton": 1,
+      "rising>low": 1,
+      "low>sans_ton": 1
+     },
+     "syllabes_ref": 6705
+    }
+   },
+   "A_or16": {
+    "general": {
+     "insertions": 0.01778,
+     "suppressions": 0.01741,
+     "substitutions": 0.05986,
+     "erreurs_ton_seul": 0.02167,
+     "erreurs_independantes_des_tons": 0.07338,
+     "total": 0.09505,
+     "confusions_ton": {
+      "high>sans_ton": 147,
+      "sans_ton>high": 147,
+      "rising>high": 25,
+      "rising>sans_ton": 24,
+      "sans_ton>low": 21,
+      "sans_ton>rising": 20,
+      "high>rising": 19,
+      "low>sans_ton": 5,
+      "low>high": 2,
+      "high>low": 2
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00089,
+     "suppressions": 0.00418,
+     "substitutions": 0.01477,
+     "erreurs_ton_seul": 0.00567,
+     "erreurs_independantes_des_tons": 0.01417,
+     "total": 0.01984,
+     "confusions_ton": {
+      "high>sans_ton": 20,
+      "sans_ton>high": 12,
+      "high>rising": 2,
+      "rising>high": 2,
+      "sans_ton>rising": 1,
+      "rising>low": 1
+     },
+     "syllabes_ref": 6705
+    }
+   },
+   "A_or32": {
+    "general": {
+     "insertions": 0.01725,
+     "suppressions": 0.0171,
+     "substitutions": 0.05776,
+     "erreurs_ton_seul": 0.0203,
+     "erreurs_independantes_des_tons": 0.0718,
+     "total": 0.0921,
+     "confusions_ton": {
+      "sans_ton>high": 139,
+      "high>sans_ton": 139,
+      "rising>sans_ton": 23,
+      "sans_ton>low": 21,
+      "rising>high": 21,
+      "high>rising": 18,
+      "sans_ton>rising": 17,
+      "low>sans_ton": 4,
+      "low>high": 2,
+      "high>low": 2
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00075,
+     "suppressions": 0.00403,
+     "substitutions": 0.01432,
+     "erreurs_ton_seul": 0.00537,
+     "erreurs_independantes_des_tons": 0.01372,
+     "total": 0.01909,
+     "confusions_ton": {
+      "high>sans_ton": 20,
+      "sans_ton>high": 11,
+      "rising>high": 2,
+      "sans_ton>rising": 1,
+      "rising>low": 1,
+      "high>rising": 1
+     },
+     "syllabes_ref": 6705
+    }
+   },
+   "B_top1": {
+    "general": {
+     "insertions": 0.0141,
+     "suppressions": 0.02414,
+     "substitutions": 0.07127,
+     "erreurs_ton_seul": 0.03487,
+     "erreurs_independantes_des_tons": 0.07464,
+     "total": 0.10952,
+     "confusions_ton": {
+      "high>sans_ton": 262,
+      "sans_ton>high": 241,
+      "rising>sans_ton": 36,
+      "sans_ton>rising": 30,
+      "rising>high": 30,
+      "sans_ton>low": 24,
+      "high>rising": 24,
+      "low>sans_ton": 8,
+      "high>low": 4,
+      "low>high": 4
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00104,
+     "suppressions": 0.00746,
+     "substitutions": 0.02834,
+     "erreurs_ton_seul": 0.01566,
+     "erreurs_independantes_des_tons": 0.02118,
+     "total": 0.03684,
+     "confusions_ton": {
+      "sans_ton>high": 47,
+      "high>sans_ton": 34,
+      "rising>high": 13,
+      "high>rising": 4,
+      "sans_ton>rising": 3,
+      "rising>low": 1,
+      "high>low": 1,
+      "low>sans_ton": 1,
+      "rising>sans_ton": 1
+     },
+     "syllabes_ref": 6705
+    }
+   },
+   "B_or16": {
+    "general": {
+     "insertions": 0.01068,
+     "suppressions": 0.02109,
+     "substitutions": 0.04845,
+     "erreurs_ton_seul": 0.01946,
+     "erreurs_independantes_des_tons": 0.06075,
+     "total": 0.08022,
+     "confusions_ton": {
+      "sans_ton>high": 132,
+      "high>sans_ton": 129,
+      "rising>high": 24,
+      "rising>sans_ton": 24,
+      "sans_ton>low": 20,
+      "sans_ton>rising": 17,
+      "high>rising": 15,
+      "low>sans_ton": 4,
+      "high>low": 3,
+      "low>high": 2
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00075,
+     "suppressions": 0.00641,
+     "substitutions": 0.01551,
+     "erreurs_ton_seul": 0.00597,
+     "erreurs_independantes_des_tons": 0.0167,
+     "total": 0.02267,
+     "confusions_ton": {
+      "high>sans_ton": 21,
+      "sans_ton>high": 13,
+      "rising>high": 4,
+      "rising>low": 1,
+      "high>rising": 1
+     },
+     "syllabes_ref": 6705
+    }
+   },
+   "B_or32": {
+    "general": {
+     "insertions": 0.01068,
+     "suppressions": 0.02099,
+     "substitutions": 0.04792,
+     "erreurs_ton_seul": 0.01925,
+     "erreurs_independantes_des_tons": 0.06033,
+     "total": 0.07959,
+     "confusions_ton": {
+      "sans_ton>high": 131,
+      "high>sans_ton": 128,
+      "rising>high": 24,
+      "rising>sans_ton": 23,
+      "sans_ton>low": 20,
+      "sans_ton>rising": 17,
+      "high>rising": 15,
+      "high>low": 3,
+      "low>sans_ton": 3,
+      "low>high": 2
+     },
+     "syllabes_ref": 19011
+    },
+    "religieux": {
+     "insertions": 0.00075,
+     "suppressions": 0.00641,
+     "substitutions": 0.01551,
+     "erreurs_ton_seul": 0.00597,
+     "erreurs_independantes_des_tons": 0.0167,
+     "total": 0.02267,
+     "confusions_ton": {
+      "high>sans_ton": 21,
+      "sans_ton>high": 13,
+      "rising>high": 4,
+      "rising>low": 1,
+      "high>rising": 1
+     },
+     "syllabes_ref": 6705
+    }
+   }
+  },
+  "corrigeable_par_oracle": {
+   "A_or16": {
+    "general": {
+     "insertions": 0.00347,
+     "suppressions": 0.00221,
+     "substitutions": 0.02472,
+     "erreurs_ton_seul": 0.01578,
+     "erreurs_independantes_des_tons": 0.01462,
+     "total": 0.0304
+    },
+    "religieux": {
+     "insertions": 0.0003,
+     "suppressions": 0.00119,
+     "substitutions": 0.0173,
+     "erreurs_ton_seul": 0.01133,
+     "erreurs_independantes_des_tons": 0.00746,
+     "total": 0.01879
+    }
+   },
+   "A_or32": {
+    "general": {
+     "insertions": 0.004,
+     "suppressions": 0.00252,
+     "substitutions": 0.02682,
+     "erreurs_ton_seul": 0.01715,
+     "erreurs_independantes_des_tons": 0.0162,
+     "total": 0.03335
+    },
+    "religieux": {
+     "insertions": 0.00044,
+     "suppressions": 0.00134,
+     "substitutions": 0.01775,
+     "erreurs_ton_seul": 0.01163,
+     "erreurs_independantes_des_tons": 0.00791,
+     "total": 0.01954
+    }
+   },
+   "B_or16": {
+    "general": {
+     "insertions": 0.00342,
+     "suppressions": 0.00305,
+     "substitutions": 0.02282,
+     "erreurs_ton_seul": 0.01541,
+     "erreurs_independantes_des_tons": 0.01389,
+     "total": 0.0293
+    },
+    "religieux": {
+     "insertions": 0.00029,
+     "suppressions": 0.00105,
+     "substitutions": 0.01283,
+     "erreurs_ton_seul": 0.00969,
+     "erreurs_independantes_des_tons": 0.00448,
+     "total": 0.01417
+    }
+   },
+   "B_or32": {
+    "general": {
+     "insertions": 0.00342,
+     "suppressions": 0.00315,
+     "substitutions": 0.02335,
+     "erreurs_ton_seul": 0.01562,
+     "erreurs_independantes_des_tons": 0.01431,
+     "total": 0.02993
+    },
+    "religieux": {
+     "insertions": 0.00029,
+     "suppressions": 0.00105,
+     "substitutions": 0.01283,
+     "erreurs_ton_seul": 0.00969,
+     "erreurs_independantes_des_tons": 0.00448,
+     "total": 0.01417
+    }
+   }
+  },
+  "duree_s": 14
+ },
+ "controle_elagage_b1u_val_A4": {
+  "tag": "b1u_val_A4",
+  "decode": {
+   "general": 0.13289,
+   "religieux": 0.03863,
+   "composite": 0.15221
+  },
+  "beams_sans_elagage_top1": {
+   "general": 0.13703,
+   "religieux": 0.03844,
+   "composite": 0.15625
+  },
+  "beams_avec_elagage_top1": {
+   "general": 0.13289,
+   "religieux": 0.03863,
+   "composite": 0.15221
+  },
+  "oracle16_sans_elagage": {
+   "general": 0.1099,
+   "religieux": 0.01952,
+   "composite": 0.11966
+  },
+  "oracle16_avec_elagage": {
+   "general": 0.12087,
+   "religieux": 0.03393,
+   "composite": 0.13784
+  },
+  "distinctes_sans_elagage": 11.13,
+  "distinctes_avec_elagage": 5.46,
+  "pct_top1_elague_egal_decode": 100.0
+ },
+ "controle_elagage_w2v_val_A5": {
+  "tag": "w2v_val_A5",
+  "decode": {
+   "general": 0.10837,
+   "religieux": 0.03846,
+   "composite": 0.1276
+  },
+  "beams_sans_elagage_top1": {
+   "general": 0.10833,
+   "religieux": 0.03817,
+   "composite": 0.12742
+  },
+  "beams_avec_elagage_top1": {
+   "general": 0.10837,
+   "religieux": 0.03846,
+   "composite": 0.1276
+  },
+  "oracle16_sans_elagage": {
+   "general": 0.07763,
+   "religieux": 0.02412,
+   "composite": 0.08969
+  },
+  "oracle16_avec_elagage": {
+   "general": 0.09285,
+   "religieux": 0.03382,
+   "composite": 0.10976
+  },
+  "distinctes_sans_elagage": 13.48,
+  "distinctes_avec_elagage": 7.28,
+  "pct_top1_elague_egal_decode": 100.0
+ },
+ "synthese": {
+  "checkpoint": "runs/b1u/best.pt (pas 6000)",
+  "kenlm_optimal": [
+   "A_4",
+   0.8,
+   1.0,
+   32
+  ],
+  "decodage_soumis_val_composite": {
+   "b1u": 0.15221,
+   "w2v": 0.1276
+  },
+  "marge_oracle16_kenlm_vs_decodage": {
+   "b1u": [
+    0.03255,
+    21.4
+   ],
+   "w2v": [
+    0.03791,
+    29.7
+   ]
+  },
+  "marge_oracle16_liste_elaguee": {
+   "b1u": [
+    0.01437,
+    9.4
+   ],
+   "w2v": [
+    0.01784,
+    14.0
+   ]
+  },
+  "fuite_kenlm_entrainement": "A_4 construit sur les transcriptions d entrainement : top1 KenLM 0.0605 contre glouton 0.1345 sur les 1000 clips d entrainement",
+  "recommandations": {
+   "mwer_classique": "NO-GO",
+   "mwer_nbest_kenlm_poids_ctc": "NO-GO",
+   "mwer_fusion_kenlm": "NO-GO en l etat ; rediagnostic CPU possible avec KenLM par plis"
+  },
+  "cout_smoke_test": {
+   "pas": 100,
+   "duree_min": [
+    15,
+    20
+   ],
+   "cout_usd": 0.1,
+   "run_2000_pas_min": 55,
+   "run_2000_pas_usd": 0.27
+  },
+  "preservation": "14 empreintes SHA-256 identiques avant et apres"
+ }
+}

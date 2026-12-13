@@ -1,0 +1,45 @@
+# Stage 2 : pilote de la strategie A (1 000 pas), 80 s par micro-lot, allocateur expandable_segments (dans train_ssl.py).
+seed: 42
+model:
+  checkpoint: /workspace/fonw2v_audit/ckpt/omniASR-W2V-300M.pt
+  checkpoint_sha256: 1954d9c45f9f0b8ab15956601f5acac8f85f3c21c32f811a40993b82e5a4c5b0
+  activation_checkpointing: true
+  find_unused_parameters: false
+  quantizer_override: null   # strategie B (ablation) : {temperature: [2.0, 0.5, 0.999995], reset_num_updates: true}
+loss:   # poids de la recette fairseq2 (Wav2Vec2SslLossSection)
+  diversity_weight: 0.1
+  features_penalty_weight: 10.0
+data:
+  corpus: /workspace/fonw2v/corpus_v2
+  max_batch_sec: 80        # audio par GPU et par micro-lot (mesure d'audit : 8,6 Go avec checkpointing)
+  max_batch_items: 12
+  max_crop_sec: 20
+  bucket_chunk: 2000
+  normalize_audio: false   # audit : perte plus basse sans normalisation
+  num_workers: 4
+  val_general_segments: 300
+  val_religieux_segments: 200
+optim:
+  lr: 2.0e-5
+  betas: [0.9, 0.98]
+  eps: 1.0e-6
+  weight_decay: 0.01
+  clip_norm: 1.0
+  warmup_frac: 0.05
+  min_lr_ratio: 0.0
+regime:
+  planned_steps: 1000      # le planificateur suit le pilote de 1 000 pas ; les stages s'arretent avant
+  max_steps: 1000
+  grad_accum: 8
+  log_every: 10
+  validate_at_start: true
+  validate_every: 100
+  checkpoint_every: 250
+  keep_last: 2
+  keep_steps: []
+  min_free_gb: 8
+anomalies:
+  collapse_usage_ppl: 64
+  grad_explosion_factor: 10
+  mem_saturation_frac: 0.95
+  gpu_underuse_pct: 50
